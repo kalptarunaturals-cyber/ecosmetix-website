@@ -18,13 +18,18 @@ Skip a row (status "skip: <reason>") if an existing post or service page already
 | 7 | cosmetic products manufacturer in india | 210 | 15 | Making cosmetics in India vs importing: cost, compliance, lead times, quality | /third-party-cosmetic-manufacturer-india/ | todo |
 | 8 | cosmetic manufacturers in delhi | 210 | 9 | Options for Delhi NCR brands, including working with a plant a short drive away in Ambala. Be honest that Ecosmetix is in Ambala, not Delhi | /cosmetic-manufacturer-north-india/ | todo |
 | 9 | cosmetic packaging manufacturers | 140 | 6 | Choosing tubes, bottles, jars and pumps: compatibility with the formula, MOQs, lead times | /private-label-cosmetics-manufacturer/ | todo |
+| 13 | private label beauty products | 210 | 16 | Which beauty products work best as a first private label range, and what each needs (formula grade, pack, testing) | /private-label-cosmetics-manufacturer/ | todo |
+| 14 | how to start a skincare brand | 30 | 0 | Step-by-step launch plan for Indian founders: idea, brief, manufacturer, compliance, launch. Low volume but buyers ready to act | /product-brief/ and /third-party-cosmetic-manufacturer-india/ | todo |
+| 15 | difference between private label and white label | 320 | 45 | Harder keyword; write once the site has more authority. Must be clearly different from the private label vs contract vs custom post | /private-label-cosmetics-manufacturer/ | later (KD 45) |
+| 16 | ayurvedic skin care products manufacturers | 210 | 8 | Only if the owner confirms Ecosmetix makes ayurvedic / herbal products and how they are licensed | /skin-care-manufacturer/ | hold: confirm with owner |
 | 10 | private label skin care | 70 | 0 | Skip if too close to /blog/private-label-skin-care-manufacturer-india/ | /private-label-cosmetics-manufacturer/ | skip: existing post covers it |
 | 11 | hair oil manufacturer | 210 | 13 | Only if the owner confirms Ecosmetix makes hair oils | /hair-care-manufacturer/ | hold: confirm with owner |
 | 12 | top 10 cosmetic manufacturing companies in india | 140 | 10 | A top-10 list would have to name competitors, which is not allowed | - | skip: would name competitors |
 
 Keywords handled by service pages, not blog posts (do not write posts for these, to avoid competing with our own pages):
 third party cosmetic manufacturers (480), cosmetic third party manufacturing (390), third party cosmetic manufacturers in india (390),
-cosmetic manufacturer in india (390), private label cosmetics manufacturers in india (320), third party manufacturing cosmetics (140).
+cosmetic manufacturer in india (390), private label cosmetics manufacturers in india (320), third party manufacturing cosmetics (140),
+private label manufacturers (480, KD 15), skin care manufacturers (390, KD 9), skin care products manufacturers in india (170, KD 9).
 "cosmetic manufacturer near me" (1,000) is a local search: it is won with the Google Business Profile, not a blog post.
 
 When the queue runs out, research new keywords in Semrush (keyword_research: phrase_fullsearch / phrase_related /
