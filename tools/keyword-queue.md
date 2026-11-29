@@ -9,7 +9,7 @@ Skip a row (status "skip: <reason>") if an existing post or service page already
 
 | # | Primary keyword | Volume | KD | Angle (must be new vs existing posts) | Pillar page to link | Status |
 |---|---|---|---|---|---|---|
-| 1 | cosmetic manufacturing license | 480 | 19 | How a cosmetic manufacturing licence works under the Cosmetics Rules, 2020 and what a brand owner needs when a licensed plant makes their products (different from the loan-licence post) | /third-party-cosmetic-manufacturer-india/ | todo |
+| 1 | cosmetic manufacturing license | 480 | 19 | How a cosmetic manufacturing licence works under the Cosmetics Rules, 2020 and what a brand owner needs when a licensed plant makes their products (different from the loan-licence post) | /third-party-cosmetic-manufacturer-india/ | published 2026-11-29 |
 | 2 | cosmetic business ideas | 480 | 17 | Product-led business ideas for founders (niche ranges, regimen kits, sun care, baby/teen care) with what each needs to launch | /private-label-cosmetics-manufacturer/ | todo |
 | 2a | ayurvedic manufacturing license | 170 | 14 | Ayurvedic manufacturing licence vs cosmetic manufacturing licence: which one a herbal brand needs. Ecosmetix makes ayurvedic/herbal products as cosmetics under its cosmetic licence, not ayurvedic medicines; explain the difference without legal advice | /ayurvedic-herbal-cosmetics-manufacturer/ | todo |
 | 2b | third party manufacturing of ayurvedic products | 170 | 5 | Launching ayurvedic/herbal cosmetics with a third-party manufacturer: botanicals, stability, preservation, claims that stay cosmetic. Must differ from post 2a | /ayurvedic-herbal-cosmetics-manufacturer/ | todo |
