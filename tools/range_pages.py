@@ -17,6 +17,20 @@ def esc(s):
     return html.escape(s, quote=True)
 
 RANGES = [
+ dict(slug="ayurvedic-herbal-cosmetics-manufacturer", name="Ayurvedic and herbal cosmetics manufacturing", hero="model_glow.webp", pack="third-party-skin-care",
+  title="Ayurvedic Skin Care Products Manufacturer India | Ecosmetix",
+  desc="Ayurvedic and herbal skin, hair and body care made as cosmetics under our cosmetic manufacturing licence in Ambala. Private label and custom formulation.",
+  h1="Ayurvedic skin care products manufacturer for brands in India",
+  lead="Herbal and Ayurveda-inspired face, hair and body care, made under our cosmetic manufacturing licence in Ambala, Haryana.",
+  intro="Many brands want the heritage of Ayurveda with the reliability of modern cosmetic science. Ecosmetix develops and manufactures ayurvedic and herbal skin care, hair care and body care as cosmetics, under our cosmetic manufacturing licence. Our R&amp;D team pairs traditional botanicals with stable bases, sound preservation and testing, so each product feels right, stays stable on the shelf and carries only the claims your test reports support. Start from our private label formulas or brief a custom herbal range, and we take it from sample to filled pack as your third-party manufacturer. We make these products as cosmetics only, not as ayurvedic medicines.",
+  make=["Herbal face washes and face packs","Ubtan-style face scrubs and cleansing powders","Herbal face creams, gels and serums","Herbal shampoos and conditioners","Herbal hair oils","Body lotions and body butters with botanical extracts"],
+  actives=["Aloe vera","Turmeric extract","Neem extract","Saffron","Sandalwood","Amla","Bhringraj","Hibiscus","Rose water"],
+  faqs=[("Can you manufacture ayurvedic products under a cosmetic licence?","Yes, as cosmetics. We make ayurvedic and herbal skin care, hair care and body care under our cosmetic manufacturing licence. Because they are sold as cosmetics, the label and claims must stay cosmetic, such as cleansing, nourishing or softening, and must not claim to treat or cure a condition."),
+        ("Do you make ayurvedic medicines?","No. Ayurvedic medicines, and any product that claims to treat or cure a condition, need a separate ayurvedic drug manufacturing licence under the Drugs and Cosmetics Rules. Ecosmetix makes cosmetics only, and we help you keep your label and claims within the cosmetic rules."),
+        ("Which claims can an herbal cosmetic make?","Claims about appearance, feel and care, supported by test reports for your final formula. Our team reviews your artwork and claims before production, so the pack matches what the product is and what its reports show."),
+        ("Can I bring my own herbal formula?","Yes. Share the formula and specifications; our team reviews it for stability, preservation, scale-up and raw-material availability before trial batches."),
+        ("What is the MOQ for herbal products?","MOQ depends on the product, the botanicals used and the pack size. Share your SKU sizes and launch volume in the brief and we confirm MOQ and costing.")],
+  related=["skin-care-manufacturer","hair-care-manufacturer","face-wash-manufacturer"]),
  dict(slug="baby-care-products-manufacturer", name="Baby care manufacturing", hero="baby.webp", pack="baby-care",
   title="Baby Care Products Manufacturer India | Ecosmetix",
   desc="Third-party baby care products manufacturer in India: mild baby wash, shampoo, lotion, cream, oil and diaper rash cream. Private label and custom R&D.",
