@@ -3,12 +3,17 @@
 Goal: rank first on Google India for third-party / private-label skin care and hair care manufacturing searches,
 and turn readers into product briefs (/product-brief/) and WhatsApp enquiries.
 
-## How each post is chosen
-1. Never repeat a topic or primary keyword already on /blog/ (check blog/index.html and tools/specs/).
-2. Rotate the clusters below so service pages get supporting posts evenly.
-3. Prefer keywords with clear buying intent ("manufacturer", "private label", "cost", "MOQ", "how to start").
-4. Check what currently ranks on Google for the keyword (WebSearch) and write something more complete, more
-   specific and more useful than the top results: real process steps, tables, costs as ranges with sources, checklists.
+## How each post is chosen (Semrush first)
+1. Take the next "todo" keyword from tools/keyword-queue.md (Semrush data). If the Semrush connector is available,
+   re-check it with keyword_research → phrase_these (database "in", columns volume + keyword_difficulty) and
+   phrase_organic (top 10 results) before writing; get 4-6 secondary keywords from phrase_related / phrase_questions
+   (questions also feed the FAQs). If Semrush is not available, use the queue's numbers and say so to the approver.
+2. Never repeat a topic or primary keyword already on /blog/ (check blog/index.html and tools/specs/), and never target
+   a keyword that a service page owns (listed at the bottom of keyword-queue.md).
+3. Rotate the clusters below so service pages get supporting posts evenly.
+4. Check what currently ranks for the keyword (Semrush phrase_organic and/or WebSearch) and write something more
+   complete, more specific and more useful than the top results: real process steps, tables, costs as ranges with
+   sources, checklists.
 
 ## Clusters (pillar page -> supporting topics)
 - Third-party manufacturing (/third-party-cosmetic-manufacturer-india/): third party manufacturing vs own plant;
