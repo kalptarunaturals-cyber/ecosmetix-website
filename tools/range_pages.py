@@ -288,6 +288,9 @@ LABELS = {r["slug"]: r["name"] for r in RANGES}
 LABELS.update({"hair-care-manufacturer":"Hair care manufacturing","skin-care-manufacturer":"Skin care manufacturing",
                "private-label-cosmetics-manufacturer":"Private label cosmetics","sunscreen-manufacturer":"Sunscreen manufacturing"})
 
+TP_ANCHORS = ["third party cosmetic manufacturing", "third-party manufacturing", "cosmetic third party manufacturing",
+              "third party manufacturing in India", "third-party cosmetic manufacturer", "third party skin and hair care manufacturing"]
+
 def build(r):
     url = f"{BASE}/{r['slug']}/"
     t = TEMPLATE
@@ -339,7 +342,7 @@ def build(r):
         f"<div><span class='eyebrow'>Service options</span><h2>Three ways to work with us</h2><div class='rule'></div><ul class='ticks'>"
         f"<li><b>Private label:</b> launch faster from our 100+ proven, graded formulas.</li>"
         f"<li><b>Custom formulation (R&amp;D):</b> built around your actives, claims, texture and target cost.</li>"
-        f"<li><b>Third-party manufacturing:</b> we manufacture, fill and pack your formula or ours.</li></ul></div></div></div></section>"
+        f"<li><b>Third-party manufacturing:</b> we manufacture, fill and pack your formula or ours. See how our <a href='/third-party-cosmetic-manufacturer-india/'>{TP_ANCHORS[RANGES.index(r) % len(TP_ANCHORS)]}</a> service works.</li></ul></div></div></div></section>"
         f"{steps}"
         f"<section class='section-cloud'><div class='wrap'><div class='split' style='align-items:start'><div><span class='eyebrow'>FAQ</span><h2>{esc(r['name'].capitalize())}: questions</h2><div class='rule'></div>"
         f"<p style='margin-top:16px'>Related ranges and guides:</p><ul class='ticks' style='margin-top:8px'>{rel}{blog}<li><a href='/product-ranges/'>All product ranges</a></li></ul></div><div>{faqs}</div></div></div></section>"
