@@ -3,11 +3,27 @@
 Goal: rank first on Google India for third-party / private-label skin care and hair care manufacturing searches,
 and turn readers into product briefs (/product-brief/) and WhatsApp enquiries.
 
+## Semrush unit budget (owner, 1 Dec 2026: use Semrush smartly, never burn units unnecessarily)
+Hard cap: 16,000 API units per month. Target: under ~6,500. Prices (units): phrase_these / phrase_this / phrase_organic
+10 per row; phrase_related / phrase_questions 40 per row; phrase_kdi 50 per row; resource_organic 10 per row;
+position tracking reports 100 per request or 100 per tracked keyword (tracking_position_organic on 37 keywords = 3,700).
+- Per blog post: max ~150 units. One phrase_these call (primary + up to 4 secondary keywords in ONE call, volume + KD)
+  and phrase_organic with display_limit 10. Do NOT call phrase_related / phrase_questions per post: take "People also ask"
+  questions and secondary keywords from free WebSearch instead.
+- Rankings: rely on the free weekly Semrush Position Tracking email (campaign 32173567_5895529, 37 keywords).
+  Do not pull tracking_position_organic through the API. At most once a month: resource_organic for ecosmetix.in,
+  database "in", display_limit 50 (max 500 units).
+- Queue refill (only when tools/keyword-queue.md has fewer than 5 "todo" rows): one phrase_related call with
+  display_limit 15 plus one phrase_these on the shortlist (~900 units), at most twice a month.
+- Never re-run a report whose result is already saved in the repo (keyword-queue.md numbers are good for 60 days).
+- Always set display_limit; never use historical (display_date) data; no competitor or backlink reports unless the owner asks.
+
 ## How each post is chosen (Semrush first)
 1. Take the next "todo" keyword from tools/keyword-queue.md (Semrush data). If the Semrush connector is available,
-   re-check it with keyword_research → phrase_these (database "in", columns volume + keyword_difficulty) and
-   phrase_organic (top 10 results) before writing; get 4-6 secondary keywords from phrase_related / phrase_questions
-   (questions also feed the FAQs). If Semrush is not available, use the queue's numbers and say so to the approver.
+   re-check it with ONE keyword_research → phrase_these call (database "in", columns volume + keyword_difficulty,
+   primary + up to 4 secondary keywords together) and phrase_organic (display_limit 10) before writing; get secondary
+   keywords and FAQ questions from free WebSearch ("People also ask"), not phrase_related / phrase_questions
+   (see the unit budget above). If Semrush is not available, use the queue's numbers and say so to the approver.
 2. Never repeat a topic or primary keyword already on /blog/ (check blog/index.html and tools/specs/), and never target
    a keyword that a service page owns (listed at the bottom of keyword-queue.md).
 3. Rotate the clusters below so service pages get supporting posts evenly.
