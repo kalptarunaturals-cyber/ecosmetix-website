@@ -1,5 +1,11 @@
 {
  "sent_at": "2026-12-02T09:28:44+05:30",
  "thread_id": "1a234e78c2dedf49",
- "subject": "[Approval needed] Ecosmetix blog: Cosmetic Formulation: How a Skin Care or Hair Care Product Is Developed, Step by Step [EBX 2026-12-02]"
+ "subject": "[Approval needed] Ecosmetix blog: Cosmetic Formulation: How a Skin Care or Hair Care Product Is Developed, Step by Step [EBX 2026-12-02]",
+ "approved_at": "2026-12-02T12:20:57+05:30",
+ "approved_via": "owner email reply (Approved) in thread",
+ "published": true,
+ "published_at": "2026-12-02T13:08:00+05:30",
+ "url": "https://www.ecosmetix.in/blog/cosmetic-formulation-step-by-step-guide/",
+ "live_check": "GitHub Pages deploy for d8cdfc8 succeeded; WebFetch check could not run (permission prompt unanswered)"
 }
