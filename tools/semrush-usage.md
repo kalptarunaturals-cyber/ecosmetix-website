@@ -2,7 +2,7 @@
 
 Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 460 units.
 
-**Month-to-date (December 2026): 1,550 / 16,000 units**
+**Month-to-date (December 2026): 1,600 / 16,000 units**
 
 | Date (IST) | Report | Keyword | Lines returned | Units used |
 |---|---|---|---|---|
@@ -18,3 +18,4 @@ Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 4
 | 2026-12-03 | phrase_related | cosmetic contract manufacturers | 5 | 200 (actual, reported by Semrush) |
 
 Note (2026-12-01): actual charges were higher than the planned per-line prices (phrase_organic ~90/line). Planned ~460/post; actual 1,000.
+| 2026-12-03 | phrase_these | selenium sulfide shampoo (+9 keywords, 5 returned) | 5 | 50 (actual, reported by Semrush) |
