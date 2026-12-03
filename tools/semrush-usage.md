@@ -2,7 +2,7 @@
 
 Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 460 units.
 
-**Month-to-date (December 2026): 1,600 / 16,000 units**
+**Month-to-date (December 2026): 2,420 / 16,000 units**
 
 | Date (IST) | Report | Keyword | Lines returned | Units used |
 |---|---|---|---|---|
@@ -19,3 +19,5 @@ Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 4
 
 Note (2026-12-01): actual charges were higher than the planned per-line prices (phrase_organic ~90/line). Planned ~460/post; actual 1,000.
 | 2026-12-03 | phrase_these | selenium sulfide shampoo (+9 keywords, 5 returned) | 5 | 50 (actual, reported by Semrush) |
+| 2026-12-03 | phrase_these + phrase_organic | anti dandruff shampoo manufacturer (+6) | 2 | 120 (actual) |
+| 2026-12-03 | add_position_tracking_keywords | 7 anti-dandruff/selenium keywords added to campaign 32173567_5895529 | 7 | 700 (actual); each tracking_position_organic run now costs 100/keyword more |
