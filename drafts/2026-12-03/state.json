@@ -1,5 +1,11 @@
 {
  "sent_at": "2026-12-03T09:30:18+05:30",
  "thread_id": "1a23a0f5735799c6",
- "subject": "[Approval needed] Ecosmetix blog: Cosmetic Contract Manufacturers: How It Works and What Your Agreement Should Cover [EBX 2026-12-03]"
+ "subject": "[Approval needed] Ecosmetix blog: Cosmetic Contract Manufacturers: How It Works and What Your Agreement Should Cover [EBX 2026-12-03]",
+ "approved_at": "2026-12-03T10:49:40+05:30",
+ "approved_via": "unknown (published 3 Dec)",
+ "published": true,
+ "published_at": "2026-12-03T10:49:40+05:30",
+ "url": "https://www.ecosmetix.in/blog/cosmetic-contract-manufacturers-agreement-guide/",
+ "note": "already published on 3 Dec (commit ae01ff1); state.json had not been updated"
 }
