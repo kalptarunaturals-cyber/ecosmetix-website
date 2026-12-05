@@ -2,7 +2,7 @@
 
 Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 460 units.
 
-**Month-to-date (December 2026): 2,760 / 16,000 units**
+**Month-to-date (December 2026): 3,700 / 16,000 units**
 
 | Date (IST) | Report | Keyword | Lines returned | Units used |
 |---|---|---|---|---|
@@ -23,3 +23,7 @@ Note (2026-12-01): actual charges were higher than the planned per-line prices (
 | 2026-12-03 | add_position_tracking_keywords | 7 anti-dandruff/selenium keywords added to campaign 32173567_5895529 | 7 | 700 (actual); each tracking_position_organic run now costs 100/keyword more |
 | 2026-12-04 | phrase_these | cosmetic packaging manufacturers | 1 | 10 (actual, reported by Semrush) |
 | 2026-12-04 | phrase_organic + phrase_related + phrase_questions (run together) | cosmetic packaging manufacturers / cosmetic packaging | 5 + 5 + 2 | 330 combined (actual, reported by Semrush) |
+| 2026-12-05 | phrase_these | private label beauty products | 1 | 10 (actual, reported by Semrush) |
+| 2026-12-05 | phrase_organic | private label beauty products | 5 | 450 (actual, reported by Semrush) |
+| 2026-12-05 | phrase_related | private label beauty products | 5 | 240 (actual, reported by Semrush) |
+| 2026-12-05 | phrase_questions | private label beauty products | 1 | 240 (as reported by Semrush; run alongside phrase_related) |
