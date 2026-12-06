@@ -2,7 +2,7 @@
 
 Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 460 units.
 
-**Month-to-date (December 2026): 3,700 / 16,000 units**
+**Month-to-date (December 2026): 4,160 / 16,000 units**
 
 | Date (IST) | Report | Keyword | Lines returned | Units used |
 |---|---|---|---|---|
@@ -27,3 +27,8 @@ Note (2026-12-01): actual charges were higher than the planned per-line prices (
 | 2026-12-05 | phrase_organic | private label beauty products | 5 | 450 (actual, reported by Semrush) |
 | 2026-12-05 | phrase_related | private label beauty products | 5 | 240 (actual, reported by Semrush) |
 | 2026-12-05 | phrase_questions | private label beauty products | 1 | 240 (as reported by Semrush; run alongside phrase_related) |
+| 2026-12-06 | phrase_these | how to start a skincare brand | 1 | 10 (actual, reported by Semrush) |
+| 2026-12-06 | phrase_questions | skincare brand | 5 | 150 (actual, reported by Semrush) |
+| 2026-12-06 | phrase_organic (attempt 1, connector error, no data received) | how to start a skincare brand | 0 | 50 (inferred from Semrush balance) |
+| 2026-12-06 | phrase_related (attempt 1, connector error) | how to start a skincare brand | 0 | 0 (balance showed no charge) |
+| 2026-12-06 | phrase_organic + phrase_related (retries, connector error, no data) | how to start a skincare brand / start skincare brand | 0 | 250 (charge not reported; counted conservatively at planned price) |
