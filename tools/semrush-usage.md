@@ -2,7 +2,7 @@
 
 Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 460 units.
 
-**Month-to-date (December 2026): 4,160 / 16,000 units**
+**Month-to-date (December 2026): 4,660 / 16,000 units**
 
 | Date (IST) | Report | Keyword | Lines returned | Units used |
 |---|---|---|---|---|
@@ -32,3 +32,4 @@ Note (2026-12-01): actual charges were higher than the planned per-line prices (
 | 2026-12-06 | phrase_organic (attempt 1, connector error, no data received) | how to start a skincare brand | 0 | 50 (inferred from Semrush balance) |
 | 2026-12-06 | phrase_related (attempt 1, connector error) | how to start a skincare brand | 0 | 0 (balance showed no charge) |
 | 2026-12-06 | phrase_organic + phrase_related (retries, connector error, no data) | how to start a skincare brand / start skincare brand | 0 | 250 (charge not reported; counted conservatively at planned price) |
+| 2026-12-06 | 7-day ranking check: tracking_campaign_dates, tracking_overview_organic, tracking_position_organic (top 100 only) | ecosmetix.in campaign 32173567_5895529 | 3 | 500 (actual, reported by Semrush) |
