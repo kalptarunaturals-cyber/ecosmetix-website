@@ -2,7 +2,7 @@
 
 Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 460 units.
 
-**Month-to-date (December 2026): 4,910 / 16,000 units**
+**Month-to-date (December 2026): 5,010 / 16,000 units**
 
 | Date (IST) | Report | Keyword | Lines returned | Units used |
 |---|---|---|---|---|
@@ -37,3 +37,4 @@ Note (2026-12-01): actual charges were higher than the planned per-line prices (
 | 2026-12-07 | phrase_organic x2 + phrase_related x2 (connector error, no data) | hair oil manufacturer | 0 | 0 (balance confirmed no charge) |
 | 2026-12-07 | phrase_questions | hair oil | 5 | 200 (actual, reported by Semrush) |
 | 2026-12-07 | phrase_these (5 secondary candidates, in place of failed phrase_related) | hair oil manufacturers in india +4 | 4 | 40 (actual, reported by Semrush) |
+| 2026-12-07 | site audit snapshots + issue_details (45, 12) | ecosmetix.in audit fixes | 3 | 100 (actual, reported by Semrush) |
