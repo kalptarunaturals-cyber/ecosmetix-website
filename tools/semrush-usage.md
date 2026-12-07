@@ -2,7 +2,7 @@
 
 Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 460 units.
 
-**Month-to-date (December 2026): 4,660 / 16,000 units**
+**Month-to-date (December 2026): 4,910 / 16,000 units**
 
 | Date (IST) | Report | Keyword | Lines returned | Units used |
 |---|---|---|---|---|
@@ -33,3 +33,7 @@ Note (2026-12-01): actual charges were higher than the planned per-line prices (
 | 2026-12-06 | phrase_related (attempt 1, connector error) | how to start a skincare brand | 0 | 0 (balance showed no charge) |
 | 2026-12-06 | phrase_organic + phrase_related (retries, connector error, no data) | how to start a skincare brand / start skincare brand | 0 | 250 (charge not reported; counted conservatively at planned price) |
 | 2026-12-06 | 7-day ranking check: tracking_campaign_dates, tracking_overview_organic, tracking_position_organic (top 100 only) | ecosmetix.in campaign 32173567_5895529 | 3 | 500 (actual, reported by Semrush) |
+| 2026-12-07 | phrase_these | hair oil manufacturer | 1 | 10 (actual, reported by Semrush) |
+| 2026-12-07 | phrase_organic x2 + phrase_related x2 (connector error, no data) | hair oil manufacturer | 0 | 0 (balance confirmed no charge) |
+| 2026-12-07 | phrase_questions | hair oil | 5 | 200 (actual, reported by Semrush) |
+| 2026-12-07 | phrase_these (5 secondary candidates, in place of failed phrase_related) | hair oil manufacturers in india +4 | 4 | 40 (actual, reported by Semrush) |

@@ -25,7 +25,7 @@ Skip a row (status "skip: <reason>") if an existing post or service page already
 | 15 | difference between private label and white label | 320 | 45 | Harder keyword; write once the site has more authority. Must be clearly different from the private label vs contract vs custom post | /private-label-cosmetics-manufacturer/ | later (KD 45) |
 | 16 | ayurvedic skin care products manufacturers | 210 | 8 | Owned by the service page /ayurvedic-herbal-cosmetics-manufacturer/ | - | skip: service page owns it |
 | 10 | private label skin care | 70 | 0 | Skip if too close to /blog/private-label-skin-care-manufacturer-india/ | /private-label-cosmetics-manufacturer/ | skip: existing post covers it |
-| 11 | hair oil manufacturer | 210 | 13 | Herbal and hair oil manufacturing for brands: oil blends, botanicals, packs, stability (owner confirmed, 29 Nov 2026) | /ayurvedic-herbal-cosmetics-manufacturer/ | todo |
+| 11 | hair oil manufacturer | 210 | 13 | Herbal and hair oil manufacturing for brands: oil blends, botanicals, packs, stability (owner confirmed, 29 Nov 2026) | /ayurvedic-herbal-cosmetics-manufacturer/ | drafted 2026-12-07 |
 | 12 | top 10 cosmetic manufacturing companies in india | 140 | 10 | A top-10 list would have to name competitors, which is not allowed | - | skip: would name competitors |
 
 Keywords handled by service pages, not blog posts (do not write posts for these, to avoid competing with our own pages):
