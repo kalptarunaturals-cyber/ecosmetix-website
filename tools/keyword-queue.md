@@ -27,6 +27,14 @@ Skip a row (status "skip: <reason>") if an existing post or service page already
 | 10 | private label skin care | 70 | 0 | Skip if too close to /blog/private-label-skin-care-manufacturer-india/ | /private-label-cosmetics-manufacturer/ | skip: existing post covers it |
 | 11 | hair oil manufacturer | 210 | 13 | Herbal and hair oil manufacturing for brands: oil blends, botanicals, packs, stability (owner confirmed, 29 Nov 2026) | /ayurvedic-herbal-cosmetics-manufacturer/ | drafted 2026-12-07 |
 | 12 | top 10 cosmetic manufacturing companies in india | 140 | 10 | A top-10 list would have to name competitors, which is not allowed | - | skip: would name competitors |
+| 17 | cosmetic manufacturing companies | 590 | 9 | Types of cosmetic manufacturing companies, licence checks (COS-8), shortlisting funnel and plant-visit checklist; no named list (refill 2026-12-08, seed "cosmetic manufacturer") | /third-party-cosmetic-manufacturer-india/ | drafted 2026-12-08 |
+| 18 | cosmetic manufacturers | 2400 | 20 | Head term close to the home page target 'cosmetic manufacturer in India' | - | skip: home page owns it (2026-12-08) |
+| 19 | cosmetic products manufacturer | 880 | 14 | Near-identical to row 7 / home page target | - | skip: home page owns it (2026-12-08) |
+| 20 | cosmetic manufacturer in ahmedabad | 720 | 7 | City search; plant is in Ambala | - | skip: wrong location (2026-12-08) |
+| 21 | cosmetics manufacturers in surat | 590 | 10 | City search; plant is in Ambala | - | skip: wrong location (2026-12-08) |
+| 22 | cosmetic manufacturers in gujarat | 480 | 15 | State search; plant is in Haryana | - | skip: wrong location (2026-12-08) |
+| 23 | cosmetic manufacturers in mumbai | 480 | 7 | City search; plant is in Ambala | - | skip: wrong location (2026-12-08) |
+| 24 | private label cosmetic manufacturers | 480 | 10 | Owned by /private-label-cosmetics-manufacturer/ | - | skip: service page owns it (2026-12-08) |
 
 Keywords handled by service pages, not blog posts (do not write posts for these, to avoid competing with our own pages):
 third party cosmetic manufacturers (480), cosmetic third party manufacturing (390), third party cosmetic manufacturers in india (390),
