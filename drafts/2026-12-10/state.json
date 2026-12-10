@@ -3,5 +3,10 @@
  "thread_id": "1a25dc3d08566dd2",
  "subject": "[Approval needed] Ecosmetix blog: White Label vs Private Label Cosmetics: Why We Customise Every Formula Instead of Copy-Pasting One [EBX 2026-12-10]",
  "owner_requested": "Topic requested by the owner in chat on 10 Dec 2026 (white label vs custom label, customised formulas). Today's draft is already written: the daily writing task must not overwrite or replace this folder.",
- "publish_without_approval": "Owner instruction 9 Dec 2026: publish the 10 Dec draft at about 1:20 PM IST without waiting for APPROVE (one-off scheduled task)."
+ "publish_without_approval": "Owner instruction 9 Dec 2026: publish the 10 Dec draft at about 1:20 PM IST without waiting for APPROVE (one-off scheduled task).",
+ "approved_via": "owner instruction in chat on 10 Dec 2026: post now without approval",
+ "published": true,
+ "published_at": "2026-12-10T08:03:13+05:30",
+ "url": "https://www.ecosmetix.in/blog/white-label-vs-private-label-cosmetics/",
+ "live_check": "confirmed live 2026-12-10 (WebFetch, H1 matches)"
 }
