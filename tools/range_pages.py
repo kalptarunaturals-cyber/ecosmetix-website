@@ -18,8 +18,8 @@ def esc(s):
 
 RANGES = [
  dict(slug="ayurvedic-herbal-cosmetics-manufacturer", name="Ayurvedic and herbal cosmetics manufacturing", hero="model_glow.webp", pack="third-party-skin-care",
-  title="Ayurvedic Skin Care Products Manufacturer India | Ecosmetix",
-  desc="Ayurvedic and herbal skin, hair and body care made as cosmetics under our cosmetic manufacturing licence in Ambala. Private label and custom formulation.",
+  title="Ayurvedic Skin Care & Herbal Products Manufacturer | Ecosmetix",
+  desc="Herbal products manufacturer for ayurvedic skin, hair and body care, made as cosmetics under our cosmetic licence in Ambala. Private label and custom.",
   h1="Ayurvedic skin care products manufacturer for brands in India",
   lead="Herbal and Ayurveda-inspired face, hair and body care, made under our cosmetic manufacturing licence in Ambala, Haryana.",
   intro="Many brands want the heritage of Ayurveda with the reliability of modern cosmetic science. Ecosmetix develops and manufactures ayurvedic and herbal skin care, hair care and body care as cosmetics, under our cosmetic manufacturing licence. Our R&amp;D team pairs traditional botanicals with stable bases, sound preservation and testing, so each product feels right, stays stable on the shelf and carries only the claims your test reports support. Start from our private label formulas or brief a custom herbal range, and we take it from sample to filled pack as your third-party manufacturer. We make these products as cosmetics only, not as ayurvedic medicines.",
@@ -186,7 +186,7 @@ RANGES = [
   related=["pregnancy-care-products-manufacturer","anti-pigmentation-serum-manufacturer","baby-care-products-manufacturer"]),
 
  dict(slug="lip-balm-manufacturer", name="Lip care manufacturing", hero="product_lineup.webp", pack="lip-balm",
-  title="Lip Balm Manufacturer India | Lip Care | Ecosmetix",
+  title="Lip Balm Manufacturers in India | Lip Care | Ecosmetix",
   desc="Lip balm and lip care manufacturer in India: lip balms, tinted balms, lip masks, scrubs and serums in stick, tube and pot formats. Private label and R&D.",
   h1="Lip balm and lip care manufacturer",
   lead="Nourishing balms, tints, masks and scrubs in stick, tube and pot formats.",
