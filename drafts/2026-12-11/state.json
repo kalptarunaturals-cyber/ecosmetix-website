@@ -3,5 +3,9 @@
  "thread_id": "1a2633e6bdd2a6e6",
  "subject": "[Approval needed] Ecosmetix blog: Cosmetic Quality Control: How Every Batch Is Checked Before Dispatch [EBX 2026-12-11]",
  "approved_at": "2026-12-11T09:55:45+05:30",
- "approved_via": "email reply \"Approved.\" from info@ecosmetix.in (msg 1a26359c664c37e6); waiting for the 1 PM IST run to publish"
+ "approved_via": "email reply \"Approved.\" from info@ecosmetix.in (msg 1a26359c664c37e6); waiting for the 1 PM IST run to publish",
+ "published": true,
+ "published_at": "2026-12-11T13:11:22+05:30",
+ "url": "https://www.ecosmetix.in/blog/cosmetic-quality-control-batch-checks-guide/",
+ "live_check": "confirmed live 2026-12-11 (WebFetch, H1 matches); Published reply sent (msg 1a2640ca013e9ca8)"
 }
