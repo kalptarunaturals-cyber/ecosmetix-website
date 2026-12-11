@@ -35,6 +35,13 @@ Skip a row (status "skip: <reason>") if an existing post or service page already
 | 22 | cosmetic manufacturers in gujarat | 480 | 15 | State search; plant is in Haryana | - | skip: wrong location (2026-12-08) |
 | 23 | cosmetic manufacturers in mumbai | 480 | 7 | City search; plant is in Ambala | - | skip: wrong location (2026-12-08) |
 | 24 | private label cosmetic manufacturers | 480 | 10 | Owned by /private-label-cosmetics-manufacturer/ | - | skip: service page owns it (2026-12-08) |
+| 25 | third party cosmetic manufacturers | 480 | 7 | Refill 2026-12-11, seed "third party cosmetic" | - | skip: service page owns it (2026-12-11) |
+| 26 | cosmetic third party manufacturing | 390 | 8 | Refill 2026-12-11 | - | skip: service page owns it (2026-12-11) |
+| 27 | third party cosmetic manufacturers in india | 390 | 12 | Refill 2026-12-11 | - | skip: service page owns it (2026-12-11) |
+| 28 | third party manufacturing cosmetics | 140 | 7 | Refill 2026-12-11 | - | skip: service page owns it (2026-12-11) |
+| 29 | cosmetic quality control | 30 | 0 | QC checkpoints for every batch, tests by product type, reading a COA, deviations, questions to ask (checked with phrase_these 2026-12-11) | /third-party-cosmetic-manufacturer-india/ | drafted 2026-12-11 |
+| 30 | cosmetic manufacturing process | 20 | 0 | Production floor walkthrough: weighing, phases, emulsifying, cooling, filling, packing. Must differ from the formulation and QC posts | /third-party-cosmetic-manufacturer-india/ | todo |
+| 31 | cosmetic product testing | 20 | 0 | Which tests a brand needs before launch (safety, stability, claims) and who does them. Must differ from QC and stability posts | /custom-cosmetic-formulation/ | todo |
 
 Keywords handled by service pages, not blog posts (do not write posts for these, to avoid competing with our own pages):
 third party cosmetic manufacturers (480), cosmetic third party manufacturing (390), third party cosmetic manufacturers in india (390),
