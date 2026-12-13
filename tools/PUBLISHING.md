@@ -46,3 +46,12 @@ hosting. GitHub Pages cannot run PHP, so these need a new home before the DNS sw
 ## Domain
 The site's canonical host is `www.ecosmetix.in`. When switching, add a `CNAME` file containing
 `www.ecosmetix.in`, keep `.nojekyll`, and change only the website DNS records at GoDaddy (never MX or email records).
+
+## Search and AI indexing (automatic)
+`.github/workflows/indexnow.yml` runs on every push to `main`: it rebuilds `llms.txt` from `sitemap.xml`
+(`tools/build_llms.py`), waits for Pages to publish, then submits the changed pages to IndexNow
+(`tools/indexnow.py`), which notifies Bing (and through it ChatGPT Search, Copilot, DuckDuckGo) plus Yandex,
+Seznam, Naver and Yep. Run it manually from the Actions tab to resubmit every sitemap URL.
+The IndexNow key file is `/13936ad0a878465ba000ebd6dca60166.txt`; do not delete it.
+`robots.txt` explicitly allows search and AI crawlers (Googlebot, Bingbot, OAI-SearchBot, GPTBot,
+PerplexityBot, ClaudeBot, Google-Extended, Applebot and others).

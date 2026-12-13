@@ -1,0 +1,43 @@
+name: Search and AI indexing (IndexNow + llms.txt)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+
+      - name: Refresh llms.txt from sitemap
+        run: |
+          python3 tools/build_llms.py
+          if ! git diff --quiet -- llms.txt; then
+            git config user.name "ecosmetix-bot"
+            git config user.email "info@ecosmetix.in"
+            git add llms.txt
+            git commit -m "Refresh llms.txt"
+            git push
+          fi
+
+      - name: Wait for GitHub Pages to publish
+        run: sleep 120
+
+      - name: Submit changed pages to IndexNow (Bing, Yandex, Seznam, Naver, Yep)
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 tools/indexnow.py --all
+          else
+            python3 tools/indexnow.py --since "${{ github.event.before }}"
+          fi
