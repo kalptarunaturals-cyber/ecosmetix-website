@@ -2,5 +2,12 @@
  "sent_at": "2026-12-12T09:25:55+05:30",
  "thread_id": "1a268648ca69f55a",
  "subject": "[Approval needed] Ecosmetix blog: Cosmetic Manufacturing Process: How a Cream, Gel or Shampoo Is Made, Stage by Stage [EBX 2026-12-12]",
- "empty_reply_seen": "msg 1a26891686a55a26 from info@ecosmetix.in at 2026-12-12T10:14:37+05:30 contained only the signature and quoted draft (no APPROVE, no changes); not treated as approval or change request"
+ "empty_reply_seen": "msg 1a26891686a55a26 from info@ecosmetix.in at 2026-12-12T10:14:37+05:30 contained only the signature and quoted draft (no APPROVE, no changes); not treated as approval or change request",
+ "approved_at": "2026-12-13T18:10:00+05:30",
+ "approved_via": "owner approval in the live Claude session ('approved', 'go ahead')",
+ "published": true,
+ "published_at": "2026-12-13T18:12:00+05:30",
+ "url": "https://www.ecosmetix.in/blog/cosmetic-manufacturing-process-step-by-step/",
+ "live_check": "confirmed live 2026-12-13 (WebFetch, H1 matches, index,follow); Published reply sent (msg 1a26f6dc03b1028b)",
+ "indexing": "IndexNow key file /13936ad0a878465ba000ebd6dca60166.txt added; URL submitted to api.indexnow.org 2026-12-13; sitemap.xml updated"
 }
