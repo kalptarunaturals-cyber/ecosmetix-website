@@ -1,5 +1,12 @@
 {
  "sent_at": "2026-12-14T09:27:39+05:30",
  "thread_id": "1a272b2db1c29826",
- "subject": "[Approval needed] Ecosmetix blog: Cosmetic Product Testing: Which Tests Your Product Needs Before Launch [EBX 2026-12-14]"
+ "subject": "[Approval needed] Ecosmetix blog: Cosmetic Product Testing: Which Tests Your Product Needs Before Launch [EBX 2026-12-14]",
+ "approved_at": "2026-12-14T11:11:13+05:30",
+ "approved_via": "owner approval in the live Claude session ('approved', then chose 'Publish now')",
+ "published": true,
+ "published_at": "2026-12-14T11:11:13+05:30",
+ "url": "https://www.ecosmetix.in/blog/cosmetic-product-testing-before-launch-india/",
+ "main_commit": "96fc0ec",
+ "live_check": "not confirmed from this session (site fetch needs permission); push to main succeeded, sitemap.xml updated, IndexNow workflow runs on push"
 }
