@@ -2,7 +2,7 @@
 
 Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 460 units.
 
-**Month-to-date (December 2026): 5,870 / 16,000 units**
+**Month-to-date (December 2026): 6,130 / 16,000 units**
 
 | Date (IST) | Report | Keyword | Lines returned | Units used |
 |---|---|---|---|---|
@@ -48,3 +48,7 @@ Note (2026-12-01): actual charges were higher than the planned per-line prices (
 | 2026-12-12 | phrase_questions | cosmetic manufacturing (first attempt on 'cosmetic manufacturing process' errored, no charge) | 5 | 200 (actual, reported by Semrush) |
 | 2026-12-12 | phrase_organic x2 + phrase_related x2 (connector error, no data) | cosmetic manufacturing process / cosmetic manufacturing | 0 | 0 (balance confirmed no charge) |
 | 2026-12-12 | phrase_these (5 secondary candidates, in place of failed phrase_related) | how to manufacture cosmetics +4 | 5 | 50 (actual, reported by Semrush) |
+| 2026-12-14 | phrase_these | cosmetic product testing | 1 | 10 (actual, reported by Semrush) |
+| 2026-12-14 | phrase_questions | cosmetic testing | 5 | 200 (actual, reported by Semrush) |
+| 2026-12-14 | phrase_organic x3 + phrase_related x2 (connector error / one validation error, no data) | cosmetic product testing / cosmetic testing | 0 | 0 (balance confirmed no charge: 14,740 -> 14,540 -> 14,490) |
+| 2026-12-14 | phrase_these (6 secondary candidates, in place of failed phrase_related) | cosmetic testing; cosmetic testing lab; cosmetic safety testing; cosmetic testing laboratory in india; preservative efficacy test; dermatological testing | 5 | 50 (actual, reported by Semrush) |
