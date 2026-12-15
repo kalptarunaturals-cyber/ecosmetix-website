@@ -3,5 +3,10 @@
  "thread_id": "1a277dc04cf4a3ce",
  "subject": "[Approval needed] Ecosmetix blog: Herbal Cosmetics: Meaning, Examples and How to Make a Range That Lasts [EBX 2026-12-15]",
  "approved_at": "2026-12-15T10:03:44+05:30",
- "approved_via": "email reply \"Approved\" from info@ecosmetix.in (msg 1a277fa8508a2193); waiting for the 1 PM IST run to publish"
+ "approved_via": "email reply \"Approved\" from info@ecosmetix.in (msg 1a277fa8508a2193)",
+ "published": true,
+ "published_at": "2026-12-15T13:04:30+05:30",
+ "url": "https://www.ecosmetix.in/blog/herbal-cosmetics-meaning-examples-india/",
+ "main_commit": "7123569",
+ "live_check": "page not opened from this session (WebFetch permission request timed out twice); GitHub Pages deployment 8560373248 containing the post succeeded 13:04 IST; Published reply sent (msg 1a278aa84f7d9dac)"
 }
