@@ -330,7 +330,8 @@ def render(spec, repo='.', absolute=False):
                         'description': spec['description'], 'image': img, 'datePublished': spec['date'],
                         'dateModified': spec['date'], 'inLanguage': 'en-IN', 'mainEntityOfPage': url,
                         'keywords': ', '.join([spec['primary_keyword']] + spec.get('secondary_keywords', [])),
-                        'author': {'@type': 'Organization', 'name': 'Ecosmetix R&D team', '@id': SITE + '/#org'},
+                        'author': {'@type': 'Organization', 'name': 'Ecosmetix R&D team', 'url': SITE + '/about/#nikunj-bali',
+                                   'parentOrganization': {'@id': SITE + '/#org'}},
                         'publisher': {'@id': SITE + '/#org'}})
     g['@graph'].append({'@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE + '/'},
@@ -344,7 +345,7 @@ def render(spec, repo='.', absolute=False):
     s = strip_stale_schema(s)
     # hero + article
     s = re.sub(r"(<span class='eyebrow'>Ecosmetix blog</span><h1[^>]*>).*?(</h1>)", lambda mm: mm.group(1) + esc(spec['title']) + mm.group(2), s, count=1, flags=re.S)
-    s = re.sub(r"(<p class='post-meta'[^>]*>).*?(</p>)", lambda mm: mm.group(1) + nice_date(spec['date']) + ' &middot; By the Ecosmetix R&amp;D team' + mm.group(2), s, count=1, flags=re.S)
+    s = re.sub(r"(<p class='post-meta'[^>]*>).*?(</p>)", lambda mm: mm.group(1) + nice_date(spec['date']) + " &middot; By the <a href='/about/#nikunj-bali'>Ecosmetix R&amp;D team</a>" + mm.group(2), s, count=1, flags=re.S)
     hero = "<div class='photo' style='margin-bottom:30px'><img src='%s' alt='%s' width='1200' height='675' fetchpriority='high' decoding='async'></div>" % (spec['image'], esc(spec['image_alt']))
     s = re.sub(r"<article class='post'>.*?</article>", lambda mm: "<article class='post'>" + hero + article_html(spec) + '</article>', s, count=1, flags=re.S)
     if absolute:
