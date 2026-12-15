@@ -13,8 +13,11 @@ points to GitHub. Until the GoDaddy DNS is switched, the live site is still the 
    This writes `blog/<slug>/index.html`, adds the card to the top of `blog/index.html` and adds the URL to `sitemap.xml`.
 5. Commit ("Publish blog: <title>") and push to `main`.
 
-## Daily automatic flow (all run by Claude scheduled tasks, no PC needed)
-1. ~9:15 AM IST: the writing task researches a topic (tools/blog-plan.md), writes `drafts/<YYYY-MM-DD>/spec.json`
+## Automatic flow: two posts a week, Tuesday and Friday (Claude scheduled tasks, no PC needed)
+Pace changed from daily on 15 Dec 2026: Google's spam policy covers pages produced at scale, so fewer, better posts.
+Every post needs something other sites do not have: Ecosmetix test data, trial results, plant practice or photos
+already on the site or supplied by the owner. Never invent it.
+1. ~9:15 AM IST, Tue and Fri: the writing task researches a topic (tools/blog-plan.md), writes `drafts/<YYYY-MM-DD>/spec.json`
    on the `drafts` branch (not public) and emails the draft for approval from kalptarunaturals@gmail.com (Gmail
    connector) to info@ecosmetix.in, subject "[Approval needed] Ecosmetix blog: <title> [EBX <date>]".
 2. The owner replies from info@ecosmetix.in: APPROVE, or the changes wanted.
@@ -25,7 +28,7 @@ points to GitHub. Until the GoDaddy DNS is switched, the live site is still the 
 Google app password as the MAIL_APP_PASSWORD secret and its workflow is not installed.)
 
 ## Rules for every post
-- 1,500–2,600 words of article (body + FAQs + references), at least 4 H2s, primary keyword in
+- As long as the question needs and no longer (tool limits: 700–2,600 words); never pad. At least 4 H2s, primary keyword in
   seo_title (≤60 chars, keyword first), H1, slug, first 100 words, two H2s, and the 140–158 char meta description.
 - At least 2 charts/diagrams/tables drawn by us (inline SVG or HTML tables). No images copied from other websites.
 - 6–8 FAQs, 3–6 credible sources, at least 3 internal links (service pages, /product-brief/, other posts).

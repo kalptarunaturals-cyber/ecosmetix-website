@@ -35,7 +35,7 @@ import html, json, os, re, sys, datetime
 
 SITE = 'https://www.ecosmetix.in'
 SHELL = 'blog/how-to-write-cosmetic-product-brief/index.html'
-WORD_MIN, WORD_MAX = 1500, 2600
+WORD_MIN, WORD_MAX = 700, 2600  # Google has no preferred length: stop when the question is answered
 
 
 def load(p):

@@ -49,7 +49,7 @@ position tracking reports 100 per request or 100 per tracked keyword (tracking_p
   Himachal, Uttarakhand, Rajasthan; why manufacture in Ambala.
 
 ## On-page checklist (enforced by tools/blog_tool.py check)
-- 1,500-2,600 words; primary keyword in SEO title (first), H1, slug, first 100 words, 2+ H2s and the meta description.
+- As long as the question needs, no padding (tool limits 700-2,600 words); primary keyword in SEO title (first), H1, slug, first 100 words, 2+ H2s and the meta description.
 - 2+ charts/diagrams/tables made by us (inline SVG or HTML tables). No copied images.
 - 6-8 FAQs written from real "People also ask" style questions (FAQPage schema is added automatically).
 - 3-6 credible sources (government, standards bodies, peer-reviewed papers, industry bodies).
