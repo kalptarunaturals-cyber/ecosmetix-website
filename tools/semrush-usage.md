@@ -54,3 +54,4 @@ Note (2026-12-01): actual charges were higher than the planned per-line prices (
 | 2026-12-14 | phrase_these (6 secondary candidates, in place of failed phrase_related) | cosmetic testing; cosmetic testing lab; cosmetic safety testing; cosmetic testing laboratory in india; preservative efficacy test; dermatological testing | 5 | 50 (actual, reported by Semrush) |
 | 2026-12-15 | phrase_fullsearch (queue refill, seed "herbal cosmetics", vol>49, KD<31) | herbal cosmetics | 10 | 200 (actual, reported by Semrush) |
 | 2026-12-15 | phrase_these + phrase_organic + phrase_related + phrase_questions (run together) | herbal cosmetics | 1 + 5 + 5 + 5 | 460 combined (actual, reported by Semrush; balance 10,980 -> 10,520) |
+| 2026-12-15 | resource_organic (ranking check) | ecosmetix.in | 6 | 60 (actual, reported by Semrush; balance 10,460) |
