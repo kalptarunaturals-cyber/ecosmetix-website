@@ -2,7 +2,7 @@
 
 Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 460 units.
 
-**Month-to-date (December 2026): 6,130 / 16,000 units**
+**Month-to-date (December 2026): 6,790 / 16,000 units**
 
 | Date (IST) | Report | Keyword | Lines returned | Units used |
 |---|---|---|---|---|
@@ -52,3 +52,5 @@ Note (2026-12-01): actual charges were higher than the planned per-line prices (
 | 2026-12-14 | phrase_questions | cosmetic testing | 5 | 200 (actual, reported by Semrush) |
 | 2026-12-14 | phrase_organic x3 + phrase_related x2 (connector error / one validation error, no data) | cosmetic product testing / cosmetic testing | 0 | 0 (balance confirmed no charge: 14,740 -> 14,540 -> 14,490) |
 | 2026-12-14 | phrase_these (6 secondary candidates, in place of failed phrase_related) | cosmetic testing; cosmetic testing lab; cosmetic safety testing; cosmetic testing laboratory in india; preservative efficacy test; dermatological testing | 5 | 50 (actual, reported by Semrush) |
+| 2026-12-15 | phrase_fullsearch (queue refill, seed "herbal cosmetics", vol>49, KD<31) | herbal cosmetics | 10 | 200 (actual, reported by Semrush) |
+| 2026-12-15 | phrase_these + phrase_organic + phrase_related + phrase_questions (run together) | herbal cosmetics | 1 + 5 + 5 + 5 | 460 combined (actual, reported by Semrush; balance 10,980 -> 10,520) |

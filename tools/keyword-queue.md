@@ -42,6 +42,16 @@ Skip a row (status "skip: <reason>") if an existing post or service page already
 | 29 | cosmetic quality control | 30 | 0 | QC checkpoints for every batch, tests by product type, reading a COA, deviations, questions to ask (checked with phrase_these 2026-12-11) | /third-party-cosmetic-manufacturer-india/ | drafted 2026-12-11 |
 | 30 | cosmetic manufacturing process | 20 | 0 | Production floor walkthrough: weighing, phases, emulsifying, cooling, filling, packing. Must differ from the formulation and QC posts | /third-party-cosmetic-manufacturer-india/ | drafted 2026-12-12 (Semrush 12 Dec: vol 20, KD 0) |
 | 31 | cosmetic product testing | 20 | 0 | Which tests a brand needs before launch (safety, stability, claims) and who does them. Must differ from QC and stability posts | /custom-cosmetic-formulation/ | published 2026-12-14 (Semrush 14 Dec: vol 20, KD 0) |
+| 32 | herbal cosmetics | 1300 | 20 | Meaning, examples by product type, safety, how they are made, powder preservation, claims. Must differ from posts 2a and 2b | /ayurvedic-herbal-cosmetics-manufacturer/ | drafted 2026-12-15 |
+| 33 | herbal cosmetics definition | 260 | 18 | Refill 2026-12-15, seed "herbal cosmetics" | - | skip: covered by the row 32 post (2026-12-15) |
+| 34 | herbal cosmetics example | 210 | 18 | Refill 2026-12-15, seed "herbal cosmetics" | - | skip: covered by the row 32 post (2026-12-15) |
+| 35 | herbal cosmetic products | 170 | 17 | Refill 2026-12-15, seed "herbal cosmetics" | - | skip: covered by the row 32 post (2026-12-15) |
+| 36 | what is herbal cosmetics | 170 | 12 | Refill 2026-12-15, seed "herbal cosmetics" | - | skip: covered by the row 32 post (2026-12-15) |
+| 37 | herbal cosmetic background | 320 | 27 | Refill 2026-12-15, seed "herbal cosmetics" | - | skip: image search (2026-12-15) |
+| 38 | herbal cosmetics slideshare | 320 | 29 | Refill 2026-12-15, seed "herbal cosmetics" | - | skip: looking for another site (2026-12-15) |
+| 39 | ayurshop hsr layout ayurvedic medicines & herbal cosmetics shop | 210 | 8 | Refill 2026-12-15, seed "herbal cosmetics" | - | skip: a specific shop (2026-12-15) |
+| 40 | hindustan herbal cosmetics | 210 | 30 | Refill 2026-12-15, seed "herbal cosmetics" | - | skip: another company's name (2026-12-15) |
+| 41 | sogo cure shri anand herbal cosmetics i | 210 | 29 | Refill 2026-12-15, seed "herbal cosmetics" | - | skip: another company's name (2026-12-15) |
 
 Keywords handled by service pages, not blog posts (do not write posts for these, to avoid competing with our own pages):
 third party cosmetic manufacturers (480), cosmetic third party manufacturing (390), third party cosmetic manufacturers in india (390),
