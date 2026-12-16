@@ -29,7 +29,7 @@ RANGES = [
         ("Do you make ayurvedic medicines?","No. Ayurvedic medicines, and any product that claims to treat or cure a condition, need a separate ayurvedic drug manufacturing licence under the Drugs and Cosmetics Rules. Ecosmetix makes cosmetics only, and we help you keep your label and claims within the cosmetic rules."),
         ("Which claims can an herbal cosmetic make?","Claims about appearance, feel and care, supported by test reports for your final formula. Our team reviews your artwork and claims before production, so the pack matches what the product is and what its reports show."),
         ("Can I bring my own herbal formula?","Yes. Share the formula and specifications; our team reviews it for stability, preservation, scale-up and raw-material availability before trial batches."),
-        ("What is the MOQ for herbal products?","MOQ depends on the product, the botanicals used and the pack size. Share your SKU sizes and launch volume in the brief and we confirm MOQ and costing.")],
+        ("What is the MOQ for herbal products?","Our MOQ starts from 500 pieces per product. The exact minimum depends on the product, the botanicals used and the pack size. Share your SKU sizes and launch volume in the brief and we confirm MOQ and costing.")],
   related=["skin-care-manufacturer","hair-care-manufacturer","face-wash-manufacturer"]),
  dict(slug="baby-care-products-manufacturer", name="Baby care manufacturing", hero="baby.webp", pack="baby-care",
   title="Baby Care Products Manufacturer India | Ecosmetix",
@@ -42,7 +42,7 @@ RANGES = [
   faqs=[("Do you make fragrance-free baby products?","Yes. Every baby formula can be made fragrance-free or with a mild, baby-appropriate fragrance."),
         ("Can baby products carry 'dermatologically tested'?","Only when a test report for your final formula is on file. We help arrange safety and tolerance testing so the claim on your pack is supported."),
         ("Can I launch a full baby range at once?","Yes. Wash, shampoo, lotion, cream, oil and diaper cream can be developed as one matched range with shared packaging."),
-        ("What is the MOQ for baby care?","MOQ depends on product and pack size. Share your SKU sizes and launch volume in the brief and we confirm MOQ and costing.")],
+        ("What is the MOQ for baby care?","Our MOQ starts from 500 pieces per product. The exact minimum depends on product and pack size. Share your SKU sizes and launch volume in the brief and we confirm MOQ and costing.")],
   related=["kids-care-products-manufacturer","pregnancy-care-products-manufacturer","body-lotion-manufacturer"]),
 
  dict(slug="kids-care-products-manufacturer", name="Kids care manufacturing", hero="baby.webp", pack="kids-care",
@@ -182,7 +182,7 @@ RANGES = [
   faqs=[("Do you make lotions for bumpy skin?","Yes, including smoothing lotions with lactic acid and urea."),
         ("Which packs do you fill?","Pump bottles, tubes and jars across common sizes."),
         ("Can I launch a matched wash and lotion?","Yes. Many brands launch a body wash and lotion pair for one concern."),
-        ("What is the MOQ?","MOQ depends on product and pack size; share your SKU sizes and launch volume and we confirm.")],
+        ("What is the MOQ?","Our MOQ starts from 500 pieces per product. The exact minimum depends on product and pack size; share your SKU sizes and launch volume and we confirm.")],
   related=["pregnancy-care-products-manufacturer","anti-pigmentation-serum-manufacturer","baby-care-products-manufacturer"]),
 
  dict(slug="lip-balm-manufacturer", name="Lip care manufacturing", hero="product_lineup.webp", pack="lip-balm",

@@ -64,3 +64,6 @@ Every page has its own 1200x630 JPG at `/assets/img/social/<slug>.jpg`, made by 
 and set as `og:image` / `twitter:image`. `tools/blog_tool.py build` makes it for each new post: commit
 `assets/img/social/` with the post. `assets/img/og-image.jpg` and `assets/img/logo_color.png` (logo in the
 Organization schema) must stay in the repo.
+
+## MOQ (owner, 16 Dec 2026)
+Our MOQ starts from 500 pieces per product; the exact minimum depends on product, pack and customisation. Use this wording; never say we do not publish an MOQ.
