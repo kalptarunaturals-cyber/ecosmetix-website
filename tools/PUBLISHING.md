@@ -4,12 +4,12 @@ This repository is a copy of the live ecosmetix.in site, served by GitHub Pages 
 the `main` branch. Every push to `main` goes live in about 1–2 minutes once the domain
 points to GitHub. Until the GoDaddy DNS is switched, the live site is still the GoDaddy copy.
 
-## Publishing an approved blog post
+## Publishing a blog post
 1. Write the spec JSON at `tools/specs/<date>-<slug>.json` (fields are listed at the top of `tools/blog_tool.py`).
 2. Check it: `python3 tools/blog_tool.py check tools/specs/<date>-<slug>.json`
-3. Preview for approval: `python3 tools/blog_tool.py preview tools/specs/<date>-<slug>.json preview.html`
+3. Preview: `python3 tools/blog_tool.py preview tools/specs/<date>-<slug>.json preview.html`
    (absolute links to https://www.ecosmetix.in so it renders standalone; do not commit it).
-4. After approval, build in place: `python3 tools/blog_tool.py build tools/specs/<date>-<slug>.json`
+4. Build in place: `python3 tools/blog_tool.py build tools/specs/<date>-<slug>.json`
    This writes `blog/<slug>/index.html`, adds the card to the top of `blog/index.html` and adds the URL to `sitemap.xml`.
 5. Commit ("Publish blog: <title>") and push to `main`.
 
@@ -17,13 +17,14 @@ points to GitHub. Until the GoDaddy DNS is switched, the live site is still the 
 Pace changed from daily on 15 Dec 2026: Google's spam policy covers pages produced at scale, so fewer, better posts.
 Every post needs something other sites do not have: Ecosmetix test data, trial results, plant practice or photos
 already on the site or supplied by the owner. Never invent it.
+**No approval needed (owner, 16 Dec 2026): posts publish automatically.** `check` and `originality` must both pass first.
 1. ~9:15 AM IST, Tue and Fri: the writing task researches a topic (tools/blog-plan.md), writes `drafts/<YYYY-MM-DD>/spec.json`
-   on the `drafts` branch (not public) and emails the draft for approval from kalptarunaturals@gmail.com (Gmail
-   connector) to info@ecosmetix.in, subject "[Approval needed] Ecosmetix blog: <title> [EBX <date>]".
-2. The owner replies from info@ecosmetix.in: APPROVE, or the changes wanted.
-3. ~11:40 AM, 1 PM, 3 PM and 6 PM IST: the check task reads the reply. Changes -> revise and email again.
-   APPROVE -> from 1 PM it builds the post with tools/blog_tool.py, pushes to main (live in ~2 min) and replies
-   "Published" with the link.
+   on the `drafts` branch (not public), sets `"auto_publish": true` in `state.json` and emails a copy from
+   kalptarunaturals@gmail.com (Gmail connector) to info@ecosmetix.in, subject
+   "[Publishing at 1 PM] Ecosmetix blog: <title> [EBX <date>]".
+2. ~11:40 AM: the check task applies any changes the owner replied with. A STOP reply sets `"hold": true`.
+3. ~1 PM (retries 3 PM and 6 PM): unless on hold, the publish task builds the post with tools/blog_tool.py, pushes to
+   main (live in ~2 min) and replies "Published" with the link.
 (tools/blog_pipeline.py is an unused alternative that sends from info@ecosmetix.in via GitHub Actions; it needs a
 Google app password as the MAIL_APP_PASSWORD secret and its workflow is not installed.)
 
