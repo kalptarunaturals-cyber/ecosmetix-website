@@ -68,3 +68,8 @@ Organization schema) must stay in the repo.
 
 ## MOQ (owner, 16 Dec 2026)
 Our MOQ starts from 500 pieces per product; the exact minimum depends on product, pack and customisation. Use this wording; never say we do not publish an MOQ.
+
+## Links between service pages and guides (16 Dec 2026)
+Service pages carry their matching guides in the "Related" list beside the FAQ. These links were added to the built
+pages, not to `tools/range_pages.py`: if you rebuild a range page with that script, put its guide links back.
+Old PHP addresses (`contractmanufacturing.php/` and others) are folders holding a forwarding page; keep them.
