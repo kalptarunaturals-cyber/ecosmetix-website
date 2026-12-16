@@ -3,7 +3,7 @@
 changed pages. Bing's index also feeds ChatGPT Search, Microsoft Copilot and
 DuckDuckGo, so this is the fastest way to get new pages into those answers.
 
-    python3 tools/indexnow.py --all              # every URL in sitemap.xml
+    python3 tools/indexnow.py --all              # every URL in sitemap.xml, plus moved pages
     python3 tools/indexnow.py --since <commit>   # only pages changed since <commit>
 
 Runs automatically from .github/workflows/indexnow.yml after every push to main.
@@ -25,12 +25,23 @@ def sitemap_urls():
     return re.findall(r"<loc>(.*?)</loc>", open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read())
 
 
+def moved_urls():
+    """Old-site addresses that now redirect. Announcing them makes Yandex and Bing
+    re-crawl them and drop the old pages."""
+    out = []
+    for d in sorted(os.listdir(ROOT)):
+        f = os.path.join(ROOT, d, "index.html")
+        if os.path.exists(f) and "<title>Moved" in open(f, encoding="utf-8").read(400):
+            out.append(SITE + d + "/")
+    return out
+
+
 def changed_urls(since):
     files = subprocess.run(["git", "diff", "--name-only", since, "HEAD"], cwd=ROOT,
                            capture_output=True, text=True, check=True).stdout.split()
     if any(f.startswith(".github/workflows/indexnow") for f in files):
         return None  # first run after setup: submit everything
-    known = set(sitemap_urls())
+    known = set(sitemap_urls()) | set(moved_urls())
     urls = []
     for f in files:
         if not f.endswith("index.html"):
@@ -65,7 +76,7 @@ def main():
         except subprocess.CalledProcessError:
             urls = None  # commit not available: fall back to everything
     if urls is None:
-        urls = sitemap_urls()
+        urls = sitemap_urls() + moved_urls()
     if not urls:
         print("No page changes to submit.")
         return

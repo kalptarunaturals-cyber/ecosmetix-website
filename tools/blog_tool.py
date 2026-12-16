@@ -31,7 +31,7 @@ Spec fields:
   faqs          list of {"q": "...", "a": "..."} (6-8), rendered and added as FAQPage schema
   sources       list of {"title": "...", "url": "..."} (3-5), rendered as a References list
 """
-import html, json, os, re, sys, datetime
+import html, json, os, re, subprocess, sys, datetime
 
 SITE = 'https://www.ecosmetix.in'
 SHELL = 'blog/how-to-write-cosmetic-product-brief/index.html'
@@ -382,6 +382,11 @@ def build(spec, repo='.'):
     sm = sm.replace('</urlset>', entry + '</urlset>')
     sm = re.sub(r'(<loc>%s/blog/</loc><lastmod>)[^<]*' % re.escape(SITE), r'\g<1>' + spec['date'], sm)
     open(sp, 'w', encoding='utf-8').write(sm)
+    # share card for Facebook, LinkedIn, X and WhatsApp (needs Pillow; never blocks publishing)
+    try:
+        subprocess.run([sys.executable, os.path.join(repo, 'tools', 'social_cards.py'), href], check=True)
+    except (subprocess.CalledProcessError, OSError):
+        print('WARN: no share card made; run: pip install pillow && python3 tools/social_cards.py')
     print('built', os.path.join(out_dir, 'index.html'))
 
 

@@ -74,6 +74,8 @@ def main():
            "- Email: info@ecosmetix.in | Phone: +91 98774 04384",
            "- IndiaMART: https://www.indiamart.com/ecosmetix/",
            "- Instagram: https://www.instagram.com/ecosmetix.in/",
+           "- LinkedIn: https://www.linkedin.com/company/ecosmetix/",
+           "- Facebook: https://www.facebook.com/thecosmetix/",
            ""]
     open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(out))
     print(f"llms.txt: {len(services)} service pages, {len(company)} company pages, {len(guides)} guides")

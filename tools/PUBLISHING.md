@@ -58,3 +58,9 @@ Seznam, Naver and Yep. Run it manually from the Actions tab to resubmit every si
 The IndexNow key file is `/13936ad0a878465ba000ebd6dca60166.txt`; do not delete it.
 `robots.txt` explicitly allows search and AI crawlers (Googlebot, Bingbot, OAI-SearchBot, GPTBot,
 PerplexityBot, ClaudeBot, Google-Extended, Applebot and others).
+
+## Share cards (Facebook, LinkedIn, X, WhatsApp)
+Every page has its own 1200x630 JPG at `/assets/img/social/<slug>.jpg`, made by `tools/social_cards.py` (needs Pillow)
+and set as `og:image` / `twitter:image`. `tools/blog_tool.py build` makes it for each new post: commit
+`assets/img/social/` with the post. `assets/img/og-image.jpg` and `assets/img/logo_color.png` (logo in the
+Organization schema) must stay in the repo.
