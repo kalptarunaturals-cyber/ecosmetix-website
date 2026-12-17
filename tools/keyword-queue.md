@@ -39,6 +39,11 @@ Ayurvedic rule (owner, 29 Nov 2026): Ecosmetix can make ayurvedic and herbal pro
 Always say they are made as cosmetics; never call them ayurvedic medicines and never make treat/cure claims.
 "cosmetic manufacturer near me" (1,000) is a local search: it is won with the Google Business Profile, not a blog post.
 
+Real questions first (17 Dec 2026): before using Semrush, open Search Console > Performance > Query > Custom (regex) with
+`^(who|what|when|where|why|how|which|can|do|does|is|are|should|will)\b`. Add an unanswered question to the matching guide's FAQ, or
+make it a topic if it deserves its own guide. Candidates seen so far: how to export face serum from India; how to get a licence for soap
+making (check the Cosmetics Rules first). FAQs are kept to 8 per guide, so replace a weaker one when a guide is full.
+
 When the queue runs out, research new keywords in Semrush (keyword_research: phrase_fullsearch / phrase_related /
 phrase_questions on "cosmetic manufacturer", "third party cosmetic", "private label cosmetics", "skin care manufacturer",
 "hair care manufacturer"), choose ones with volume ≥ 50 and KD ≤ 30 that no post or page already targets, and add them here.
