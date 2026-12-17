@@ -78,3 +78,4 @@ Since 17 Dec 2026 every guide also links to its service page in its first paragr
 ## Plant facts (owner, 17 Dec 2026)
 Typically 4 to 6 weeks from brief to dispatch; cosmetic manufacturing licence in Form COS-8; GMP and ISO 9001 certified.
 COS-8 is the form, not a licence number: never print it as the number.
+Lab samples cost Rs 10,000 per sample (owner, 17 Dec 2026).
