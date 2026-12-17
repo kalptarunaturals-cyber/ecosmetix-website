@@ -74,3 +74,7 @@ Service pages carry their matching guides in the "Related" list beside the FAQ. 
 pages, not to `tools/range_pages.py`: if you rebuild a range page with that script, put its guide links back.
 Old PHP addresses (`contractmanufacturing.php/` and others) are folders holding a forwarding page; keep them.
 Since 17 Dec 2026 every guide also links to its service page in its first paragraphs. Keep doing this for new posts.
+
+## Plant facts (owner, 17 Dec 2026)
+Typically 4 to 6 weeks from brief to dispatch; cosmetic manufacturing licence in Form COS-8; GMP and ISO 9001 certified.
+COS-8 is the form, not a licence number: never print it as the number.
