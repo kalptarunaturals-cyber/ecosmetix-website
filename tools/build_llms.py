@@ -22,7 +22,7 @@ Key facts: MOQ starts from 500 pieces per product (the exact minimum depends on 
 """
 
 COMPANY = {"about", "contact", "faq", "innovations", "results", "brochure",
-           "product-brief", "product-ranges", "blog", "privacy-policy"}
+           "certifications", "product-brief", "product-ranges", "blog", "privacy-policy"}
 SKIP = {"privacy-policy"}
 
 

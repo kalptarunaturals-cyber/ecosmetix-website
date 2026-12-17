@@ -35,6 +35,7 @@ PHOTOS = {
     'conditioner-hair-mask-manufacturer': 'hair', 'lip-balm-manufacturer': 'cream_texture',
     'ayurvedic-herbal-cosmetics-manufacturer': 'clay_souffle_gommage', 'custom-cosmetic-formulation': 'lab_glass',
     'innovations': 'molecule', 'pimple-patch-manufacturer': 'skin_profile', 'kids-care-products-manufacturer': 'baby', 'private-label-cosmetics-manufacturer': 'flatlay',
+    'body-wash-manufacturer': 'body', 'face-toner-manufacturer': 'serum_teal', 'certifications': 'lab_glass', 'cosmetic-contract-manufacturer': 'facility',
     'product-ranges': 'flatlay', 'product-brief': 'lab_glass', 'blog': 'lab_dna',
 }
 # Shows clients' packs: fine on the site, not used for share cards.
