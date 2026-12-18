@@ -4,5 +4,10 @@
  "subject": "[Publishing at 1 PM] Ecosmetix blog: Sunscreen Testing in India: How SPF, PA and Water Resistance Claims Are Proven [EBX 2026-12-18]",
  "auto_publish": true,
  "approved_via": "owner standing instruction 16 Dec 2026: publish without approval",
- "note": "Gmail connector view link shows account kultinnovations@gmail.com, not kalptarunaturals@gmail.com"
+ "note": "Gmail connector view link shows account kultinnovations@gmail.com, not kalptarunaturals@gmail.com",
+ "published": true,
+ "published_at": "2026-12-18T13:05:00+05:30",
+ "url": "https://www.ecosmetix.in/blog/sunscreen-testing-spf-pa-india/",
+ "main_commit": "ad50ed6",
+ "live_check": "page not opened from this session (site fetch not permitted); GitHub Pages deployment of 13ea960 (includes the post) succeeded 13:05 IST; Published reply sent (msg 1a2881912831cd35)"
 }
