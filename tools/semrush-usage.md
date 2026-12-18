@@ -2,7 +2,7 @@
 
 Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 460 units.
 
-**Month-to-date (December 2026): 6,790 / 16,000 units**
+**Month-to-date (December 2026): 7,190 / 16,000 units** (corrected 2026-12-18: the logged rows to 15 Dec sum to 6,850, not 6,790)
 
 | Date (IST) | Report | Keyword | Lines returned | Units used |
 |---|---|---|---|---|
@@ -55,3 +55,8 @@ Note (2026-12-01): actual charges were higher than the planned per-line prices (
 | 2026-12-15 | phrase_fullsearch (queue refill, seed "herbal cosmetics", vol>49, KD<31) | herbal cosmetics | 10 | 200 (actual, reported by Semrush) |
 | 2026-12-15 | phrase_these + phrase_organic + phrase_related + phrase_questions (run together) | herbal cosmetics | 1 + 5 + 5 + 5 | 460 combined (actual, reported by Semrush; balance 10,980 -> 10,520) |
 | 2026-12-15 | resource_organic (ranking check) | ecosmetix.in | 6 | 60 (actual, reported by Semrush; balance 10,460) |
+| 2026-12-18 | phrase_fullsearch (queue refill, seed "private label cosmetics", vol>49, KD<31) | private label cosmetics | 3 | 60 (actual, reported by Semrush) |
+| 2026-12-18 | phrase_fullsearch (second refill, first gave only service-page keywords; seed "hair care manufacturer") | hair care manufacturer | 1 | 20 (actual, reported by Semrush) |
+| 2026-12-18 | phrase_these (10 candidates, 6 returned) | spf testing; spf test; sunscreen testing; pdrn serum; bakuchiol serum; vitamin c serum manufacturer (+4 no data) | 6 | 60 (actual, reported by Semrush) |
+| 2026-12-18 | phrase_organic + phrase_related (no_data) | sunscreen testing | 0 | 0 (balance confirmed no charge: 8,120 before phrase_questions) |
+| 2026-12-18 | phrase_questions | spf test | 5 | 200 (actual, reported by Semrush; balance 7,920) |

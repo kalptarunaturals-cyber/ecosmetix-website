@@ -52,6 +52,10 @@ Skip a row (status "skip: <reason>") if an existing post or service page already
 | 39 | ayurshop hsr layout ayurvedic medicines & herbal cosmetics shop | 210 | 8 | Refill 2026-12-15, seed "herbal cosmetics" | - | skip: a specific shop (2026-12-15) |
 | 40 | hindustan herbal cosmetics | 210 | 30 | Refill 2026-12-15, seed "herbal cosmetics" | - | skip: another company's name (2026-12-15) |
 | 41 | sogo cure shri anand herbal cosmetics i | 210 | 29 | Refill 2026-12-15, seed "herbal cosmetics" | - | skip: another company's name (2026-12-15) |
+| 42 | private label cosmetic manufacturers / private label cosmetics manufacturers in india / private label cosmetics | 480 / 320 / 210 | 10 / 10 / 11 | Refill 2026-12-18, seed "private label cosmetics" | - | skip: service page owns them (2026-12-18) |
+| 43 | hair care product manufacturers | 110 | 5 | Refill 2026-12-18, seed "hair care manufacturer" | - | skip: /hair-care-manufacturer/ owns it (2026-12-18) |
+| 44 | sunscreen testing | 590 | 16 | How SPF, PA and water resistance claims are proven: IS 17494:2025, ISO 24444 vs ISO 23675/23698, inter-lab spread, test plan; our in vitro SPF 70 vs in vivo SPF 50+ data. Must differ from the private label sunscreen post (checked with phrase_these 2026-12-18; secondary spf testing 210/21, spf test 210/21) | /sunscreen-manufacturer/ | drafted 2026-12-18 |
+| 45 | pdrn serum / bakuchiol serum | 5400 / 2900 | 16 / 13 | Checked 2026-12-18: shopper searches for finished products | - | skip: consumer product intent (2026-12-18) |
 
 Keywords handled by service pages, not blog posts (do not write posts for these, to avoid competing with our own pages):
 third party cosmetic manufacturers (480), cosmetic third party manufacturing (390), third party cosmetic manufacturers in india (390),
