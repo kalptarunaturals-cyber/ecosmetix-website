@@ -66,6 +66,26 @@ Key facts: MOQ starts from 500 pieces per product (the exact minimum depends on 
 - [Before & After Results | Cosmetic Product Performance](https://www.ecosmetix.in/results/): Before-and-after results from Ecosmetix formulations: pimple patch, fine-line smoother, under-eye cream, pigmentation and hair growth serum, plus SPF test data.
 - [GMP and ISO 9001 Certified Cosmetic Manufacturer](https://www.ecosmetix.in/certifications/): Ecosmetix is a licensed cosmetic manufacturer (Form COS-8) with GMP and ISO 9001 certification. See what each one means and which documents to ask for.
 
+## Ingredient guides (actives we formulate with)
+- [Cosmetic Ingredients We Formulate With](https://www.ecosmetix.in/ingredients/): Actives we formulate with for brands in India: niacinamide, salicylic acid, vitamin C, retinol, zinc oxide and more, with use levels and formats.
+- [Alpha arbutin Products Manufacturer India](https://www.ecosmetix.in/ingredients/alpha-arbutin/): Alpha arbutin serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Azelaic acid Products Manufacturer India](https://www.ecosmetix.in/ingredients/azelaic-acid/): Azelaic acid serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Bakuchiol Products Manufacturer India](https://www.ecosmetix.in/ingredients/bakuchiol/): Bakuchiol serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Caffeine Products Manufacturer India](https://www.ecosmetix.in/ingredients/caffeine/): Caffeine serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Centella asiatica (cica) Manufacturer India](https://www.ecosmetix.in/ingredients/centella-asiatica/): Centella asiatica (cica) serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Ceramides Products Manufacturer India](https://www.ecosmetix.in/ingredients/ceramides/): Ceramides serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Glycolic acid Products Manufacturer India](https://www.ecosmetix.in/ingredients/glycolic-acid/): Glycolic acid serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Hyaluronic acid Products Manufacturer India](https://www.ecosmetix.in/ingredients/hyaluronic-acid/): Hyaluronic acid serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Kojic acid Products Manufacturer India](https://www.ecosmetix.in/ingredients/kojic-acid/): Kojic acid serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Niacinamide Products Manufacturer India](https://www.ecosmetix.in/ingredients/niacinamide/): Niacinamide serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Peptides Products Manufacturer India](https://www.ecosmetix.in/ingredients/peptides/): Peptides serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Retinol Products Manufacturer India](https://www.ecosmetix.in/ingredients/retinol/): Retinol serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Rosemary oil Products Manufacturer India](https://www.ecosmetix.in/ingredients/rosemary-oil/): Rosemary oil serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Salicylic acid Products Manufacturer India](https://www.ecosmetix.in/ingredients/salicylic-acid/): Salicylic acid serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Tea tree oil Products Manufacturer India](https://www.ecosmetix.in/ingredients/tea-tree-oil/): Tea tree oil serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Vitamin C Products Manufacturer India](https://www.ecosmetix.in/ingredients/vitamin-c/): Vitamin C serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+- [Zinc oxide Products Manufacturer India](https://www.ecosmetix.in/ingredients/zinc-oxide/): Zinc oxide serums, creams and more, made under your brand in India: use levels, formats, pairings and claims. MOQ from 500 pieces.
+
 ## Guides for brand founders
 - [Grades of Acne 1 to 4: Meaning and Product Range Guide](https://www.ecosmetix.in/blog/acne-skincare-grading-system-brands/): Grades of acne explained: what Grade 1, 2, 3 and 4 mean, how common each is in an Indian study, and how brands build a graded anti-acne product range.
 - [Cost to Launch a Skin Care Product in India](https://www.ecosmetix.in/blog/cost-to-launch-skincare-product-india/): The real cost drivers of launching a skin care product in India: formula, actives, delivery systems, packaging, testing, MOQ and margins.
@@ -111,6 +131,9 @@ Key facts: MOQ starts from 500 pieces per product (the exact minimum depends on 
 - [Cosmetic Product Testing: Tests to Run Before Launch](https://www.ecosmetix.in/blog/cosmetic-product-testing-before-launch-india/): Cosmetic product testing explained for Indian brands: compliance, safety and claim tests by product type, the animal testing ban and a pre-launch timeline.
 - [Herbal Cosmetics: Meaning, Examples & How They Are Made](https://www.ecosmetix.in/blog/herbal-cosmetics-meaning-examples-india/): Herbal cosmetics explained for Indian brands: a clear definition, examples by product type, safety facts, label rules and how plant-based formulas are made.
 - [Sunscreen Testing in India: SPF, PA and Lab Methods](https://www.ecosmetix.in/blog/sunscreen-testing-spf-pa-india/): Sunscreen testing in India explained: how SPF and PA are measured, IS 17494 and the new ISO methods, why labs differ, and a test plan for your brand.
+
+## Full text
+- [llms-full.txt](https://www.ecosmetix.in/llms-full.txt): the main text of every page in one file
 
 ## Contact
 - [Share a product brief](https://www.ecosmetix.in/product-brief/)

@@ -50,13 +50,15 @@ def line(url):
 
 def main():
     locs = re.findall(r"<loc>(.*?)</loc>", open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read())
-    services, company, guides = [], [], []
+    services, company, guides, ingredients = [], [], [], []
     for u in locs:
         slug = u.replace(SITE, "").strip("/")
         if not slug or slug in SKIP:
             continue
         if slug.startswith("blog/"):
             bucket = guides
+        elif slug.startswith("ingredients"):
+            bucket = ingredients
         elif slug in COMPANY:
             bucket = company
         else:
@@ -67,7 +69,10 @@ def main():
     out = [HEADER,
            "## Manufacturing services and product categories", *services, "",
            "## Company, ranges and enquiries", *company, "",
+           "## Ingredient guides (actives we formulate with)", *ingredients, "",
            "## Guides for brand founders", *guides, "",
+           "## Full text",
+           f"- [llms-full.txt]({SITE}llms-full.txt): the main text of every page in one file", "",
            "## Contact",
            f"- [Share a product brief]({SITE}product-brief/)",
            f"- [Contact Ecosmetix]({SITE}contact/)",
@@ -78,6 +83,27 @@ def main():
            "- Facebook: https://www.facebook.com/thecosmetix/",
            ""]
     open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(out))
+    full = [HEADER, ""]
+    for u in locs:
+        slug = u.replace(SITE, "").strip("/")
+        if slug in SKIP:
+            continue
+        fp = os.path.join(ROOT, slug, "index.html") if slug else os.path.join(ROOT, "index.html")
+        if not os.path.exists(fp):
+            continue
+        h = open(fp, encoding="utf-8").read()
+        if "http-equiv" in h[:3000]:
+            continue
+        title = html.unescape(re.sub(r"\s+", " ", re.search(r"<title>(.*?)</title>", h, re.S).group(1))).strip()
+        body = h[h.find("<main"):h.find("<footer")]
+        body = re.sub(r"<script.*?</script>|<style.*?</style>|<nav class='crumbs'.*?</nav>", "", body, flags=re.S)
+        body = re.sub(r"</(p|li|h[1-6]|tr|summary|details)>", "\n", body)
+        body = re.sub(r"</t[dh]>", " | ", body)
+        text = html.unescape(re.sub(r"<[^>]+>", " ", body))
+        text = "\n".join(re.sub(r"[ \t]+", " ", l).strip(" |") for l in text.splitlines())
+        text = re.sub(r"\n{2,}", "\n", text).strip()
+        full += [f"# {title}", f"URL: {u}", "", text, "", "---", ""]
+    open(os.path.join(ROOT, "llms-full.txt"), "w", encoding="utf-8").write("\n".join(full))
     print(f"llms.txt: {len(services)} service pages, {len(company)} company pages, {len(guides)} guides")
 
 
