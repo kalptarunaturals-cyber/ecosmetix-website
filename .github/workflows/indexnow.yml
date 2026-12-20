@@ -23,10 +23,10 @@ jobs:
       - name: Refresh llms.txt from sitemap
         run: |
           python3 tools/build_llms.py
-          if ! git diff --quiet -- llms.txt; then
+          if ! git diff --quiet -- llms.txt llms-full.txt; then
             git config user.name "ecosmetix-bot"
             git config user.email "info@ecosmetix.in"
-            git add llms.txt
+            git add llms.txt llms-full.txt
             git commit -m "Refresh llms.txt"
             git push
           fi
