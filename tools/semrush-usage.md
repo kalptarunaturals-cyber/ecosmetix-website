@@ -2,7 +2,7 @@
 
 Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 460 units.
 
-**Month-to-date (December 2026): 7,190 / 16,000 units** (corrected 2026-12-18: the logged rows to 15 Dec sum to 6,850, not 6,790)
+**Month-to-date (December 2026): 8,070 / 16,000 units** (22 Dec: includes 750 units used between 18 and 22 Dec that were not logged here, found from the Semrush balance; corrected 2026-12-18: the logged rows to 15 Dec sum to 6,850, not 6,790)
 
 | Date (IST) | Report | Keyword | Lines returned | Units used |
 |---|---|---|---|---|
@@ -60,3 +60,8 @@ Note (2026-12-01): actual charges were higher than the planned per-line prices (
 | 2026-12-18 | phrase_these (10 candidates, 6 returned) | spf testing; spf test; sunscreen testing; pdrn serum; bakuchiol serum; vitamin c serum manufacturer (+4 no data) | 6 | 60 (actual, reported by Semrush) |
 | 2026-12-18 | phrase_organic + phrase_related (no_data) | sunscreen testing | 0 | 0 (balance confirmed no charge: 8,120 before phrase_questions) |
 | 2026-12-18 | phrase_questions | spf test | 5 | 200 (actual, reported by Semrush; balance 7,920) |
+| 2026-12-18 to 2026-12-22 | reconciliation: units used by other Ecosmetix work, not logged (balance 7,920 after 18 Dec questions call, 7,170 before today's first charged call) | - | - | 750 (inferred from Semrush balance) |
+| 2026-12-22 | phrase_related x2 (queue refill, seeds 'skin care manufacturer' and 'cosmetic manufacturer', no_data) | - | 0 | 0 (no data returned) |
+| 2026-12-22 | phrase_fullsearch (queue refill, seed "skin care manufacturer", vol>49, KD<31) | skin care manufacturer | 6 | 120 (actual, reported by Semrush; balance 7,050) |
+| 2026-12-22 | phrase_these (3 candidates, 1 returned) | gmp for cosmetics; cosmetic import license in india; bis certification for cosmetics | 1 | 10 (actual, reported by Semrush; balance 7,040) |
+| 2026-12-22 | phrase_organic + phrase_related + phrase_questions (no_data) | gmp for cosmetics / gmp cosmetics | 0 | 0 (no data returned) |

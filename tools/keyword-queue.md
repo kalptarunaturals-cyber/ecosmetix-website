@@ -56,6 +56,8 @@ Skip a row (status "skip: <reason>") if an existing post or service page already
 | 43 | hair care product manufacturers | 110 | 5 | Refill 2026-12-18, seed "hair care manufacturer" | - | skip: /hair-care-manufacturer/ owns it (2026-12-18) |
 | 44 | sunscreen testing | 590 | 16 | How SPF, PA and water resistance claims are proven: IS 17494:2025, ISO 24444 vs ISO 23675/23698, inter-lab spread, test plan; our in vitro SPF 70 vs in vivo SPF 50+ data. Must differ from the private label sunscreen post (checked with phrase_these 2026-12-18; secondary spf testing 210/21, spf test 210/21) | /sunscreen-manufacturer/ | drafted 2026-12-18 |
 | 45 | pdrn serum / bakuchiol serum | 5400 / 2900 | 16 / 13 | Checked 2026-12-18: shopper searches for finished products | - | skip: consumer product intent (2026-12-18) |
+| 46 | gmp for cosmetics | 30 | 0 | GMP for cosmetics in India: COS-7 and Rule 26, Seventh/Eighth/Eleventh Schedules, ISO 22716 and FDA checklist compared, brand checklist, our plant vs the Seventh Schedule equipment list (checked with phrase_these 2026-12-22) | /certifications/ and /third-party-cosmetic-manufacturer-india/ | drafted 2026-12-22 |
+| 47 | skin care manufacturers / private label skin care manufacturers / skin care products manufacturers (in india) / ayurvedic skin care products manufacturers | 390 / 260 / 210 / 140 / 210 | 9 / 15 / 13 / 10 / 8 | Refill 2026-12-22, seed "skin care manufacturer" | - | skip: service pages or existing posts own them (2026-12-22) |
 
 Keywords handled by service pages, not blog posts (do not write posts for these, to avoid competing with our own pages):
 third party cosmetic manufacturers (480), cosmetic third party manufacturing (390), third party cosmetic manufacturers in india (390),
