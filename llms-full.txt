@@ -562,7 +562,7 @@ Mineral | Zinc oxide | Sensitive skin, kids, mineral-only positioning
 Chemical | Organic filters such as Tinosorb S/M and Uvinul T 150 | Light, transparent daily wear
 Hybrid | Mineral plus organic filters | Balance of feel and protection
 Tinted | Filters plus iron oxides | Even tone, no white cast
-The SPF and PA on the pack must come from testing the final product. See our sunscreen testing guide .
+The SPF and PA on the pack must come from testing the final product. See our sunscreen testing guide , or get a rough first estimate from your UV filter percentages with our free sunscreen SPF calculator .
 Ingredient guides for this range: zinc oxide . See all ingredients .
 FAQ Sunscreen manufacturing: questions
 Related guides:
@@ -8441,5 +8441,80 @@ Typically 4 to 6 weeks. Lab samples cost ₹10,000 per sample and are usually re
 Start a project Have a product in mind?
 Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
 Share your product brief WhatsApp us
+
+---
+
+# Sunscreen SPF Calculator: Rough SPF Estimate from UV Filter % | Ecosmetix
+URL: https://www.ecosmetix.in/sunscreen-spf-calculator/
+
+Free formulator tool Sunscreen SPF calculator
+Enter the UV filters in your formula and their percentages, including zinc oxide and the SPF booster Polargel UV. You get a rough estimate of SPF, UVA protection (PA), critical wavelength and the EU UVA rule, worked out from how each filter absorbs UV light.
+Short answer: an SPF can be estimated from the UV filter percentages, but not measured. This calculator was on average 18% away from published human-tested SPFs. The SPF on your label must come from an ISO 24444 test on the finished product. See how SPF and PA are tested in India .
+Leave this empty
+1. Your UV filters (% w/w)
+UV filter (INCI) | % | Max allowed*
+Ethylhexyl Methoxycinnamate (Octinoxate) | | 10%
+Butyl Methoxydibenzoylmethane (Avobenzone) | | 5%
+Octocrylene | | 10%
+Homosalate | | 7.34 (face)%
+Ethylhexyl Salicylate (Octisalate) | | 5%
+Ethylhexyl Triazone (Uvinul T 150) | | 5%
+Diethylamino Hydroxybenzoyl Hexyl Benzoate (Uvinul A Plus) | | 10%
+Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine (Tinosorb S, bemotrizinol) | | 10%
+Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (Tinosorb M, bisoctrizole; enter the active %, which is half the % of the 50% dispersion) | | 10%
+Terephthalylidene Dicamphor Sulfonic Acid (Ecamsule, Mexoryl SX) | | 10%
+Zinc Oxide (Zano 10; rough, set to about SPF 1.66 per 1%) | | 25%
+Total UV filters: 0%
+Polargel UV (Amcol / Minerals Technologies), % used Its SPF boost, % (from the data sheet or your test)
+Polargel UV is an SPF booster (bentonite with a little titanium dioxide), not a UV filter. A boost of 20 means the SPF estimate is multiplied by 1.2. With no boost entered it does not change the result.
+*Maximum in the EU list of permitted UV filters (Annex VI). For India, BASF lists the same limits for EHT, DHHB, Tinosorb S and Tinosorb M; check the others against IS 4707 (Part 4) before use. Zinc oxide is rough: it is set to the Ecosmetix working figure for Zano 10 (about SPF 1.66 per 1%), and other grades differ. Titanium dioxide is not in the calculator yet.
+2. Your details
+The estimate appears as soon as you send your details. Our R&D team may contact you about the formula.
+Name * Brand / company
+Email * Phone *
+I agree that Ecosmetix may contact me about this enquiry and store my details as described in the privacy policy .
+Estimate my SPF
+How the SPF estimate is worked out
+SPF is the ratio between the sunburn-causing UV that reaches bare skin and the amount that gets through the sunscreen. The calculator follows the method published by BASF researchers (Herzog and colleagues, Pure and Applied Chemistry, 2015), which is also behind formulation tools used in the industry:
+Absorbance of each filter. Each filter's UV absorbance is built from its absorption peaks and strength (E1%1cm) from supplier specifications and the scientific literature, then multiplied by your percentage.
+Film of 2 mg/cm². That is the amount used in the SPF test, about 20 µm thick.
+Uneven film. Sunscreen never spreads evenly; thin spots let more UV through. The calculator uses a statistical film model (gamma distribution) whose unevenness we fitted to the 13 published human-test results below.
+Sunburn weighting. Transmission at each wavelength from 290 to 400 nm is weighted by the CIE erythema (sunburn) action spectrum and the solar-simulator spectrum used in SPF testing (Colipa, 2011). UVA-PF uses the PPD action spectrum and UVA source.
+How accurate is it?
+We checked the calculator against 13 sunscreens with published human-tested (in vivo) SPF from the same BASF paper. When each result was predicted without using it in the fitting, the average error was 18% and the largest was about 55%. That is why the result shows a likely range, not a single exact number.
+UV filters in the test sunscreen | Tested SPF | Calculator | Difference
+2.7% octinoxate | 4.2 | 5.9 | +40%
+3% octinoxate, 5% avobenzone | 8.2 | 10.1 | +23%
+3% octinoxate, 5% avobenzone, 3% octocrylene, 2% Tinosorb S | 16.0 | 20.0 | +25%
+3% Tinosorb S | 7.7 | 8.3 | +8%
+2% Tinosorb S, 4% Tinosorb M (active), 5% octinoxate | 29.0 | 24.7 | -15%
+10% Tinosorb M (active), 5% octinoxate | 35.7 | 31.8 | -11%
+1.2% octinoxate, 1.2% DHHB, 0.36% EHT, 0.3% Tinosorb S | 6.5 | 6.3 | -3%
+2% octinoxate, 2% DHHB, 0.6% EHT, 0.5% Tinosorb S | 10.0 | 9.9 | -1%
+3% octinoxate, 3% DHHB, 0.9% EHT, 0.75% Tinosorb S | 17.6 | 14.7 | -16%
+4% octinoxate, 4% DHHB, 1.2% EHT, 1% Tinosorb S | 20.9 | 20.0 | -4%
+5% octinoxate, 5% DHHB, 1.5% EHT, 1.25% Tinosorb S | 30.4 | 25.7 | -15%
+6% octinoxate, 6% DHHB, 1.8% EHT, 1.5% Tinosorb S | 35.0 | 31.8 | -9%
+10% octinoxate, 10% DHHB, 3% EHT, 2.5% Tinosorb S | 48.8 | 60.8 | +25%
+Tested SPF values: Herzog B. et al., Pure Appl. Chem. 2015; 87(9-10): 937-951, Tables 3 and 4. The Calculator column shows the final model, fitted to all 13.
+What the calculator cannot see
+The base formula. Emollients, emulsifiers, film formers and SPF boosters change how evenly the film spreads and how well filters dissolve. Two formulas with the same filters can test very differently.
+Light stability. Avobenzone breaks down in sunlight unless stabilised (for example by octocrylene or Tinosorb S), and it is destabilised by octinoxate. The estimate assumes stable filters.
+Zinc oxide grade and titanium dioxide. Zinc oxide protection depends on particle size, coating and dispersion; the calculator uses the Ecosmetix working figure for Zano 10, so other grades can differ. Titanium dioxide is not included yet. Our guide on zinc oxide sunscreen without white cast covers the basics.
+Water resistance, label claims and Indian rules. These need testing and regulatory review. Read sunscreen testing in India .
+Turn the estimate into a tested sunscreen
+Ecosmetix develops and manufactures sunscreens for brands across India, from gel and cream to stick and tinted formats. Our R&D team can take your filter list, build the base, run stability checks and arrange SPF and PA testing. See sunscreen manufacturing at Ecosmetix or private label sunscreen .
+Send a product brief WhatsApp R&D
+Questions
+Can an SPF calculator give the exact SPF of my sunscreen?
+No. The SPF on a label must come from a human test (ISO 24444) on the finished product. A calculator works from the UV filters only and cannot see the emulsion, the film it forms on skin, or how the filters behave in light. Use it to choose a starting formula, then test.
+How accurate is this SPF calculator?
+We checked it against 13 sunscreens whose human-tested SPF is published. On average the estimate was 18% away from the tested SPF; the largest miss was about 55%. Treat the result as a rough estimate with a likely range of about 25% either side.
+Which UV filters does the calculator include?
+Ten organic filters (octinoxate, avobenzone, octocrylene, homosalate, octisalate, ethylhexyl triazone, Uvinul A Plus, Tinosorb S, Tinosorb M and ecamsule) and zinc oxide (Zano 10), plus the SPF booster Polargel UV. Zinc oxide is a rough estimate because its protection depends on particle size, coating and dispersion. Titanium dioxide is not included yet.
+Why do you ask for my email and phone number?
+So our R&D team can follow up if you want help with the formula, lab samples or SPF testing. We send your details and the filter list you entered to Ecosmetix only, as described in our privacy policy.
+What is PA and how is it estimated here?
+PA is the UVA rating used in Japan and much of Asia, based on the UVA protection factor (UVA-PF): PA+ from 2, PA++ from 4, PA+++ from 8 and PA++++ from 16. The calculator estimates UVA-PF from the same film model. It assumes the filters stay stable in light, so it is less reliable than the SPF figure, especially for avobenzone.
 
 ---
