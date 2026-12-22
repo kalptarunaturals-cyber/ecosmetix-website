@@ -8448,26 +8448,42 @@ Share your product brief WhatsApp us
 URL: https://www.ecosmetix.in/sunscreen-spf-calculator/
 
 Free formulator tool Sunscreen SPF calculator
-Enter the UV filters in your formula and their percentages, including zinc oxide and the SPF booster Polargel UV. You get a rough estimate of SPF, UVA protection (PA), critical wavelength and the EU UVA rule, worked out from how each filter absorbs UV light.
+Enter your UV filters by trade name, including the full Uvinul (BASF) and Parsol (dsm-firmenich) ranges, zinc oxide and the SPF booster Polargel UV. You get a rough estimate of SPF, UVA protection (PA), critical wavelength and the EU UVA rule, worked out from how each filter absorbs UV light.
 Short answer: an SPF can be estimated from the UV filter percentages, but not measured. This calculator was on average 18% away from published human-tested SPFs. The SPF on your label must come from an ISO 24444 test on the finished product. See how SPF and PA are tested in India .
 Leave this empty
 1. Your UV filters (% w/w)
-UV filter (INCI) | % | Max allowed*
-Ethylhexyl Methoxycinnamate (Octinoxate) | | 10%
-Butyl Methoxydibenzoylmethane (Avobenzone) | | 5%
-Octocrylene | | 10%
-Homosalate | | 7.34 (face)%
-Ethylhexyl Salicylate (Octisalate) | | 5%
-Ethylhexyl Triazone (Uvinul T 150) | | 5%
-Diethylamino Hydroxybenzoyl Hexyl Benzoate (Uvinul A Plus) | | 10%
-Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine (Tinosorb S, bemotrizinol) | | 10%
-Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (Tinosorb M, bisoctrizole; enter the active %, which is half the % of the 50% dispersion) | | 10%
-Terephthalylidene Dicamphor Sulfonic Acid (Ecamsule, Mexoryl SX) | | 10%
-Zinc Oxide (Zano 10; rough, set to about SPF 1.66 per 1%) | | 25%
-Total UV filters: 0%
+UV filter (trade name, INCI) | % in formula | Max allowed*
+Uvinul (BASF)
+Uvinul A Plus Diethylamino Hydroxybenzoyl Hexyl Benzoate | | 10%
+Uvinul A Plus Granular Diethylamino Hydroxybenzoyl Hexyl Benzoate | | 10%
+Uvinul A Plus B DHHB 35% + Ethylhexyl Methoxycinnamate 65% | | see blend
+Uvinul T 150 Ethylhexyl Triazone | | 5%
+Uvinul MC 80 Ethylhexyl Methoxycinnamate | | 10%
+Uvinul MC 80 N Ethylhexyl Methoxycinnamate | | 10%
+Uvinul N 539 T Octocrylene | | 10%
+Parsol (dsm-firmenich)
+Parsol 1789 Butyl Methoxydibenzoylmethane (avobenzone) | | 5%
+Parsol 340 Octocrylene | | 10%
+Parsol DHHB Diethylamino Hydroxybenzoyl Hexyl Benzoate | | 10%
+Parsol EHS Ethylhexyl Salicylate (octisalate) | | 5%
+Parsol EHT Ethylhexyl Triazone | | 5%
+Parsol HMS Homosalate | | 7.34 (face)%
+Parsol HS Phenylbenzimidazole Sulfonic Acid (ensulizole); needs neutralising | | 8%
+Parsol MCX Ethylhexyl Methoxycinnamate (octinoxate) | | 10%
+Parsol Max Methylene Bis-Benzotriazolyl Tetramethylbutylphenol; enter the % of active it adds | | 10%
+Parsol SLX Polysilicone-15 | | 10%
+Parsol Shield Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine | | 10%
+Parsol TX Titanium Dioxide, Silica, Dimethicone; enter the % of TiO2 it adds; rough | | 25%
+Parsol ZX Zinc Oxide, Triethoxycaprylylsilane; rough, uses the Zano 10 figure | | 25%
+Other
+Tinosorb S (BASF) Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine | | 10%
+Tinosorb M (BASF) 50% dispersion of bisoctrizole; enter the dispersion % | | 20 as product%
+Ecamsule (Mexoryl SX) Terephthalylidene Dicamphor Sulfonic Acid | | 10%
+Zano 10 (EverCare) Zinc Oxide; rough, about SPF 1.66 per 1% (Ecosmetix figure) | | 25%
+Total UV filter actives: 0%
 Polargel UV (Amcol / Minerals Technologies), % used (0 to 3.5)
 Polargel UV is an SPF booster (bentonite with a little titanium dioxide), not a UV filter. At its usual 3.5% it took a sunscreen from SPF 17 to SPF 37 in Ecosmetix's work, so the calculator multiplies the estimate by about 2.2; a lower amount gives a smaller boost in proportion. Leave it at 0 if your formula has none.
-*Maximum in the EU list of permitted UV filters (Annex VI). For India, BASF lists the same limits for EHT, DHHB, Tinosorb S and Tinosorb M; check the others against IS 4707 (Part 4) before use. Zinc oxide is rough: it is set to the Ecosmetix working figure for Zano 10 (about SPF 1.66 per 1%), and other grades differ. Titanium dioxide is not in the calculator yet.
+*Maximum in the EU list of permitted UV filters (Annex VI). Limits apply to the UV filter itself: if two products contain the same filter, their amounts are added and checked together. For India, BASF lists the same limits for EHT, DHHB, Tinosorb S and Tinosorb M; check the others against IS 4707 (Part 4) before use. Zinc oxide (Zano 10, Parsol ZX) uses the Ecosmetix working figure for Zano 10, about SPF 1.66 per 1%. Titanium dioxide (Parsol TX) is set from published lab results for a coated nano rutile grade, not DSM data. Both are rough. Uvinul Easy is not included because BASF does not publish its blend ratio.
 2. Your details
 The estimate appears as soon as you send your details. Our R&D team may contact you about the formula.
 Name * Brand / company
@@ -8500,7 +8516,7 @@ Tested SPF values: Herzog B. et al., Pure Appl. Chem. 2015; 87(9-10): 937-951, T
 What the calculator cannot see
 The base formula. Emollients, emulsifiers, film formers and SPF boosters change how evenly the film spreads and how well filters dissolve. Two formulas with the same filters can test very differently.
 Light stability. Avobenzone breaks down in sunlight unless stabilised (for example by octocrylene or Tinosorb S), and it is destabilised by octinoxate. The estimate assumes stable filters.
-Zinc oxide grade and titanium dioxide. Zinc oxide protection depends on particle size, coating and dispersion; the calculator uses the Ecosmetix working figure for Zano 10, so other grades can differ. Titanium dioxide is not included yet. Our guide on zinc oxide sunscreen without white cast covers the basics.
+Zinc oxide grade and titanium dioxide. Zinc oxide and titanium dioxide protection depends on particle size, coating and dispersion; the calculator uses the Ecosmetix working figure for Zano 10 and published data for one titanium dioxide grade, so Parsol ZX, Parsol TX and other grades can differ. Our guide on zinc oxide sunscreen without white cast covers the basics.
 Water resistance, label claims and Indian rules. These need testing and regulatory review. Read sunscreen testing in India .
 Turn the estimate into a tested sunscreen
 Ecosmetix develops and manufactures sunscreens for brands across India, from gel and cream to stick and tinted formats. Our R&D team can take your filter list, build the base, run stability checks and arrange SPF and PA testing. See sunscreen manufacturing at Ecosmetix or private label sunscreen .
@@ -8511,7 +8527,7 @@ No. The SPF on a label must come from a human test (ISO 24444) on the finished p
 How accurate is this SPF calculator?
 We checked it against 13 sunscreens whose human-tested SPF is published. On average the estimate was 18% away from the tested SPF; the largest miss was about 55%. Treat the result as a rough estimate with a likely range of about 25% either side.
 Which UV filters does the calculator include?
-Ten organic filters (octinoxate, avobenzone, octocrylene, homosalate, octisalate, ethylhexyl triazone, Uvinul A Plus, Tinosorb S, Tinosorb M and ecamsule) and zinc oxide (Zano 10), plus the SPF booster Polargel UV, which raised SPF 17 to SPF 37 at its usual 3.5% in Ecosmetix's work. Zinc oxide is a rough estimate because its protection depends on particle size, coating and dispersion. Titanium dioxide is not included yet.
+The current BASF Uvinul range (A Plus, A Plus Granular, A Plus B, T 150, MC 80, MC 80 N, N 539 T), the dsm-firmenich Parsol range (1789, 340, DHHB, EHS, EHT, HMS, HS, MCX, Max, SLX, Shield, TX, ZX), Tinosorb S and M, ecamsule and Zano 10 zinc oxide, plus the SPF booster Polargel UV, which raised SPF 17 to SPF 37 at its usual 3.5% in Ecosmetix's work. Zinc oxide and titanium dioxide are rough estimates because their protection depends on particle size, coating and dispersion.
 Why do you ask for my email and phone number?
 So our R&D team can follow up if you want help with the formula, lab samples or SPF testing. We send your details and the filter list you entered to Ecosmetix only, as described in our privacy policy.
 What is PA and how is it estimated here?
