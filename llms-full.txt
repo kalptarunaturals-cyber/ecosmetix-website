@@ -8465,8 +8465,8 @@ Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (Tinosorb M, bisoctrizole; e
 Terephthalylidene Dicamphor Sulfonic Acid (Ecamsule, Mexoryl SX) | | 10%
 Zinc Oxide (Zano 10; rough, set to about SPF 1.66 per 1%) | | 25%
 Total UV filters: 0%
-Polargel UV (Amcol / Minerals Technologies), % used Its SPF boost, % (from the data sheet or your test)
-Polargel UV is an SPF booster (bentonite with a little titanium dioxide), not a UV filter. A boost of 20 means the SPF estimate is multiplied by 1.2. With no boost entered it does not change the result.
+Polargel UV (Amcol / Minerals Technologies), % used
+Polargel UV is an SPF booster (bentonite with a little titanium dioxide), not a UV filter. At its usual 3.5% it took a sunscreen from SPF 17 to SPF 37 in Ecosmetix's work, so the calculator multiplies the estimate by about 2.2; a lower amount gives a smaller boost and more than 3.5% adds nothing extra. Set it to 0 if your formula has none.
 *Maximum in the EU list of permitted UV filters (Annex VI). For India, BASF lists the same limits for EHT, DHHB, Tinosorb S and Tinosorb M; check the others against IS 4707 (Part 4) before use. Zinc oxide is rough: it is set to the Ecosmetix working figure for Zano 10 (about SPF 1.66 per 1%), and other grades differ. Titanium dioxide is not in the calculator yet.
 2. Your details
 The estimate appears as soon as you send your details. Our R&D team may contact you about the formula.
@@ -8511,7 +8511,7 @@ No. The SPF on a label must come from a human test (ISO 24444) on the finished p
 How accurate is this SPF calculator?
 We checked it against 13 sunscreens whose human-tested SPF is published. On average the estimate was 18% away from the tested SPF; the largest miss was about 55%. Treat the result as a rough estimate with a likely range of about 25% either side.
 Which UV filters does the calculator include?
-Ten organic filters (octinoxate, avobenzone, octocrylene, homosalate, octisalate, ethylhexyl triazone, Uvinul A Plus, Tinosorb S, Tinosorb M and ecamsule) and zinc oxide (Zano 10), plus the SPF booster Polargel UV. Zinc oxide is a rough estimate because its protection depends on particle size, coating and dispersion. Titanium dioxide is not included yet.
+Ten organic filters (octinoxate, avobenzone, octocrylene, homosalate, octisalate, ethylhexyl triazone, Uvinul A Plus, Tinosorb S, Tinosorb M and ecamsule) and zinc oxide (Zano 10), plus the SPF booster Polargel UV, which raised SPF 17 to SPF 37 at its usual 3.5% in Ecosmetix's work. Zinc oxide is a rough estimate because its protection depends on particle size, coating and dispersion. Titanium dioxide is not included yet.
 Why do you ask for my email and phone number?
 So our R&D team can follow up if you want help with the formula, lab samples or SPF testing. We send your details and the filter list you entered to Ecosmetix only, as described in our privacy policy.
 What is PA and how is it estimated here?
