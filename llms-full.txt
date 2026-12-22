@@ -2039,6 +2039,8 @@ URL: https://www.ecosmetix.in/blog/
 
 Blog Insights for beauty brand founders
 Formulation, manufacturing, costs, claims and launches: practical guides from the Ecosmetix R&D team. New articles published regularly.
+22 December 2026 · Ecosmetix R&D
+GMP for Cosmetics in India: Rules, ISO 22716 and a Brand Checklist
 18 December 2026 · Ecosmetix R&D
 Sunscreen Testing in India: SPF, PA and Water Resistance
 15 December 2026 · Ecosmetix R&D
@@ -8530,5 +8532,125 @@ Why do you ask for my email and phone number?
 So our R&D team can follow up if you want help with the formula, lab samples or SPF testing. We send your details and the filter list you entered to Ecosmetix only, as described in our privacy policy.
 What is PA and how is it estimated here?
 PA is the UVA rating used in Japan and much of Asia, based on the UVA protection factor (UVA-PF): PA+ from 2, PA++ from 4, PA+++ from 8 and PA++++ from 16. The calculator estimates UVA-PF from the same film model. It assumes the filters stay stable in light, so it is less reliable than the SPF figure, especially for avobenzone.
+
+---
+
+# GMP for Cosmetics in India: Rules, ISO 22716, Checklist | Ecosmetix
+URL: https://www.ecosmetix.in/blog/gmp-for-cosmetics-india-guide/
+
+Ecosmetix blog GMP for Cosmetics in India: What the Law Requires, Where ISO 22716 Fits and What Brands Should Check
+22 December 2026 · By the Ecosmetix R&D team
+GMP for cosmetics, short for Good Manufacturing Practice, is the set of plant habits that make every batch of a cream, shampoo or serum come out the way it was designed: clean premises, trained people, calibrated equipment, written procedures and a record for every step. For an Indian brand owner the term turns up on almost every manufacturer's website, often with a certificate logo beside it. What it actually means, which parts are a legal duty and which are a voluntary badge, is far less clear.
+This guide separates the three layers. First, what the Cosmetics Rules, 2020 require from any licensed plant. Second, where ISO 22716, the international GMP guideline for cosmetics, fits in. Third, what evidence you as the brand should ask to see for your own product. If you are comparing partners, our quality and certifications page explains what our own licence and certificates cover, and our third party cosmetic manufacturing service shows how a project moves from brief to dispatch.
+What GMP for cosmetics means in practice
+A good formula on paper can still fail in a factory. Water can carry microbes, a mixer can hold residue from the last product, a scale can drift, or an operator can add a preservative at the wrong temperature. GMP is the system that closes those gaps before they reach a customer. It does not judge whether your formula is effective or safe; it judges whether the plant makes that formula the same way, batch after batch, and can prove it afterwards.
+Most GMP systems, Indian or international, look at the same building blocks:
+Premises: where the plant is, how it is built and how easily it can be kept clean.
+People: enough staff with the right experience, healthy, in clean clothing, and trained for their tasks.
+Equipment: suitable for the product type, cleaned between uses, serviced and calibrated.
+Materials: raw materials and packs checked on arrival and traceable to their supplier lot.
+Production and testing: written methods, in-process checks and release testing.
+Records: enough documentation to reconstruct the history of any batch.
+Three layers of GMP for cosmetics in India: legal baseline, voluntary certification and product evidence
+Layer 1: Legal baseline (Cosmetics Rules, 2020)
+Seventh Schedule premises · Eighth Schedule records · COS-7 GMP self-declaration · COS-8 licence
+Layer 2: Voluntary certification
+Third-party GMP audits, ISO 22716 (cosmetics GMP), ISO 9001 (quality system)
+Layer 3: Evidence for your product
+Specification, batch COA, stability and claim reports
+Diagram by Ecosmetix. Layer 1 applies to every licensed plant; layers 2 and 3 vary by plant and product.
+The legal baseline is the floor. Certificates sit on top of it, and only product-level evidence tells you about your own formula.
+Is GMP for cosmetics mandatory in India?
+Yes, in the sense that a plant cannot hold a cosmetic manufacturing licence without meeting GMP conditions. Under the Cosmetics Rules, 2020 , an applicant for a manufacturing licence has to submit Form COS-7, which the rules describe as "a self-declaration in Form COS- 7 conforming compliance with Good Manufacturing Practices". Once the licence is granted, Rule 26 adds that "the factory premises shall comply with the requirements and conditions specified in the Seventh Schedule."
+So the duty is real, but it is built into the licence rather than issued as a separate "GMP certificate" by the government. When a manufacturer says it is GMP certified, ask who issued the certificate, against which standard, and when it expires. That single question tells you whether you are looking at the legal baseline, a private audit, or an international standard. Our guide to the cosmetic manufacturing license in India covers the licence itself; this section is only about the GMP conditions attached to it.
+What the Seventh Schedule asks a cosmetic plant to have
+The Seventh Schedule of the Cosmetics Rules, 2020 is the closest thing India has to a written GMP code for cosmetics. Its first part sets general conditions for every plant. In plain words, it expects:
+a factory in a sanitary, well-ventilated place that is not used as a home or joined to living quarters;
+buildings that keep out insects, rodents and flies, with walls and floors that are free of cracks and easy to wash, and testing areas preferably apart from production;
+enough staff with suitable experience;
+water of potable quality for manufacture;
+disposal of sewage and effluent in line with pollution control board requirements;
+workers free of contagious disease, given clean uniforms and, where needed, masks, headgear and gloves, plus washing facilities and first aid;
+equipment that is serviced and calibrated on a schedule, with records kept;
+quality control by sampling, inspecting and testing raw materials, in-process material and finished goods.
+One detail is worth knowing. The schedule allows parametric release of finished products, meaning release based on validated process data rather than end testing, but only where procedures are robust and validated, and it excludes eye products, lipsticks and dental products from this route. If your range includes kajal, eyeliner or lipstick, expect finished-product testing before release.
+The second part lists equipment and a recommended working area for each product category. Two neighbouring schedules complete the picture: the Eighth Schedule sets what a manufacturing record must contain, and the Eleventh Schedule covers good laboratory practice for the testing lab, from calibration and reference materials to SOPs, raw data and archiving.
+Batch records: the paper trail GMP depends on
+If something goes wrong after launch, such as a complaint about smell or separation, the batch record is how the plant and the brand find out why. The Eighth Schedule lists what each manufacturing record must hold, and the list is short enough to use as a checklist when you review a batch.
+What a cosmetic batch manufacturing record holds under the Eighth Schedule, grouped in four stages
+1. Identity
+Serial number Product name Batch number Batch size
+2. Inputs
+Every ingredient Quantity required Quantity used Raw material refs
+3. Making
+Start and end dates Production and packing details Analytical report ref
+4. Release
+Date released for sale Signature of the responsible expert
+Diagram by Ecosmetix, grouping the items listed in the Eighth Schedule, Cosmetics Rules, 2020.
+A complete record lets anyone trace a batch from the raw material lot to the day it left the plant.
+Rule 26 also sets how long the paperwork lives. Manufacturing records have to be kept for three years after the expiry date of the batch, and test records for three years from the date of manufacture. For a brand, this matters when you plan a product with a long shelf life: the plant should still be able to pull your batch file well after the last unit is sold. Our guide to cosmetic quality control explains how the tests behind the analytical report reference are run.
+ISO 22716 and other GMP references compared
+ISO 22716:2007 is the international guideline for cosmetics GMP. ISO describes it as giving "guidelines for the production, control, storage and shipment of cosmetic products", and it states that the guidelines do not apply to research and development or to the distribution of finished products. ISO last reviewed and confirmed the standard in 2022. Certification bodies such as SGS audit plants against it, and note that it is used as a GMP reference in markets including the EU and ASEAN.
+The table below lines up the Indian rules, ISO 22716 and the US FDA's GMP guidelines and inspection checklist for cosmetics , which the FDA offers as a self-inspection aid. The point is not that one replaces another, but that they ask broadly the same questions with different levels of detail.
+Topic | Cosmetics Rules, 2020 (India) | ISO 22716 | US FDA checklist
+Legal status | Condition of the manufacturing licence | Voluntary guideline; certification by audit | Self-inspection guide
+Premises and hygiene | Seventh Schedule, Part I | Clause 4, Premises | Building and Facilities
+Equipment | Seventh Schedule, Part II, by product category | Clause 5, Equipment | Equipment
+People | Adequate experienced staff, health and hygiene | Clause 3, Personnel | Personnel
+Materials | Testing of each raw material lot | Clause 6, Raw materials and packaging materials | Raw Materials
+Laboratory | Eleventh Schedule good laboratory practice | Clause 9, Quality control laboratory | Laboratory Controls
+Records | Eighth Schedule batch record | Clause 17, Documentation | Records
+Deviations, complaints, change control, audits | No separate headings in the Seventh or Eighth Schedule; the Eleventh Schedule covers internal audits of the lab | Clauses 13 to 16 | Complaints
+A useful way to read this: the Indian rules are firm on premises, equipment and records, while ISO 22716 adds more on how a quality system is run, such as deviations, change control and audits. A plant certified to ISO 9001 has a general quality management system; that is helpful, but it is not a cosmetics GMP standard in itself.
+First-hand: how our plant lines up with the Seventh Schedule
+Creams, lotions, emulsions, pastes, cleansing milks and shampoos fall under one category in Part II of the Seventh Schedule. That is also where most of what we make sits. The schedule lists the equipment it expects for this category and recommends a working area of 25 square metres. The table sets that list beside the capacity we publish for our plant at HSIIDC Saha, Ambala.
+Seventh Schedule, creams and shampoos category | At the Ecosmetix plant
+Mixing and storage tanks of suitable material, with agitation | Three 500 kg mixers and one 300 kg mixer, together about 16,000 kg a day
+Filling and sealing equipment | Two tube filling machines (60,000 tubes a day) and five bottle filling machines (45,000 units a day)
+Weighing and measuring devices | Weights, temperatures and order of addition checked during every batch
+Labelling (not listed in the schedule, but part of a traceable pack) | Two automatic labelling machines (40,000 units a day); fill weight, sealing, batch number and dates are checked at packing
+Our plant holds a cosmetic manufacturing licence in Form COS-8 and is GMP and ISO 9001 certified. Every batch is checked at four points: raw materials and packs on arrival, the mix in progress, the finished bulk against its specification for look, smell, pH and viscosity, and the packs for fill weight, sealing and coding. Because the same R&D team develops formulas and hands them to production, a lab sample (usually ready within 14 days) is written up with the same process notes the floor will use at scale. Brands can see our documents and visit the plant by appointment.
+A GMP checklist for brand owners
+You do not need to audit a plant like an inspector, but a short set of checks will tell you whether GMP is lived or only framed on a wall. Use these before you sign and again before your first production run.
+Licence and scope: the COS-8 licence copy shows the address of the plant that will make your product and covers your product category.
+Certificates: any GMP, ISO 22716 or ISO 9001 certificate names the issuing body, the site and a valid expiry date.
+Specification: your product has a written specification with limits for appearance, odour, pH, viscosity and microbiology before the first batch.
+Batch record sample: ask to see a blank or redacted batch record and check it against the Eighth Schedule items above.
+Raw material traceability: pick one ingredient and ask how the plant would trace its supplier lot to your batch.
+Cleaning between products: ask how a mixer is cleaned after a coloured or fragranced batch and how that cleaning is recorded.
+Calibration: balances and pH meters carry a calibration label or log with a recent date.
+Water: ask what water goes into your product and how it is tested.
+Deviations: ask what happens when a batch is out of specification, who decides, and whether you are told.
+Your copies: agree that each batch ships with its certificate of analysis showing actual results.
+If a manufacturer answers these openly and can show records, its GMP is probably working. Hesitation on traceability or deviations is a better warning sign than a missing logo.
+What GMP does not cover
+GMP is about the process, not the product claim. A fully compliant plant can still make a formula that is unstable in your chosen pack or does not support a claim on the label. That is why GMP never replaces stability testing, safety assessment or claim tests for your own formula, and why ISO 22716 itself excludes research and development. Plan those tests alongside your launch, and keep the reports with your brand files.
+When you are ready to brief a product, share your actives, claims, pack and target cost through our product brief form . Our team will reply with a formula route and the documents you can expect for each batch.
+Frequently asked questions
+What is GMP in cosmetics?
+GMP, or Good Manufacturing Practice, is the system a cosmetic plant uses to make every batch consistently and safely: suitable premises, trained and healthy staff, clean and calibrated equipment, checked raw materials, written methods and a record for each batch. It controls how a product is made, not whether the formula works.
+Is GMP mandatory for cosmetics in India?
+Yes, as part of the licence. Under the Cosmetics Rules, 2020 a manufacturer applies with a GMP self-declaration in Form COS-7, and a licensed plant must meet the premises and equipment conditions of the Seventh Schedule. A separate private GMP or ISO certificate is optional.
+What is the difference between GMP and ISO 22716?
+GMP is the general idea of good manufacturing practice. ISO 22716:2007 is one written international guideline for cosmetics GMP, covering personnel, premises, equipment, materials, production, the lab, deviations, complaints, change control, audits and documentation. In India the legal baseline is the Cosmetics Rules; ISO 22716 certification is voluntary.
+Is ISO 9001 the same as a cosmetic GMP certificate?
+No. ISO 9001 certifies a general quality management system, which helps a plant plan, check and correct its work. It is not written for cosmetics, so it does not replace the premises, hygiene and batch record duties of cosmetics GMP.
+What records does GMP require for a cosmetic batch?
+The Eighth Schedule of the Cosmetics Rules, 2020 lists the product name, batch number and size, start and end dates, every ingredient with quantities required and used, raw material references, the analytical report reference, production and packing details, the release date and the signature of the responsible expert.
+How long must a cosmetic manufacturer keep batch records in India?
+Rule 26 of the Cosmetics Rules, 2020 asks for manufacturing records to be kept for three years after the expiry date of the batch, and for test records to be kept for three years from the date of manufacture.
+Does GMP apply to product development in the lab?
+ISO 22716 states that its guidelines do not apply to research and development or to distribution of finished products. Development work is still documented, but GMP controls start when a formula is produced, controlled, stored and shipped.
+Can a brand owner check a manufacturer's GMP?
+Yes. Ask for the licence and certificate copies, a sample batch record, how one raw material is traced to a batch, how mixers are cleaned and how out-of-specification batches are handled. Ecosmetix shares its documents and welcomes plant visits by appointment.
+References
+CDSCO: Cosmetics Rules, 2020 (Rules 23 and 26; Seventh, Eighth and Eleventh Schedules)
+ISO 22716:2007 Cosmetics: Good Manufacturing Practices (GMP), Guidelines on Good Manufacturing Practices
+DIN: ISO 22716:2007 table of contents
+US FDA: Good Manufacturing Practice (GMP) Guidelines/Inspection Checklist for Cosmetics
+SGS: The beauty that is ISO 22716 (July 2022)
+Planning a product? Share your product brief and our R&D team will reply within one working day. Start a project Have a product in mind?
+Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
+Share your product brief WhatsApp us
 
 ---
