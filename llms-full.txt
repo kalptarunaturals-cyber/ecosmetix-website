@@ -1000,6 +1000,8 @@ Anti-pigmentation manufacturing
 Anti-ageing manufacturing
 Hair serum manufacturing
 Read the guide on our blog
+Guide: PDRN serum, exosomes and ceramides
+Guide: encapsulated retinol and encapsulation
 All product ranges
 Which serum formats can you make?
 Water serums, gel serums, oil serums, emulsions and bi-phasic serums: around 15 to 20 texture types across our ranges.
@@ -1130,6 +1132,7 @@ Anti-ageing manufacturing
 Face wash manufacturing
 Skin care manufacturing
 Guide: private label skin care
+Guide: building a skin barrier repair range
 All product ranges
 Which textures can you make?
 Around 15 to 20 texture types, including water gels, gel creams, lotions and rich creams.
@@ -1318,6 +1321,8 @@ Under-eye care manufacturing
 Face serum manufacturing
 Face cream and moisturiser manufacturing
 Guide: stability testing and shelf life
+Guide: PDRN serum, exosomes and ceramides
+Guide: encapsulated retinol
 All product ranges
 Why encapsulated retinol?
 Encapsulation and microsponge delivery release retinol gradually, which helps reduce irritation.
@@ -1515,6 +1520,7 @@ Anti-ageing manufacturing
 Face serum manufacturing
 Face cream and moisturiser manufacturing
 Guide: launching an under-eye cream
+Guide: encapsulated retinol
 All product ranges
 What results are shown?
 Our results page shows an under-eye cream user trial over 12 days, shared with consent. Individual results vary.
@@ -2039,6 +2045,10 @@ URL: https://www.ecosmetix.in/blog/
 
 Blog Insights for beauty brand founders
 Formulation, manufacturing, costs, claims and launches: practical guides from the Ecosmetix R&D team. New articles published regularly.
+23 December 2026 · Ecosmetix R&D
+Encapsulated Retinol and Beyond: Encapsulation in Cosmetics
+23 December 2026 · Ecosmetix R&D
+PDRN Serum, Exosomes and Ceramides: Building a Barrier Repair Range
 22 December 2026 · Ecosmetix R&D
 GMP for Cosmetics in India: Rules, ISO 22716 and a Brand Checklist
 18 December 2026 · Ecosmetix R&D
@@ -2652,6 +2662,7 @@ Yes, encapsulated or liposomal actives usually cost more, but they can work at l
 Which delivery systems does Ecosmetix offer?
 Liposomes, microsponges, encapsulation, Z-Pods and HyaSphere, among others. See our innovations page.
 Related articles
+Encapsulated Retinol and Beyond: A Brand's Guide to Encapsulation in Cosmetics
 Face Serum Manufacturer in India: Formats, Actives, Process and Questions to Ask
 Building a Hair Growth Serum: Actives, Delivery and Honest Claims
 Under Eye Cream Manufacturer in India: Concerns, Formats, Testing and Claims
@@ -6708,6 +6719,7 @@ How Ecosmetix handles cosmetic quality control
 At Ecosmetix, quality starts in R&D. Raw materials come from pre-validated raw material libraries and go through incoming quality checks before use, and every formula is reviewed for stability and scale-up before it reaches production. Every project then follows one route: manufacturing, QC, filling and dispatch. With 16,000 kg/day of mixing and 60,000 tubes/day of filling capacity in Ambala, many batches pass through each week, so QC checkpoints are part of GMP for cosmetics on our floor rather than a final step.
 Lab samples are usually ready within 14 days of a clear brief, so we agree the tests that matter for your claims and pack early. Claims on client packs are supported by the client's own batch testing. Brands are welcome to visit our plant at HSIIDC Saha, Ambala, to review samples or approve a batch in person, and we ship finished goods across India.
 If you are planning a product and want to discuss its specification and testing plan from the start, share your product brief and our R&D team will come back to you with formula routes, a testing plan and the questions we need answered before sampling.
+Batch checks are one part of a wider quality system. See our guide to GMP for cosmetics in India for the plant habits behind every batch.
 Frequently asked questions
 What is quality control in cosmetics?
 Quality control in cosmetics is the testing and checking of raw materials, packaging, bulk product and filled packs against written specifications, followed by a documented decision to release or reject each batch.
@@ -7296,6 +7308,7 @@ A certificate of analysis with actual results for your batch
 Stability and safety reports for your formula
 Test reports behind each claim on the pack, such as SPF
 To see our documents, contact us or ask when you share your brief .
+Read more: GMP for cosmetics in India: what the law requires and what brands should check .
 FAQ Quality and certifications: questions
 Related pages and guides:
 Guide: batch quality checks
@@ -7407,6 +7420,7 @@ For the manufacturer: which bases already hold in vivo reports, and what changes
 How Ecosmetix supports sunscreen launches
 We develop and manufacture sunscreens at our plant in Ambala, Haryana, which is GMP and ISO 9001 certified and licensed in Form COS-8. Lab samples usually take about 14 days and cost Rs 10,000 per sample; a project typically takes 4 to 6 weeks from brief to dispatch, and minimum orders start from 500 pieces per product, depending on product, pack and customisation. Our mineral base with 25% zinc oxide already holds in vitro SPF 70 and in vivo SPF 50+ PA++++ results, and a value-tier SPF 50 PA++++ variant with zinc oxide and titanium dioxide is also available. We arrange SPF and PA testing support for your final formula as part of the project.
 For the wider picture on launching sun care under your own brand, read our guide to private label sunscreen in India and our explainer on mineral sunscreen without white cast . When you are ready, share your sunscreen brief with the filter route, SPF and PA target, texture, pack and a benchmark, and our R&D team will reply within one working day.
+Want a rough number before you test? Try our sunscreen SPF calculator , which estimates SPF from the UV filter percentages in your formula. It is a planning tool, not a substitute for a lab test.
 Frequently asked questions
 Is sunscreen testing required in India?
 Any SPF or PA figure printed on a sunscreen is a claim, and the brand and manufacturer must be able to back it with a test report on the final formula. The Bureau of Indian Standards publishes IS 17494:2025 as the Indian method for in vivo SPF testing. Ask your regulatory adviser how the current rules apply to your product and market.
@@ -7800,7 +7814,7 @@ Face cream and moisturiser | Low levels, in a lipid blend | Barrier creams
 Body lotion | Low levels | Very dry skin
 Baby care | Low levels | Gentle barrier creams
 Lip balm | Low levels | Dry lips
-Use levels are common industry ranges, not a recipe. The final level depends on your formula, claim and pack, and our R&D team confirms it in lab samples.
+Use levels are common industry ranges, not a recipe. The final level depends on your formula, claim and pack, and our R&D team confirms it in lab samples. Read our guide: PDRN serum, exosomes and ceramides: building a barrier range .
 Formulation notes Pairs well with, and what to watch
 Pairs well with | Cholesterol, fatty acids, niacinamide, panthenol
 What to watch | Ceramides are costly, so the level and the blend decide whether the claim is honest. We advise on a level that supports the claim.
@@ -8130,7 +8144,7 @@ Product | Typical use level | Good to know
 Anti-ageing serum and cream | Commonly 0.1 to 1% | Night use
 Face serum | Commonly 0.1 to 0.5% | Starter strength for new users
 Under-eye cream | Low levels | Very gentle versions only
-Use levels are common industry ranges, not a recipe. The final level depends on your formula, claim and pack, and our R&D team confirms it in lab samples.
+Use levels are common industry ranges, not a recipe. The final level depends on your formula, claim and pack, and our R&D team confirms it in lab samples. Read our guide: encapsulated retinol and encapsulation in cosmetics .
 Formulation notes Pairs well with, and what to watch
 Pairs well with | Peptides, ceramides, niacinamide, bakuchiol
 What to watch | Night use, sunscreen in the day, and a clear pregnancy warning on the label. Needs protection from air and light; encapsulation helps.
@@ -8354,7 +8368,7 @@ Face serum | Depends on the form of vitamin C | Most common format
 Face cream | Depends on the form | Day cream with SPF partner
 Face wash | Low levels | Brightening cleanser for daily use
 Anti-pigmentation range | Depends on the form | Paired with arbutin or niacinamide
-Use levels are common industry ranges, not a recipe. The final level depends on your formula, claim and pack, and our R&D team confirms it in lab samples.
+Use levels are common industry ranges, not a recipe. The final level depends on your formula, claim and pack, and our R&D team confirms it in lab samples. Read our guide: encapsulation in cosmetics .
 Formulation notes Pairs well with, and what to watch
 Pairs well with | Vitamin E, ferulic acid, niacinamide, alpha arbutin
 What to watch | Colour change (turning yellow or brown) is the main risk. Pack choice matters: airless or opaque packs protect it from air and light. Stability testing is a must.
@@ -8408,7 +8422,7 @@ Product | Typical use level | Good to know
 Sunscreen | Up to 25% as a UV filter | SPF 15 to 70 from one base
 Baby care | As the formula needs | Mineral options for kids
 Lip balm | As the formula needs | SPF lip care
-Use levels are common industry ranges, not a recipe. The final level depends on your formula, claim and pack, and our R&D team confirms it in lab samples.
+Use levels are common industry ranges, not a recipe. The final level depends on your formula, claim and pack, and our R&D team confirms it in lab samples. Try our sunscreen SPF calculator for a rough estimate.
 Formulation notes Pairs well with, and what to watch
 Pairs well with | Niacinamide, vitamin E, hyaluronic acid
 What to watch | SPF and PA numbers on the pack must come from lab testing of the final product. White cast and texture need careful particle and base choice.
@@ -8649,6 +8663,145 @@ ISO 22716:2007 Cosmetics: Good Manufacturing Practices (GMP), Guidelines on Good
 DIN: ISO 22716:2007 table of contents
 US FDA: Good Manufacturing Practice (GMP) Guidelines/Inspection Checklist for Cosmetics
 SGS: The beauty that is ISO 22716 (July 2022)
+Planning a product? Share your product brief and our R&D team will reply within one working day. Start a project Have a product in mind?
+Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
+Share your product brief WhatsApp us
+
+---
+
+# PDRN Serum, Exosomes and Ceramides for Barrier Repair | Ecosmetix
+URL: https://www.ecosmetix.in/blog/pdrn-serum-exosomes-ceramides-skin-barrier/
+
+Ecosmetix blog PDRN Serum, Exosomes and Ceramides: How to Build a Skin Barrier Repair Range
+23 December 2026 · By the Ecosmetix R&D team
+A PDRN serum is now one of the most searched skin care products in India, and it rarely sells alone. Brands pair it with exosomes, ceramides and the promise of a stronger skin barrier. This guide explains what each of these actives is, what the evidence does and does not show, and how Ecosmetix builds them into a barrier repair range for your brand, from the serum to the moisturiser .
+The short version: ceramides rebuild the barrier itself, PDRN and exosomes are newer bio-actives that support repair and renewal, and the strongest products use them together with honest, cosmetic claims.
+What the skin barrier is, and why ceramides come first
+The barrier sits in the stratum corneum, the outermost layer of the skin. Flat dead cells act like bricks, and a lipid mix fills the gaps like mortar. That mortar is what keeps water in and irritants out. Research on barrier lipids reports that it is roughly half ceramides, a quarter cholesterol and about 15% free fatty acids by weight.
+What the barrier's "mortar" is made of (% by weight)
+Ceramides ~50%
+Cholesterol ~25%
+Free fatty acids 10–15%
+Source: Feingold, J Lipid Res 2007; ranges vary slightly between studies.
+The barrier needs all three lipid families, not ceramides alone.
+That is why we formulate ceramides as part of a lipid blend with cholesterol and fatty acids, rather than adding a single ceramide for the label. For skin barrier repair, common cosmetic forms include ceramide NP, ceramide AP and ceramide EOP, plus phytosphingosine. They are costly, so the amount and the blend decide whether a "barrier repair" claim is earned.
+PDRN serum: what it is, and what it can honestly promise
+PDRN stands for polydeoxyribonucleotide: purified, low-molecular-weight DNA fragments, traditionally taken from salmon or trout. Most of the clinical evidence comes from injections used in aesthetic clinics and wound care, not from serums applied to healthy skin. Dermatologists quoted in the press make the same point: topical PDRN shows promise, but the evidence is still developing.
+For a brand, that means three practical rules:
+Claim the feel, not the clinic. Hydration, a smoother look and support for the barrier are fair cosmetic claims. "Works like a skin booster injection" is not.
+Ask for the raw material's specification. Real PDRN is purified DNA with a stated molecular weight and purity, not a fish extract that happens to contain DNA.
+Decide on the source early. Salmon-derived PDRN is animal-derived, so it cannot go into a product labelled vegan. Plant-derived DNA alternatives exist for vegan ranges.
+Because DNA fragments are large molecules, a good PDRN serum relies on the rest of the formula, such as humectants, barrier lipids and the right delivery system, to make the product feel and perform well on its own.
+Exosomes in skin care: sources and rules
+Exosomes are tiny vesicles that cells release to carry signals. In skin care the word covers several very different materials: vesicles from plants, from milk, from bacterial fermentation, and, outside cosmetics, from human stem cell cultures. Regulators in the EU, UK and US treat human-derived material as biological or drug material, which keeps it out of ordinary skin care; most markets accept only well-characterised plant or fermentation sources.
+At Ecosmetix we use only non-human sources. Our under-eye range, for example, includes Exo-K, built on milk-derived exosomes alongside microsponge retinol and peptides. As with PDRN, claims should stay cosmetic: renewal and a smoother, fresher look, supported by a user trial on the finished product.
+PDRN serum, exosomes and ceramides in one barrier range
+Active | Main job in the formula | Best product format | Claim wording that stays cosmetic
+Ceramides (with cholesterol and fatty acids) | Rebuild the barrier's lipids | Cream, lotion, cleanser | Helps restore the skin barrier; reduces dryness
+PDRN | Supports repair and hydration | Serum, ampoule, sheet mask | Supports skin recovery; smoother, plumper look
+Exosomes (plant, milk or ferment) | Renewal signals | Serum, eye cream | Fresher, renewed-looking skin
+Barrier support: panthenol, niacinamide, hyaluronic acid | Calm and hydrate | Any format | Soothes, hydrates, comforts
+A strong first launch is two products: a PDRN or exosome serum, and a ceramide moisturizer or barrier repair cream to seal it in. A gentle, low-pH cleanser can follow as the third step. Our anti-ageing range already lists PDRN and exosomes alongside microsponge retinol, so the barrier products can sit next to a retinol night serum without fighting it.
+Formulation points we check before your sample
+pH and the cleanser. A barrier range is undone by a harsh cleanser, so we keep the whole routine mild.
+Preservation. Biological actives such as PDRN and exosome solutions are good food for microbes, so the preservative system is tested, not assumed.
+Stability. Ceramides can crystallise out of a cream if the base is wrong; we check this in stability testing .
+Evidence for the claim. For a barrier claim, the useful tests are instrument readings of water loss through the skin (TEWL) and skin hydration before and after use, on the finished product.
+What to put in your brief
+Tell us who the customer is (dry, sensitive, post-procedure or acne-prone skin), whether the range must be vegan, which hero active you want on the front of the pack, your price point and the claims you hope to make. With that, our R&D team can suggest levels and a delivery system, and send lab samples, usually within 14 days. Production runs start at 500 pieces per product, and most projects reach dispatch 4 to 6 weeks after the brief. Start with the product brief form .
+Frequently asked questions
+What is a PDRN serum?
+A serum that contains PDRN (polydeoxyribonucleotide), purified DNA fragments usually taken from salmon or trout. In cosmetics it is used to support skin recovery, hydration and a smoother look.
+Does topical PDRN work like PDRN injections?
+No. Most clinical evidence for PDRN comes from injections. Topical serums show promise, but the evidence is still developing, so claims on a serum should stay cosmetic.
+Is PDRN vegan?
+Salmon-derived PDRN is animal-derived, so it is not vegan. Plant-derived DNA alternatives can be used for a vegan range.
+Are exosomes allowed in cosmetics?
+Human-derived exosomes are treated as biological material in the EU, UK and US and are kept out of ordinary skin care. Plant, milk and fermentation-derived sources are the common cosmetic options. Ecosmetix uses only non-human sources.
+Why use ceramides with cholesterol and fatty acids?
+The skin's own barrier lipids are a mix of all three, roughly half ceramides, a quarter cholesterol and 10 to 15% fatty acids, so a blend matches the barrier better than ceramides alone.
+Can PDRN, exosomes and ceramides be used in one product?
+Yes, but each needs the right base. Many brands put PDRN or exosomes in a serum and ceramides in the cream that follows, which keeps each formula simple and stable.
+How do I prove a skin barrier claim?
+Test the finished product for water loss through the skin (TEWL) and skin hydration before and after use, and word the claim to match the result.
+Can Ecosmetix make a PDRN serum under my brand?
+Yes. We develop and manufacture PDRN, exosome and ceramide products under your brand, with MOQ from 500 pieces per product and lab samples usually within 14 days.
+References
+Feingold KR. The role of epidermal lipids in cutaneous permeability barrier homeostasis. J Lipid Res, 2007
+Dermatology Times: Social media mythbusters, PDRN serums
+in-cosmetics: Exosomes and exosome-like skincare
+Exosomes in professional cosmetics: regulation and plant-derived alternatives. Cosmetics, 2026, 13, 131
+Journal of Drugs in Dermatology: ceramide-containing cleansers and moisturizers, review and consensus
+Planning a product? Share your product brief and our R&D team will reply within one working day. Start a project Have a product in mind?
+Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
+Share your product brief WhatsApp us
+
+---
+
+# Encapsulated Retinol: A Guide to Encapsulation in Cosmetics | Ecosmetix
+URL: https://www.ecosmetix.in/blog/encapsulated-retinol-encapsulation-in-cosmetics/
+
+Ecosmetix blog Encapsulated Retinol and Beyond: A Brand's Guide to Encapsulation in Cosmetics
+23 December 2026 · By the Ecosmetix R&D team
+Encapsulated retinol is the best-known example of a wider idea: wrap a fragile or irritating active in a protective carrier, so it survives in the bottle and reaches the skin more gently. Encapsulation in cosmetics now covers vitamin C, salicylic acid, peptides, essential oils and even fragrance. This guide is for brand owners choosing a serum or anti-ageing launch: which carrier suits which active, the questions to ask, and how to read the percentage on an encapsulated ingredient.
+If you want the overview of liposomes, microsponges and our other platforms first, read our delivery systems explainer . This article goes one level deeper, into how to choose and check an encapsulated active.
+Why encapsulate an active at all?
+A scientific review of the field (Casanova and Santos, Journal of Microencapsulation, 2016) groups the reasons into stability during storage, controlled release on the skin and safe delivery to the target site. In everyday product terms, brands encapsulate for five reasons:
+Stability. Retinol and vitamin C break down in air and light. A shell slows that down.
+Comfort. Releasing an active gradually, rather than all at once, usually means less stinging and redness.
+Separation. Two actives that react with each other can share a formula if one is held inside a carrier.
+Texture and smell. Oily or strong-smelling actives become easier to put into light gels.
+A story the customer understands. "Slow-release retinol" is a clear, honest selling point when the carrier really does that.
+Encapsulated retinol and other actives: which carrier suits which
+Carrier | What it is | Actives it often holds | Why brands choose it
+Microsponges | Porous polymer beads that soak up the active | Retinol , bakuchiol | Gradual release, gentler feel
+Polymer microcapsules | A core of active inside a solid shell | Vitamin C, salicylic acid, fragrance | Protects the active until rubbed in
+Liposomes | Lipid bubbles with water inside | Water- and oil-soluble actives, scalp actives | Skin-friendly lipids, works in shampoos too
+Solid lipid nanoparticles | Tiny particles of solid fat | Retinol, vitamin E, coenzyme Q10 | Protects oil-soluble actives from oxygen
+Cyclodextrin complexes | Sugar rings that hold one molecule each | Retinol, essential oils, odour molecules | Improves stability and masks smell
+No carrier is best for everything. The choice depends on whether the active is oil- or water-soluble, the product format, the pH and the target price.
+Free versus encapsulated retinol: what changes on the skin
+Illustrative release pattern after application
+Time after application
+Active available
+Free active: high peak, then fades
+Encapsulated: lower, longer release
+Shape only, not measured data. Real release depends on the carrier and is checked in the lab.
+The lower peak is the point: much of retinol's irritation comes from a burst of active hitting the skin at once. Spreading it out is why we use microsponge retinol in our anti-ageing and under-eye ranges.
+How encapsulation shows up in Ecosmetix products
+Microsponge retinol and bakuchiol in night serums and eye creams, for gradual release.
+Encapsulated vitamin C in serums, to slow colour change in the bottle.
+Encapsulated salicylic acid in our active pimple patch , with a proprietary active; Ecosmetix user trials showed visible clearing in 10 to 21 days. Results vary by user.
+Azelaic Z-Pods for targeted delivery in acne-prone skin care.
+Read the percentage carefully
+This is where brands most often get caught out. An encapsulated raw material is mostly carrier: the shell, the sponge or the lipids, plus the active. So "2% encapsulated retinol" on a sales sheet may mean 2% of the raw material, which delivers far less pure retinol. The loading, meaning how much active each gram of raw material holds, is set by the supplier and varies from product to product.
+Before you print a percentage on the pack, ask for:
+the loading of the raw material, from its specification;
+the real active level in the finished formula, worked out from that loading;
+the release or stability data behind any "slow-release" or "stable" claim;
+the INCI list , which will name the carrier materials as well as the active.
+Our R&D team does this calculation for every encapsulated active, so the claim on your pack matches what is in the bottle.
+Cost, MOQ and timelines
+Encapsulated actives usually cost more per kilo than the plain active, but they can often be used at a lower real level with better comfort, so the cost per unit stays manageable. We share a target-cost option with every quote. Production for encapsulated serums and creams starts at 500 pieces per product, lab samples cost ₹10,000 each and are usually ready within 14 days, and most projects dispatch 4 to 6 weeks after the brief is approved. Send your idea through the product brief form .
+Frequently asked questions
+What is encapsulated retinol?
+Retinol held inside a carrier, such as a microsponge or a lipid particle, so it is protected from air and light and released onto the skin gradually. This usually means better stability and less irritation than free retinol.
+Is encapsulated retinol weaker than normal retinol?
+Not necessarily. The release is slower, which can make it more comfortable. What matters is the real retinol level in the finished formula, which depends on the loading of the encapsulated raw material.
+What does encapsulation in cosmetics mean?
+Wrapping an active ingredient in a protective carrier, such as a microsponge, microcapsule, liposome, lipid nanoparticle or cyclodextrin, to protect it, control its release or improve texture and smell.
+Which actives benefit most from encapsulation?
+Unstable or irritating actives: retinol, vitamin C, salicylic acid, some peptides, essential oils and fragrance.
+Can I print the encapsulated percentage on my pack?
+Only if it reflects the real active level in the formula. The percentage of an encapsulated raw material is not the same as the percentage of active, so ask for the loading first.
+Do encapsulated actives cost more?
+Usually yes per kilo, but they can often be used at a lower real level with better comfort, so the cost per unit stays manageable.
+Does Ecosmetix make encapsulated products under my brand?
+Yes. We use microsponge retinol and bakuchiol, encapsulated vitamin C, encapsulated salicylic acid and Azelaic Z-Pods, with MOQ from 500 pieces per product.
+References
+Casanova F, Santos L. Encapsulation of cosmetic active ingredients for topical application: a review. Journal of Microencapsulation, 2016, 33(1):1-17
+Nanocarrier technology for cosmetic active ingredients: review (PMC8286087)
+Liposomes in cosmeceutics. Expert Opinion on Drug Delivery, 2012
 Planning a product? Share your product brief and our R&D team will reply within one working day. Start a project Have a product in mind?
 Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
 Share your product brief WhatsApp us
