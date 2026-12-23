@@ -2046,9 +2046,9 @@ URL: https://www.ecosmetix.in/blog/
 Blog Insights for beauty brand founders
 Formulation, manufacturing, costs, claims and launches: practical guides from the Ecosmetix R&D team. New articles published regularly.
 23 December 2026 · Ecosmetix R&D
-Encapsulated Retinol and Beyond: Encapsulation in Cosmetics
-23 December 2026 · Ecosmetix R&D
 PDRN Serum, Exosomes and Ceramides: Building a Barrier Repair Range
+23 December 2026 · Ecosmetix R&D
+Encapsulated Retinol and Beyond: Encapsulation in Cosmetics
 22 December 2026 · Ecosmetix R&D
 GMP for Cosmetics in India: Rules, ISO 22716 and a Brand Checklist
 18 December 2026 · Ecosmetix R&D
@@ -8669,75 +8669,6 @@ Share your product brief WhatsApp us
 
 ---
 
-# PDRN Serum, Exosomes and Ceramides for Barrier Repair | Ecosmetix
-URL: https://www.ecosmetix.in/blog/pdrn-serum-exosomes-ceramides-skin-barrier/
-
-Ecosmetix blog PDRN Serum, Exosomes and Ceramides: How to Build a Skin Barrier Repair Range
-23 December 2026 · By the Ecosmetix R&D team
-A PDRN serum is now one of the most searched skin care products in India, and it rarely sells alone. Brands pair it with exosomes, ceramides and the promise of a stronger skin barrier. This guide explains what each of these actives is, what the evidence does and does not show, and how Ecosmetix builds them into a barrier repair range for your brand, from the serum to the moisturiser .
-The short version: ceramides rebuild the barrier itself, PDRN and exosomes are newer bio-actives that support repair and renewal, and the strongest products use them together with honest, cosmetic claims.
-What the skin barrier is, and why ceramides come first
-The barrier sits in the stratum corneum, the outermost layer of the skin. Flat dead cells act like bricks, and a lipid mix fills the gaps like mortar. That mortar is what keeps water in and irritants out. Research on barrier lipids reports that it is roughly half ceramides, a quarter cholesterol and about 15% free fatty acids by weight.
-What the barrier's "mortar" is made of (% by weight)
-Ceramides ~50%
-Cholesterol ~25%
-Free fatty acids 10–15%
-Source: Feingold, J Lipid Res 2007; ranges vary slightly between studies.
-The barrier needs all three lipid families, not ceramides alone.
-That is why we formulate ceramides as part of a lipid blend with cholesterol and fatty acids, rather than adding a single ceramide for the label. For skin barrier repair, common cosmetic forms include ceramide NP, ceramide AP and ceramide EOP, plus phytosphingosine. They are costly, so the amount and the blend decide whether a "barrier repair" claim is earned.
-PDRN serum: what it is, and what it can honestly promise
-PDRN stands for polydeoxyribonucleotide: purified, low-molecular-weight DNA fragments, traditionally taken from salmon or trout. Most of the clinical evidence comes from injections used in aesthetic clinics and wound care, not from serums applied to healthy skin. Dermatologists quoted in the press make the same point: topical PDRN shows promise, but the evidence is still developing.
-For a brand, that means three practical rules:
-Claim the feel, not the clinic. Hydration, a smoother look and support for the barrier are fair cosmetic claims. "Works like a skin booster injection" is not.
-Ask for the raw material's specification. Real PDRN is purified DNA with a stated molecular weight and purity, not a fish extract that happens to contain DNA.
-Decide on the source early. Salmon-derived PDRN is animal-derived, so it cannot go into a product labelled vegan. Plant-derived DNA alternatives exist for vegan ranges.
-Because DNA fragments are large molecules, a good PDRN serum relies on the rest of the formula, such as humectants, barrier lipids and the right delivery system, to make the product feel and perform well on its own.
-Exosomes in skin care: sources and rules
-Exosomes are tiny vesicles that cells release to carry signals. In skin care the word covers several very different materials: vesicles from plants, from milk, from bacterial fermentation, and, outside cosmetics, from human stem cell cultures. Regulators in the EU, UK and US treat human-derived material as biological or drug material, which keeps it out of ordinary skin care; most markets accept only well-characterised plant or fermentation sources.
-At Ecosmetix we use only non-human sources. Our under-eye range, for example, includes Exo-K, built on milk-derived exosomes alongside microsponge retinol and peptides. As with PDRN, claims should stay cosmetic: renewal and a smoother, fresher look, supported by a user trial on the finished product.
-PDRN serum, exosomes and ceramides in one barrier range
-Active | Main job in the formula | Best product format | Claim wording that stays cosmetic
-Ceramides (with cholesterol and fatty acids) | Rebuild the barrier's lipids | Cream, lotion, cleanser | Helps restore the skin barrier; reduces dryness
-PDRN | Supports repair and hydration | Serum, ampoule, sheet mask | Supports skin recovery; smoother, plumper look
-Exosomes (plant, milk or ferment) | Renewal signals | Serum, eye cream | Fresher, renewed-looking skin
-Barrier support: panthenol, niacinamide, hyaluronic acid | Calm and hydrate | Any format | Soothes, hydrates, comforts
-A strong first launch is two products: a PDRN or exosome serum, and a ceramide moisturizer or barrier repair cream to seal it in. A gentle, low-pH cleanser can follow as the third step. Our anti-ageing range already lists PDRN and exosomes alongside microsponge retinol, so the barrier products can sit next to a retinol night serum without fighting it.
-Formulation points we check before your sample
-pH and the cleanser. A barrier range is undone by a harsh cleanser, so we keep the whole routine mild.
-Preservation. Biological actives such as PDRN and exosome solutions are good food for microbes, so the preservative system is tested, not assumed.
-Stability. Ceramides can crystallise out of a cream if the base is wrong; we check this in stability testing .
-Evidence for the claim. For a barrier claim, the useful tests are instrument readings of water loss through the skin (TEWL) and skin hydration before and after use, on the finished product.
-What to put in your brief
-Tell us who the customer is (dry, sensitive, post-procedure or acne-prone skin), whether the range must be vegan, which hero active you want on the front of the pack, your price point and the claims you hope to make. With that, our R&D team can suggest levels and a delivery system, and send lab samples, usually within 14 days. Production runs start at 500 pieces per product, and most projects reach dispatch 4 to 6 weeks after the brief. Start with the product brief form .
-Frequently asked questions
-What is a PDRN serum?
-A serum that contains PDRN (polydeoxyribonucleotide), purified DNA fragments usually taken from salmon or trout. In cosmetics it is used to support skin recovery, hydration and a smoother look.
-Does topical PDRN work like PDRN injections?
-No. Most clinical evidence for PDRN comes from injections. Topical serums show promise, but the evidence is still developing, so claims on a serum should stay cosmetic.
-Is PDRN vegan?
-Salmon-derived PDRN is animal-derived, so it is not vegan. Plant-derived DNA alternatives can be used for a vegan range.
-Are exosomes allowed in cosmetics?
-Human-derived exosomes are treated as biological material in the EU, UK and US and are kept out of ordinary skin care. Plant, milk and fermentation-derived sources are the common cosmetic options. Ecosmetix uses only non-human sources.
-Why use ceramides with cholesterol and fatty acids?
-The skin's own barrier lipids are a mix of all three, roughly half ceramides, a quarter cholesterol and 10 to 15% fatty acids, so a blend matches the barrier better than ceramides alone.
-Can PDRN, exosomes and ceramides be used in one product?
-Yes, but each needs the right base. Many brands put PDRN or exosomes in a serum and ceramides in the cream that follows, which keeps each formula simple and stable.
-How do I prove a skin barrier claim?
-Test the finished product for water loss through the skin (TEWL) and skin hydration before and after use, and word the claim to match the result.
-Can Ecosmetix make a PDRN serum under my brand?
-Yes. We develop and manufacture PDRN, exosome and ceramide products under your brand, with MOQ from 500 pieces per product and lab samples usually within 14 days.
-References
-Feingold KR. The role of epidermal lipids in cutaneous permeability barrier homeostasis. J Lipid Res, 2007
-Dermatology Times: Social media mythbusters, PDRN serums
-in-cosmetics: Exosomes and exosome-like skincare
-Exosomes in professional cosmetics: regulation and plant-derived alternatives. Cosmetics, 2026, 13, 131
-Journal of Drugs in Dermatology: ceramide-containing cleansers and moisturizers, review and consensus
-Planning a product? Share your product brief and our R&D team will reply within one working day. Start a project Have a product in mind?
-Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
-Share your product brief WhatsApp us
-
----
-
 # Encapsulated Retinol: A Guide to Encapsulation in Cosmetics | Ecosmetix
 URL: https://www.ecosmetix.in/blog/encapsulated-retinol-encapsulation-in-cosmetics/
 
@@ -8802,6 +8733,85 @@ References
 Casanova F, Santos L. Encapsulation of cosmetic active ingredients for topical application: a review. Journal of Microencapsulation, 2016, 33(1):1-17
 Nanocarrier technology for cosmetic active ingredients: review (PMC8286087)
 Liposomes in cosmeceutics. Expert Opinion on Drug Delivery, 2012
+Planning a product? Share your product brief and our R&D team will reply within one working day. Start a project Have a product in mind?
+Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
+Share your product brief WhatsApp us
+
+---
+
+# PDRN Serum, Exosomes and Ceramides for Barrier Repair | Ecosmetix
+URL: https://www.ecosmetix.in/blog/pdrn-serum-exosomes-ceramides-skin-barrier/
+
+Ecosmetix blog PDRN Serum, Exosomes and Ceramides: How to Build a Skin Barrier Repair Range
+23 December 2026 · By the Ecosmetix R&D team
+A PDRN serum is now one of the most searched skin care products in India, and it rarely sells alone. Brands pair it with exosomes, ceramides and the promise of a stronger skin barrier. This guide explains what each of these actives is, what the evidence does and does not show, and how Ecosmetix builds them into a barrier repair range for your brand, from the serum to the moisturiser .
+The short version: ceramides rebuild the barrier itself, PDRN and exosomes are newer bio-actives that support repair and renewal, and the strongest products use them together with honest, cosmetic claims.
+What the skin barrier is, and why ceramides come first
+The barrier sits in the stratum corneum, the outermost layer of the skin. Flat dead cells act like bricks, and a lipid mix fills the gaps like mortar. That mortar is what keeps water in and irritants out. Research on barrier lipids reports that it is roughly half ceramides, a quarter cholesterol and about 15% free fatty acids by weight.
+What the barrier's "mortar" is made of (% by weight)
+Ceramides ~50%
+Cholesterol ~25%
+Free fatty acids 10–15%
+Source: Feingold, J Lipid Res 2007; ranges vary slightly between studies.
+The barrier needs all three lipid families, not ceramides alone.
+That is why we formulate ceramides as part of a lipid blend with cholesterol and fatty acids, rather than adding a single ceramide for the label. For skin barrier repair, common cosmetic forms include ceramide NP, ceramide AP and ceramide EOP, plus phytosphingosine. They are costly, so the amount and the blend decide whether a "barrier repair" claim is earned.
+PDRN serum: what it is, and what it can honestly promise
+PDRN stands for polydeoxyribonucleotide: purified, low-molecular-weight DNA fragments, traditionally taken from salmon or trout. Most of the clinical evidence comes from injections used in aesthetic clinics and wound care, not from serums applied to healthy skin. Dermatologists quoted in the press make the same point: topical PDRN shows promise, but the evidence is still developing.
+For a brand, that means three practical rules:
+Claim the feel, not the clinic. Hydration, a smoother look and support for the barrier are fair cosmetic claims. "Works like a skin booster injection" is not.
+Ask for the raw material's specification. Real PDRN is purified DNA with a stated molecular weight and purity, not a fish extract that happens to contain DNA.
+Decide on the source early. Salmon-derived PDRN is animal-derived, so it cannot go into a product labelled vegan. Plant-derived DNA alternatives exist for vegan ranges.
+Because DNA fragments are large molecules, a good PDRN serum relies on the rest of the formula, such as humectants, barrier lipids and the right delivery system, to make the product feel and perform well on its own.
+Exosomes in skin care: sources and rules
+Exosomes are tiny vesicles that cells release to carry signals. In skin care the word covers several very different materials: vesicles from plants, from milk, from bacterial fermentation, and, outside cosmetics, from human stem cell cultures. Regulators in the EU, UK and US treat human-derived material as biological or drug material, which keeps it out of ordinary skin care; most markets accept only well-characterised plant or fermentation sources.
+At Ecosmetix we use only non-human sources. Our under-eye range, for example, includes Exo-K, built on milk-derived exosomes alongside microsponge retinol and peptides. As with PDRN, claims should stay cosmetic: renewal and a smoother, fresher look, supported by a user trial on the finished product.
+Beyond ceramides: Celaskin for dry, red, irritated skin
+Celaskin is the topical form of Celadrin, a blend of cetylated (esterified) fatty acids: cetyl myristoleate, cetyl myristate, cetyl palmitoleate, cetyl laurate, cetyl palmitate and cetyl oleate. Where ceramides refill the barrier's lipids, Celaskin is used mainly for its soothing, emollient action on skin that is visibly scaly, red or cracked.
+The supplier reports a double-blind, placebo-controlled 14-day study in which dermatologists scored clear reductions in scaliness, redness, dryness and cracking. That is the supplier's own study, and it did not compare Celaskin with ceramides, so we treat the two as partners rather than rivals: ceramides to rebuild the barrier, Celaskin to calm the skin while it recovers.
+Two practical points: earlier Celadrin grades came from beef tallow, so a vegan range needs the plant-sourced grade; and claims stay cosmetic, such as "soothes dry, irritated-looking skin". Ecosmetix sources Celaskin and can add it to your barrier cream or balm.
+Do ceramides cause purging?
+Not in the true sense. Purging is a short-term flare caused by actives that speed up skin cell turnover, such as retinoids and acids, and ceramides do not do that. Research also links acne-prone skin with lower ceramide levels, not higher.
+Some buyers do report breakouts after ceramide creams, though, and the reviews show why. We looked at Amazon review analysis (via Helium 10) for one of the best-selling ceramide creams on Amazon US, covering June to December 2026. Positive review topics outnumbered negative ones by more than five to one (904 mentions against 170). Among the complaints, "too thick" came first (34 mentions), with irritation or reactions close behind (33), and only a few reviews mentioned breakouts or cysts. The pattern points to the base: a rich, occlusive cream can feel heavy and clog pores on oily or acne-prone skin, whatever its ceramides.
+So for acne-prone customers we keep barrier creams light, oil-balanced and checked for a pore-clogging feel, and we pair ceramides with soothing Celaskin rather than heavier butters.
+PDRN serum, exosomes and ceramides in one barrier range
+Active | Main job in the formula | Best product format | Claim wording that stays cosmetic
+Ceramides (with cholesterol and fatty acids) | Rebuild the barrier's lipids | Cream, lotion, cleanser | Helps restore the skin barrier; reduces dryness
+PDRN | Supports repair and hydration | Serum, ampoule, sheet mask | Supports skin recovery; smoother, plumper look
+Exosomes (plant, milk or ferment) | Renewal signals | Serum, eye cream | Fresher, renewed-looking skin
+Celaskin (cetylated fatty acids) | Soothes and softens | Barrier cream, balm | Soothes dry, irritated-looking skin
+Barrier support: panthenol, niacinamide, hyaluronic acid | Calm and hydrate | Any format | Soothes, hydrates, comforts
+A strong first launch is two products: a PDRN or exosome serum, and a ceramide moisturizer or barrier repair cream to seal it in. A gentle, low-pH cleanser can follow as the third step. Our anti-ageing range already lists PDRN and exosomes alongside microsponge retinol, so the barrier products can sit next to a retinol night serum without fighting it.
+Formulation points we check before your sample
+pH and the cleanser. A barrier range is undone by a harsh cleanser, so we keep the whole routine mild.
+Preservation. Biological actives such as PDRN and exosome solutions are good food for microbes, so the preservative system is tested, not assumed.
+Stability. Ceramides can crystallise out of a cream if the base is wrong; we check this in stability testing .
+Evidence for the claim. For a barrier claim, the useful tests are instrument readings of water loss through the skin (TEWL) and skin hydration before and after use, on the finished product.
+What to put in your brief
+Tell us who the customer is (dry, sensitive, post-procedure or acne-prone skin), whether the range must be vegan, which hero active you want on the front of the pack, your price point and the claims you hope to make. With that, our R&D team can suggest levels and a delivery system, and send lab samples, usually within 14 days. Production runs start at 500 pieces per product, and most projects reach dispatch 4 to 6 weeks after the brief. Start with the product brief form .
+Frequently asked questions
+What is a PDRN serum?
+A serum that contains PDRN (polydeoxyribonucleotide), purified DNA fragments usually taken from salmon or trout. In cosmetics it is used to support skin recovery, hydration and a smoother look.
+Does topical PDRN work like PDRN injections?
+No. Most clinical evidence for PDRN comes from injections. Topical serums show promise, but the evidence is still developing, so claims on a serum should stay cosmetic.
+Are exosomes allowed in cosmetics?
+Human-derived exosomes are treated as biological material in the EU, UK and US and are kept out of ordinary skin care. Plant, milk and fermentation-derived sources are the common cosmetic options. Ecosmetix uses only non-human sources.
+Why use ceramides with cholesterol and fatty acids?
+The skin's own barrier lipids are a mix of all three, roughly half ceramides, a quarter cholesterol and 10 to 15% fatty acids, so a blend matches the barrier better than ceramides alone.
+What is Celaskin?
+Celaskin is the topical form of Celadrin, a blend of cetylated fatty acids used to soothe dry, red and irritated-looking skin. It works well alongside ceramides in a barrier cream, and Ecosmetix can source it for your product. A plant-sourced grade is needed for vegan products.
+Do ceramides cause acne or purging?
+Ceramides do not cause true purging, because they do not speed up cell turnover. Some users report breakouts, but reviews point to heavy, thick bases as the usual cause, so formulas for acne-prone skin should be light.
+How do I prove a skin barrier claim?
+Test the finished product for water loss through the skin (TEWL) and skin hydration before and after use, and word the claim to match the result.
+Can Ecosmetix make a PDRN serum under my brand?
+Yes. We develop and manufacture PDRN, exosome and ceramide products under your brand, with MOQ from 500 pieces per product and lab samples usually within 14 days.
+References
+Feingold KR. The role of epidermal lipids in cutaneous permeability barrier homeostasis. J Lipid Res, 2007
+Dermatology Times: Social media mythbusters, PDRN serums
+in-cosmetics: Exosomes and exosome-like skincare
+Exosomes in professional cosmetics: regulation and plant-derived alternatives. Cosmetics, 2026, 13, 131
+Celaskin (Celadrin) technical sheet: INCI Cetyl Myristate-Oleate-Palmitate, 14-day study
+Ceramide-containing adjunctive skin care for skin barrier restoration during acne vulgaris treatment. J Drugs Dermatol, 2023
 Planning a product? Share your product brief and our R&D team will reply within one working day. Start a project Have a product in mind?
 Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
 Share your product brief WhatsApp us
