@@ -65,3 +65,4 @@ Note (2026-12-01): actual charges were higher than the planned per-line prices (
 | 2026-12-22 | phrase_fullsearch (queue refill, seed "skin care manufacturer", vol>49, KD<31) | skin care manufacturer | 6 | 120 (actual, reported by Semrush; balance 7,050) |
 | 2026-12-22 | phrase_these (3 candidates, 1 returned) | gmp for cosmetics; cosmetic import license in india; bis certification for cosmetics | 1 | 10 (actual, reported by Semrush; balance 7,040) |
 | 2026-12-22 | phrase_organic + phrase_related + phrase_questions (no_data) | gmp for cosmetics / gmp cosmetics | 0 | 0 (no data returned) |
+| 2026-12-24 | phrase_these (6 keywords, 4 returned) | homemade cosmetics; handmade soap business; soap making license; handmade cosmetics | 4 | 40 (actual, reported by Semrush; balance 6,040) |
