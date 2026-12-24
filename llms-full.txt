@@ -229,6 +229,8 @@ Which products can you formulate?
 Skin care, hair care, body care, baby and kids care, lip care and sun care, including creams, gels, serums, cleansers, shampoos, masks, sprays and patches.
 Can you improve a formula I already have?
 Yes. Share the formula and what you want to change. We review its stability, scale-up and raw materials before making trial batches.
+Do you offer cosmetic prototyping and product development services?
+Yes. A lab sample is your prototype. It costs ₹10,000 per sample and is typically ready within 14 days of a clear brief. We adjust it to your feedback, plan the testing, and then make the approved formula in our own plant.
 Ranges we manufacture Explore manufacturing by product
 Face serum manufacturing Anti-acne range manufacturing Anti-ageing manufacturing Liposomal shampoo manufacturing Hair serum manufacturing Pimple patch manufacturing All product ranges Start a project Have a product in mind?
 Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
@@ -2227,6 +2229,16 @@ Do you make sunscreens without white cast?
 Yes. Our mineral SPF 70 uses 25% zinc oxide with 0% titanium dioxide and no white cast.
 Do you manufacture hair growth products?
 Yes: hair growth serums with HyaSphere technology, anti-hair-fall shampoos and scalp care.
+Can I start a skincare brand without a factory or my own licence?
+Yes. We make the product at our licensed plant, and our name, address and licence number go on the pack with your company shown as the marketer. If you want a licence in your own name, a cosmetic loan licence (Form COS-9) is the other route.
+Which products does Ecosmetix make?
+Skin care, hair care, body care, sun care, lip care, pimple patches, and baby, kids, teen and pregnancy care ranges. Examples are face serums, sunscreens, anti-dandruff shampoos, conditioners, hair serums, face washes and body lotions.
+Do you make ayurvedic and herbal products?
+Yes, as cosmetics under our cosmetic manufacturing licence. We do not make ayurvedic medicines, and the claims on the pack have to stay cosmetic.
+Can you make a recipe I already sell or make at home?
+Yes. Share the recipe by weight with a reference sample. Our lab adapts it for larger batches, safety and shelf life, and we sign an NDA on request.
+Where is Ecosmetix located?
+Our plant is at 171, Sector 2, HSIIDC Saha, Ambala, Haryana 133104. Working hours are 8:30 AM to 5:30 PM, Monday to Saturday.
 Start a project Have a product in mind?
 Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
 Share your product brief WhatsApp us
@@ -2427,7 +2439,7 @@ Share your product brief WhatsApp us
 
 ---
 
-# Grades of Acne 1 to 4: Meaning and Product Range Guide | Ecosmetix
+# Acne Grades 1 to 4: What Each Grade Means, With Chart | Ecosmetix
 URL: https://www.ecosmetix.in/blog/acne-skincare-grading-system-brands/
 
 Ecosmetix blog Grades of Acne, 1 to 4: What They Mean and How to Build a Range Around Them
@@ -2758,7 +2770,12 @@ Share your product brief WhatsApp us
 URL: https://www.ecosmetix.in/blog/cosmetic-loan-licence-india-brand-owners/
 
 Ecosmetix blog Cosmetic Loan Licence in India: Do Brand Owners Need One for Third Party Manufacturing?
-18 November 2026 · By the Ecosmetix R&D team
+18 November 2026 · Updated 24 December 2026 · By the Ecosmetix R&D team
+The short answer
+A loan license for cosmetics lets you hold a licence in your own name while another licensed plant makes the product.
+You apply in Form COS-6. The licence comes in Form COS-9, with a decision due within 45 days.
+Delhi, for example, lists a fee of ₹10,000 for up to ten items in each category.
+Many first launches skip it and use the manufacturer’s own licence.
 If you are launching a skin care or hair care brand without your own factory, one question comes up early: do you need a cosmetic loan licence , or can you sell under your manufacturer’s licence? The answer decides your paperwork, your launch timeline and what is printed on every pack. This guide explains both routes under the Cosmetics Rules, 2020, the forms (COS-5, COS-6, COS-8, COS-9), fees, documents and labels, so you can plan your third party manufacturing launch with your eyes open. You can read about the service itself on our third party cosmetic manufacturer page.
 We are a third-party manufacturer, not lawyers. Use this as a working map, and confirm the final position with your State Licensing Authority or a regulatory consultant before you print packaging.
 What the law says: manufacturing licence vs cosmetic loan licence
@@ -2898,6 +2915,8 @@ Is a cosmetic licence valid for life?
 Under Rule 30, the licence is valid in perpetuity as long as the retention fee is paid before five years from the date of issue. Late payment attracts 2% per month for up to 180 days, after which the licence is deemed cancelled.
 Which licence number goes on the label?
 The label must show the manufacturing licence number with a prefix such as “M.L. No.” (Rule 34). If the product is made under the manufacturer’s licence, it is their number; if you hold a loan licence, it is your loan licence number.
+What is a COS-9 license?
+COS-9 is the form in which the State Licensing Authority grants a loan license for cosmetics. The brand owner applies in Form COS-6, with the GMP self-certificate in Form COS-7, and the product is made at the licensed plant named in the application.
 References
 Cosmetics Rules, 2020 (CDSCO)
 Forms and fees for manufacturing licences of cosmetics, Drugs Control Department, Government of NCT of Delhi
@@ -4241,7 +4260,7 @@ Share your product brief WhatsApp us
 URL: https://www.ecosmetix.in/blog/pimple-patch-before-and-after/
 
 Ecosmetix blog Pimple Patch Before and After: Our Patch and Spot Gel Test in 3 Hours
-26 November 2026 · By the Ecosmetix R&D team
+26 November 2026 · Updated 24 December 2026 · By the Ecosmetix R&D team
 A pimple patch before and after photo is easy to fake and hard to trust, so we decided to show our own, untouched. One of our team members had a single ripe whitehead on the cheek. We dabbed a thin layer of acne spot gel on it, sealed it under one of our hydrocolloid pimple patches and left it alone. When the patch came off about three hours later, the raised white head had flattened and the spot was visibly smaller and calmer. The photos and the video below are exactly as they were taken: no filters, no retouching. The patch is one we make as a pimple patch manufacturer .
 This post walks through what we did, what the photos do and do not show, why a patch-plus-gel routine can work quickly on the right kind of pimple, and what it means if you are a brand thinking of launching your own acne patch or patch-and-gel kit.
 Left: the whitehead before treatment. Right: the same spot after about three hours under spot gel and a hydrocolloid patch. The pale ring is gel and adhesive residue where the patch sat. One person, one lesion; individual results vary.
@@ -4303,8 +4322,8 @@ Making honest before and after claims
 Before and after content sells, but it also invites scrutiny. Our own approach, and the one we recommend to brands, is simple: show real, unretouched photos, take them in similar light and distance, say how many people and lesions were involved, state the time honestly, and add a clear "individual results vary" line. Any claim printed on a pack, such as "visibly reduces pimples overnight", should be backed by testing on your own batch. Our results page shows the longer pimple patch user trials we have run, shared with participants' consent.
 Planning your own pimple patch or spot-gel launch? Share your product brief with the patch format, active, pack size and target cost, and our R&D team will come back with options.
 Frequently asked questions
-How fast does a pimple patch work?
-It depends on the spot. On a ripe surface whitehead, like the one in our photos, a visible change can appear within a few hours. Early red bumps take longer, and deep cysts usually do not respond to a patch at all.
+How long does a pimple patch take to work?
+It depends on the spot. On a ripe surface whitehead, like the one in our photos, a visible change can appear within a few hours. Early red bumps take longer, and deep cysts usually do not respond to a patch at all. Night patches are made to be worn overnight; replace a patch once its centre has turned fully white.
 Is this before and after photo edited?
 No. Both photos and the video are shared exactly as taken, without filters or retouching. It shows one person and one pimple, so it is a demonstration rather than a clinical study; individual results vary.
 What is the white ring around the spot in the after photo?
@@ -4319,6 +4338,8 @@ Does Ecosmetix make pimple patches and spot gels for brands?
 Yes. We manufacture hydrocolloid day and night patches, active-infused patches, mixed-size sheets and patch-plus-spot-gel kits for brands across India. See our pimple patch range or share your brief .
 What does a pimple patch look like when it's done?
 The middle of the patch turns white and slightly puffy, because the hydrocolloid has absorbed fluid from the spot and swollen into a gel. Once the centre is fully white, peel the patch off and put on a fresh one if the spot is still raised. If the patch stays clear after several hours, there was probably little fluid near the surface to absorb, which is common with deep or closed bumps.
+Do hydrocolloid patches show before and after results on every pimple?
+No. They show the clearest change on raised whiteheads and on spots that have already opened, because there is fluid near the surface to absorb. Early red bumps change less, and blackheads or deep cysts change very little.
 References
 Narrative Review of the Use of Hydrocolloids in Dermatology: Applications and Benefits (J Clin Med, 2025)
 Salicylic acid as a peeling agent: a comprehensive review (Clin Cosmet Investig Dermatol, 2015)
@@ -4749,7 +4770,7 @@ Share your product brief WhatsApp us
 URL: https://www.ecosmetix.in/blog/cosmetic-labelling-requirements-india/
 
 Ecosmetix blog Cosmetic Labelling Requirements in India: A Panel-by-Panel Checklist for Brands
-28 November 2026 · By the Ecosmetix R&D team
+28 November 2026 · Updated 24 December 2026 · By the Ecosmetix R&D team
 Cosmetic labelling requirements in India come from two main rulebooks, and a single carton has to satisfy both. The Cosmetics Rules, 2020 decide what a cosmetic label must say about the product, the maker and its safe use. The Legal Metrology (Packaged Commodities) Rules, 2011 decide how a packaged good is declared to a buyer: quantity, price and who to contact. Get either wrong and stock can be held back, artwork reprinted or a launch delayed. This guide walks an Indian brand founder through every element, panel by panel, with a checklist you can hand to your designer. Artwork checks are also part of our third party manufacturing service.
 We are the R&D team at a third-party plant in Ambala, Haryana, and we review artwork for the brands we make for. Treat this as a practical starting point and confirm final artwork with your regulatory adviser, as rules are amended from time to time.
 Who sets cosmetic labelling requirements in India
@@ -4854,6 +4875,10 @@ Can I put a sticker on a cosmetic label to change the MRP?
 A sticker may be used to reduce the MRP, but it must not cover the original printed price. Stickers cannot be used to change or add compulsory declarations, so plan the printed label carefully.
 What claims are not allowed on cosmetic labels?
 Rule 36 bars any false or misleading claim. Words that suggest treating a disease or changing the structure or function of the body can make a product look like a drug; CDSCO has flagged phrases such as “Drug Facts” and “Dermatologist recommended” in its review notes. Claims should be backed by test data.
+What should a cosmetic label include besides the ingredient list, net contents and safety information?
+In India it also needs the product name, the manufacturer’s name and full premises address, a use-before or expiry date, a batch number and the manufacturing licence number. For retail packs, the Legal Metrology rules add the MRP and consumer care details.
+Are India’s cosmetic labeling requirements the same as the US FDA’s?
+No. India follows the Cosmetics Rules, 2020 and the Legal Metrology (Packaged Commodities) Rules, 2011, while the United States has its own labeling regulations. A label made for one country should be checked again before you use it in the other.
 References
 CDSCO: Cosmetics Rules, 2020
 The Legal Metrology (Packaged Commodities) Rules, 2011 (Legal Metrology Department, Government of Nagaland copy)
@@ -5004,7 +5029,7 @@ Share your product brief WhatsApp us
 URL: https://www.ecosmetix.in/blog/cosmetic-manufacturing-license-india/
 
 Ecosmetix blog Cosmetic Manufacturing License in India: A Brand Owner's Guide
-29 November 2026 · Updated 20 December 2026 · By the Ecosmetix R&D team
+29 November 2026 · Updated 24 December 2026 · By the Ecosmetix R&D team
 The short answer
 The plant applies to the state drugs controller in Form COS-5, with a GMP self-certificate in Form COS-7.
 The authority should decide within 45 days of a complete application; the licence is issued in Form COS-8.
@@ -5108,6 +5133,10 @@ Do I need a licence to import cosmetics into India?
 Imported cosmetics need an import registration certificate in Form COS-2 from CDSCO, applied for online in Form COS-1. That is a different permission from a manufacturing licence, which covers products made in India.
 Who issues a cosmetic manufacturing licence in Gujarat, Uttar Pradesh or Haryana?
 The State Licensing Authority of the state where the plant is located, which is the state drugs control department. The process under the Cosmetics Rules, 2020 is the same in every state: apply in Form COS-5 and receive the licence in Form COS-8. Check the state department's website for its current portal and fees.
+What is a COS-9 license?
+COS-9 is the form in which a cosmetic loan licence is granted. It lets a brand hold a licence in its own name while the product is made at another licensed plant. You apply for it in Form COS-6. A plant with its own factory applies in COS-5 and receives COS-8 instead.
+Do I need a license to make hair oil or soap for sale?
+Yes. Hair oil and toilet soap are both listed among the cosmetic categories in the Cosmetics Rules, 2020, so the premises where they are made for sale need a cosmetic manufacturing licence. A home does not qualify, because the premises cannot be used as a residence.
 References
 CDSCO: The Cosmetics Rules, 2020 (PDF)
 CDSCO: Guidance document on registration and import of cosmetics (COS-1 / COS-2)
@@ -5126,7 +5155,7 @@ Share your product brief WhatsApp us
 
 ---
 
-# Cosmetic Business Ideas for India: 12 Product-Led Picks | Ecosmetix
+# 12 Cosmetic Business Ideas in India and What Each Needs | Ecosmetix
 URL: https://www.ecosmetix.in/blog/cosmetic-business-ideas-india/
 
 Ecosmetix blog Cosmetic Business Ideas for Indian Founders: 12 Product Ranges and What Each Needs to Launch
@@ -5264,7 +5293,7 @@ Share your product brief WhatsApp us
 
 ---
 
-# Ayurvedic Manufacturing License: AYUSH vs Cosmetic Route | Ecosmetix
+# Ayurvedic Manufacturing License: Do You Need AYUSH? | Ecosmetix
 URL: https://www.ecosmetix.in/blog/ayurvedic-manufacturing-license-india/
 
 Ecosmetix blog Ayurvedic Manufacturing License in India: AYUSH Licence or Cosmetic Licence?
@@ -6524,7 +6553,7 @@ Share your product brief WhatsApp us
 
 ---
 
-# White Label vs Private Label Cosmetics: Custom Formulas | Ecosmetix
+# White Label vs Private Label Cosmetics: Key Differences | Ecosmetix
 URL: https://www.ecosmetix.in/blog/white-label-vs-private-label-cosmetics/
 
 Ecosmetix blog White Label vs Private Label Cosmetics: Why We Customise Every Formula Instead of Copy-Pasting One
@@ -6749,18 +6778,18 @@ Share your product brief WhatsApp us
 
 ---
 
-# Cosmetic Manufacturing Process: 9 Stages Explained | Ecosmetix
+# Cosmetic Manufacturing Process: How Cosmetics Are Made | Ecosmetix
 URL: https://www.ecosmetix.in/blog/cosmetic-manufacturing-process-step-by-step/
 
 Ecosmetix blog Cosmetic Manufacturing Process: How a Cream, Gel or Shampoo Is Made, Stage by Stage
-13 December 2026 · By the Ecosmetix R&D team
+13 December 2026 · Updated 24 December 2026 · By the Ecosmetix R&D team
 The cosmetic manufacturing process is everything that happens between an approved formula and a sealed, coded carton leaving the plant. This guide follows a batch across the production floor, from the paperwork that starts it to the release that ends it. If you are a brand founder wondering how to manufacture cosmetic products through a third-party plant, it will help you understand what you are paying for, which stages decide quality, and what to ask before your first order. It is the same process behind our third party cosmetic manufacturing .
 This post does not repeat how a formula is created (see our step-by-step cosmetic formulation guide ) or the full set of quality tests (see how every batch is checked before dispatch ). It sits in between: the cosmetic production process itself.
 What the cosmetic manufacturing process covers
 Think of three separate jobs. Formulation decides what goes into the product. Quality control decides whether a batch is acceptable. Manufacturing decides how the product is made, in what order, at what temperature, with which machine and at what speed, so that batch number 40 behaves exactly like the sample you approved.
 Two plants can hold the same formula on paper and still produce creams that feel different, separate at different rates or fill to different weights, because their process steps differ. In India, a plant making cosmetics needs a manufacturing licence from the state licensing authority under the Cosmetics Rules, 2020, and the Rules tie that licence to suitable premises, equipment, trained staff and records. So when you choose a manufacturer, you are really choosing their process.
 The cosmetic manufacturing process in nine stages
-The diagram below shows the sequence for an emulsion such as a cream or lotion. Gels, shampoos and oils skip or shorten some stages, which we cover in the next section.
+In simple terms, the process of making cosmetics is: weigh, heat, mix, cool, check, fill and pack. The diagram below shows the full sequence for an emulsion such as a cream or lotion. Gels, shampoos and oils skip or shorten some stages, which we cover in the next section.
 The cosmetic manufacturing process in nine stages, from batch plan to dispatch From batch plan to dispatch: nine stages on the production floor 1 Batch plan BMR issued 2 Dispensing weigh released lots 3 Line clearance clean, tag, verify 4 Phase prep water + oil phases 5 Mixing emulsify / blend 6 Cool + finish post-additions, pH 7 Bulk check IPQC + hold 8 Filling fill, seal, code 9 Pack + release label, carton, dispatch Dark boxes mark the two stages where most scale-up problems first show up. Diagram: Ecosmetix R&D. The nine stages of a typical cosmetic manufacturing process for a cream, lotion or gel.
 1. Batch planning and the batch manufacturing record
 Every run starts with paper, not with a mixer. Planning confirms that raw materials, packaging and line time are available, then a batch manufacturing record (BMR) is issued. The BMR is the batch's instruction sheet and its diary at once: it lists each ingredient and quantity scaled to the batch size, the order of addition, temperatures, mixing speeds and times, and has spaces for operators and supervisors to sign each step as it is done. It is copied from a controlled master document, so nobody works from memory.
@@ -6842,6 +6871,8 @@ How to start a cosmetic manufacturing business in India?
 Setting up your own plant means licensed premises, production and lab equipment, qualified technical staff and documented procedures before the first batch. Many founders instead launch their brand with a licensed third-party manufacturer and consider their own plant only once volumes justify it.
 Why does a lab sample sometimes feel different from the production batch?
 Large vessels heat, cool and mix differently from a lab beaker, so viscosity, air content and texture can shift. Manufacturers handle this with a planned scale-up and by comparing the first production batch with the approved sample before filling.
+How are skin care products made compared with hair care products?
+Creams and lotions are usually made hot: water and oil phases are heated, emulsified, then cooled before delicate ingredients go in. Gels and serums are often made cold. Shampoos are blended slowly to avoid foam, and hair oils have no water phase, so they are blended and often filtered.
 References
 CDSCO: Cosmetics Rules, 2020 (Ministry of Health and Family Welfare)
 CDSCO: General non-compliances observed during inspection of cosmetic manufacturing units
