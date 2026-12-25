@@ -414,6 +414,10 @@ Do I need my own licence to sell private label cosmetics?
 The plant that makes the product needs the manufacturing licence, and its details go on your label. Your business still needs its own registrations, such as GST, and its own trademark if you want to protect the name. Check your case with your adviser.
 Can I see the full range?
 Yes. Download the 2026–27 brochure from our brochure page.
+Who owns a private label formula?
+In private label, the formula usually stays with the manufacturer, and you own your brand name, artwork and customers. If you want to own the formula, choose custom formulation, with ownership agreed in writing.
+Do you help with packaging and labels?
+Yes. We help you choose a pack that protects the formula, and our R&D team reviews your label artwork against the labelling rules before printing.
 Start a project Have a product in mind?
 Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
 Share your product brief WhatsApp us
@@ -715,6 +719,10 @@ Can you make ayurvedic or herbal products?
 Yes. We make ayurvedic and herbal skin care, hair care and body care as cosmetics under our cosmetic manufacturing licence, so labels and claims stay cosmetic rather than medicinal. We do not make ayurvedic medicines. See our ayurvedic and herbal cosmetics page for details.
 Can we visit your manufacturing plant?
 Yes. Brands are welcome to visit our plant at HSIIDC Saha, Ambala, Haryana to review samples or approve a batch. Contact us to arrange a time.
+How much does third party cosmetic manufacturing cost?
+It depends on the actives, the pack and the quantity. A lab sample costs ₹10,000, and orders start from 500 pieces per product. Share your target cost per unit and we design the formula and pack around it.
+Do you work with new brands and startups?
+Yes. Most of our briefs come from new brands. A 500-piece minimum per product keeps a first launch affordable, and our R&D team helps shape the brief.
 Start a project Have a product in mind?
 Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
 Share your product brief WhatsApp us
@@ -2506,6 +2514,11 @@ URL: https://www.ecosmetix.in/blog/cost-to-launch-skincare-product-india/
 
 Ecosmetix blog What Does It Cost to Launch a Skin Care Product in India? A Founder’s Breakdown
 12 November 2026 · By the Ecosmetix R&D team
+The short answer
+The cost of a skin care product is designed, not fixed: actives, delivery system, packaging, testing and batch size decide it.
+Packaging such as airless pumps can cost as much as the formula.
+Work backwards from your MRP: take off GST, retailer or marketplace margins, shipping and your profit, and what is left is your budget per unit.
+At Ecosmetix, a lab sample costs ₹10,000, orders start from 500 pieces per product, and most projects dispatch 4 to 6 weeks after the brief.
 Founders often ask for “the price of a serum”. The honest answer is that cost is designed, not discovered. These are the levers. For a quote on a real product, start with our skin care manufacturing page.
 1. Actives and their percentages
 Active ingredients are usually the largest share of formula cost. A 10% niacinamide serum and a 1% retinol in microsponge delivery have very different costs. Tell your manufacturer your target cost and let them design the active system around it.
@@ -2578,6 +2591,11 @@ URL: https://www.ecosmetix.in/blog/how-to-choose-third-party-cosmetic-manufactur
 
 Ecosmetix blog How to Choose a Third-Party Cosmetic Manufacturer in India: 2026 Checklist
 14 November 2026 · By the Ecosmetix R&D team
+The short answer
+Check for real R&D: someone who can formulate around your brief, not only sell a catalogue.
+Ask for the cosmetic manufacturing licence and batch documents such as the certificate of analysis and stability data.
+Ask how each claim on your pack will be tested, and what the MOQ is for your product and pack.
+Ask how long the first sample takes, and visit the plant if you can.
 Choosing a third-party cosmetic manufacturer is the most important decision a new skin care or hair care brand makes. The right partner shortens your launch, protects your margins and keeps your claims honest. The wrong one costs months. Use this checklist before you sign. You can hold our own third party cosmetic manufacturing service to the same list.
 1. Does the manufacturer have real R&D?
 Many manufacturers sell a catalogue. Ask who will formulate your product, what their background is, and how they handle a brief that is not in the catalogue. A strong R&D team will ask about your consumer, your benchmark and your target cost before talking about ingredients.
@@ -2731,6 +2749,11 @@ URL: https://www.ecosmetix.in/blog/private-label-vs-contract-manufacturing-vs-cu
 
 Ecosmetix blog Private Label vs Contract Manufacturing vs Custom Formulation: Which Is Right for Your Brand?
 13 November 2026 · By the Ecosmetix R&D team
+The short answer
+Private label: a ready formula under your brand. Fastest and lowest start-up cost; the formula usually stays with the manufacturer.
+Contract manufacturing: the plant makes your own formula, and you keep ownership of it.
+Custom formulation: a new formula built for your brief, with ownership agreed in writing before work starts.
+Not sure? Many brands launch a private label range and develop one custom hero product.
 Three terms get mixed up constantly in beauty manufacturing. Here is what each means and when to choose it. We offer all three, starting with private label cosmetics .
 Private label | Contract manufacturing | Custom formulation
 Formula | Manufacturer’s ready formula | Your formula | New formula built for you
@@ -3861,6 +3884,11 @@ URL: https://www.ecosmetix.in/blog/cosmetic-manufacturing-moq-india/
 
 Ecosmetix blog Cosmetic Manufacturing MOQ in India: What Sets It and How to Plan Your First Order
 23 November 2026 · By the Ecosmetix R&D team
+The short answer
+MOQ can mean four things: the smallest bulk batch, the number of filled units, a minimum per SKU, or a minimum per variant. Ask which one a quote means.
+It is set mainly by the smallest workable batch in the mixer, raw material and packaging pack sizes, and line set-up.
+Each formula, pack size or fragrance change usually carries its own minimum.
+At Ecosmetix, third party manufacturing starts from 500 pieces per product.
 Almost every first conversation between a new brand and a factory reaches the same question within ten minutes: what is the minimum we have to order? The cosmetic manufacturing MOQ decides how much cash you lock into stock before a single customer has paid, how many SKUs you can afford at launch and how long that stock must sell before it nears expiry. Yet most founders receive a single number on a quote with no explanation of where it came from, so they cannot tell whether it is fixed or negotiable. At Ecosmetix, third party cosmetic manufacturing starts from 500 pieces per product.
 This guide unpacks the minimum order quantity from the factory floor outwards. We explain what actually sets it, how to read a quote so that hidden minimums do not surprise you, how private label and custom formulation change the picture, and a practical plan for a first order that is small enough to be safe and large enough to be produced properly.
 What cosmetic manufacturing MOQ actually means
@@ -4773,6 +4801,11 @@ URL: https://www.ecosmetix.in/blog/cosmetic-labelling-requirements-india/
 
 Ecosmetix blog Cosmetic Labelling Requirements in India: A Panel-by-Panel Checklist for Brands
 28 November 2026 · Updated 24 December 2026 · By the Ecosmetix R&D team
+The short answer
+Two rulebooks apply to every carton: the Cosmetics Rules, 2020 (Rule 34) and the Legal Metrology (Packaged Commodities) Rules, 2011 (Rule 6).
+The label needs the product name, the maker's name and full plant address, the manufacturing licence number, net quantity, batch number, dates, MRP, ingredients and consumer care details.
+In third-party manufacturing, the plant's name and address appear, with your company named as the brand owner or marketer.
+Check final artwork with your regulatory adviser before printing.
 Cosmetic labelling requirements in India come from two main rulebooks, and a single carton has to satisfy both. The Cosmetics Rules, 2020 decide what a cosmetic label must say about the product, the maker and its safe use. The Legal Metrology (Packaged Commodities) Rules, 2011 decide how a packaged good is declared to a buyer: quantity, price and who to contact. Get either wrong and stock can be held back, artwork reprinted or a launch delayed. This guide walks an Indian brand founder through every element, panel by panel, with a checklist you can hand to your designer. Artwork checks are also part of our third party manufacturing service.
 We are the R&D team at a third-party plant in Ambala, Haryana, and we review artwork for the brands we make for. Treat this as a practical starting point and confirm final artwork with your regulatory adviser, as rules are amended from time to time.
 Who sets cosmetic labelling requirements in India
@@ -5116,6 +5149,7 @@ How Ecosmetix works with brands on licensing
 Ecosmetix manufactures at a licensed plant at HSIIDC Saha, Ambala, Haryana, with mixing capacity of up to 16,000 kg a day and filling capacity of up to 60,000 tubes a day. Most brands launch with their products made on our licence, with their company shown as the marketer. Brands that prefer a loan licence can work with us on that route too. In both cases our team prepares the product details, checks artwork against the labelling rules and keeps batch records for every lot.
 Because our R&D team develops formulas in-house, with lab samples typically ready within 14 days of a clear brief, licensing runs alongside development instead of after it. If you are planning a launch, our third party cosmetic manufacturing page explains the full process.
 Ready to start? Share your product brief and our team will tell you which route fits your launch, what the licence position will be for each product, and what you need to prepare.
+Making products at home to sell? Read whether you can legally sell homemade hair oil, soap or cream in India .
 Frequently asked questions
 How do I get a cosmetic license in India?
 A company that runs its own plant applies to the State Licensing Authority (the state drugs controller) in Form COS-5 with a GMP self-certificate in Form COS-7, the fee and the supporting documents, and the licence is granted in Form COS-8. Most brand owners do not apply at all: their products are made on a licensed manufacturer's licence, or they take a loan licence to use that plant.
@@ -6210,6 +6244,11 @@ URL: https://www.ecosmetix.in/blog/how-to-start-a-skincare-brand-india/
 
 Ecosmetix blog How to Start a Skincare Brand in India: A Six-Phase Launch Plan
 06 December 2026 · By the Ecosmetix R&D team
+The short answer
+You do not need your own factory: a licensed third-party manufacturer develops, makes and packs the product under its licence, and you own the brand.
+Start with one customer and one or two skin concerns, then check that the brand name is free in trademark class 3.
+Approve lab samples and freeze the formula before you print labels or cartons.
+At Ecosmetix, orders start from 500 pieces per product, samples are usually ready within 14 days, and most projects dispatch 4 to 6 weeks after the brief.
 If you are working out how to start a skincare brand in India, the good news is that you do not need to build a factory, hire chemists or buy a filling line on day one. What you do need is a clear order of work. Founders who lose money usually do the right tasks in the wrong sequence: they print boxes before the formula is final, or spend on ads before the label has been checked. This guide sets out the launch as six phases, explains what each one produces, and shows where a licensed manufacturer fits in, so you can plan your first range with fewer surprises. If you already know your product, go straight to skin care manufacturing .
 We write this from the factory side of the table. At Ecosmetix in Ambala, Haryana, we develop and make skin care, hair care, body care, sun care and herbal cosmetics for brands across India, so we see which launch plans run smoothly and which ones stall.
 How to start a skincare brand: the six phases at a glance
@@ -6299,6 +6338,7 @@ Calling a herbal product a remedy. Herbal and ayurvedic-style products made unde
 How to start a skincare brand with Ecosmetix
 We handle the technical side so your team can focus on the brand. Our R&D team can start from your formula, one of our graded formulas, or a blank brief. If you are planning a plant-based range, start with our guide to herbal cosmetics . We offer advanced delivery systems including liposomal, microsponge, encapsulation and Z-Pods, a mineral sunscreen base with 25% zinc oxide available from SPF 15 to SPF 70, and in-house filling, labelling and packing at our Ambala plant, with delivery anywhere in India. Brands such as Numour and Just Herbs work with us.
 If you have an idea, even a rough one, share your product brief and our team will tell you which route fits and what the first steps look like.
+Started in your kitchen? See what the law says about selling homemade cosmetics in India , and when to move to a licensed manufacturer.
 Frequently asked questions
 Can I start a skincare brand without my own manufacturing licence?
 Yes. Many Indian brands work with a licensed manufacturer, and the products are made under that plant's cosmetic manufacturing licence while you own and market the brand. Some brand owners choose a loan licence instead. Confirm the current rules with your consultant before launch.
@@ -7369,6 +7409,11 @@ URL: https://www.ecosmetix.in/blog/sunscreen-testing-spf-pa-india/
 
 Ecosmetix blog Sunscreen Testing in India: How SPF, PA and Water Resistance Claims Are Proven
 18 December 2026 · By the Ecosmetix R&D team
+The short answer
+Each claim on a sunscreen pack needs its own test: SPF, PA rating, water resistance and any broad-spectrum claim.
+SPF is measured on volunteers under ISO 24444, adopted in India as IS 17494.
+The PA rating comes from an in vivo (ISO 24442) or in vitro (ISO 24443) UVA test.
+Water resistance means SPF is tested again after time in water. Two honest labs can return different numbers for the same product.
 Sunscreen testing is what turns "SPF 50, PA++++" from a marketing line into a claim a brand can defend. Shoppers in India now read those numbers closely, and since late 2025 they have also seen social media campaigns that sent sunscreens to labs and published the results. If you are launching a sun care product, you need to know which tests prove which words on the pack, how the volunteer test actually runs, and why two honest labs can return different numbers for the same tube.
 This guide is written for brand founders and product managers. It sets out the full test plan for a sunscreen, explains the Indian and international methods in plain terms, and shows real results from our own mineral sunscreen base. If you are still choosing a formula route, start with our sunscreen manufacturing services for brands , which cover mineral, chemical, hybrid and tinted formats.
 What sunscreen testing has to prove
@@ -8587,6 +8632,11 @@ URL: https://www.ecosmetix.in/blog/gmp-for-cosmetics-india-guide/
 
 Ecosmetix blog GMP for Cosmetics in India: What the Law Requires, Where ISO 22716 Fits and What Brands Should Check
 22 December 2026 · By the Ecosmetix R&D team
+The short answer
+GMP is the set of plant habits that makes every batch the same: clean premises, trained people, calibrated equipment, written procedures and records.
+Under the Cosmetics Rules, 2020, every licensed plant must follow GMP; the licence application includes a GMP self-certificate in Form COS-7.
+ISO 22716 is a voluntary international GMP guideline, not an Indian legal requirement.
+As a brand, ask to see the licence and the batch records and certificate of analysis for your own product.
 GMP for cosmetics, short for Good Manufacturing Practice, is the set of plant habits that make every batch of a cream, shampoo or serum come out the way it was designed: clean premises, trained people, calibrated equipment, written procedures and a record for every step. For an Indian brand owner the term turns up on almost every manufacturer's website, often with a certificate logo beside it. What it actually means, which parts are a legal duty and which are a voluntary badge, is far less clear.
 This guide separates the three layers. First, what the Cosmetics Rules, 2020 require from any licensed plant. Second, where ISO 22716, the international GMP guideline for cosmetics, fits in. Third, what evidence you as the brand should ask to see for your own product. If you are comparing partners, our quality and certifications page explains what our own licence and certificates cover, and our third party cosmetic manufacturing service shows how a project moves from brief to dispatch.
 What GMP for cosmetics means in practice
@@ -8707,6 +8757,11 @@ URL: https://www.ecosmetix.in/blog/encapsulated-retinol-encapsulation-in-cosmeti
 
 Ecosmetix blog Encapsulated Retinol and Beyond: A Brand's Guide to Encapsulation in Cosmetics
 23 December 2026 · By the Ecosmetix R&D team
+The short answer
+Encapsulation wraps an active in a carrier, such as a microsponge, liposome or microcapsule, to protect it and release it gradually.
+It suits unstable or irritating actives: retinol, vitamin C, salicylic acid and fragrance.
+Gradual release usually means less irritation than the free active.
+A "2% encapsulated retinol" raw material is not 2% retinol: ask for the loading before you print a percentage.
 Encapsulated retinol is the best-known example of a wider idea: wrap a fragile or irritating active in a protective carrier, so it survives in the bottle and reaches the skin more gently. Encapsulation in cosmetics now covers vitamin C, salicylic acid, peptides, essential oils and even fragrance. This guide is for brand owners choosing a serum or anti-ageing launch: which carrier suits which active, the questions to ask, and how to read the percentage on an encapsulated ingredient.
 If you want the overview of liposomes, microsponges and our other platforms first, read our delivery systems explainer . This article goes one level deeper, into how to choose and check an encapsulated active.
 Why encapsulate an active at all?
@@ -8777,6 +8832,11 @@ URL: https://www.ecosmetix.in/blog/pdrn-serum-exosomes-ceramides-skin-barrier/
 
 Ecosmetix blog PDRN Serum, Exosomes and Ceramides: How to Build a Skin Barrier Repair Range
 23 December 2026 · By the Ecosmetix R&D team
+The short answer
+Ceramides, with cholesterol and fatty acids, rebuild the skin barrier's lipids.
+PDRN supports repair and hydration; most clinical evidence is for injections, so serum claims should stay cosmetic. Salmon-derived PDRN is not vegan.
+Exosomes in cosmetics come from plant, milk or fermentation sources; Ecosmetix uses only non-human sources.
+Celaskin (cetylated fatty acids) soothes dry, irritated-looking skin and pairs well with ceramides.
 A PDRN serum is now one of the most searched skin care products in India, and it rarely sells alone. Brands pair it with exosomes, ceramides and the promise of a stronger skin barrier. This guide explains what each of these actives is, what the evidence does and does not show, and how Ecosmetix builds them into a barrier repair range for your brand, from the serum to the moisturiser .
 The short version: ceramides rebuild the barrier itself, PDRN and exosomes are newer bio-actives that support repair and renewal, and the strongest products use them together with honest, cosmetic claims.
 What the skin barrier is, and why ceramides come first
