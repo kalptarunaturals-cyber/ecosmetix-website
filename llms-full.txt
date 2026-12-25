@@ -723,6 +723,8 @@ How much does third party cosmetic manufacturing cost?
 It depends on the actives, the pack and the quantity. A lab sample costs ₹10,000, and orders start from 500 pieces per product. Share your target cost per unit and we design the formula and pack around it.
 Do you work with new brands and startups?
 Yes. Most of our briefs come from new brands. A 500-piece minimum per product keeps a first launch affordable, and our R&D team helps shape the brief.
+Do you export cosmetics from India?
+Yes. We make cosmetics for brands in India and also export them to brands abroad. Tell us your target country at the brief stage, so the formula, labels and documents are planned for that market from the start.
 Start a project Have a product in mind?
 Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
 Share your product brief WhatsApp us
@@ -1025,6 +1027,8 @@ What is the minimum order for a face serum?
 Our MOQ starts from 500 pieces per product. The exact minimum depends on the formula and the pack.
 Which pack is best for a face serum?
 A dropper suits most light serums. An airless pump protects actives that react with air, such as some forms of vitamin C and retinol.
+Do you export face serum from India?
+Yes. We make face serums for brands in India and also export them to brands abroad. Tell us your target country at the brief stage, so the formula, labels and documents are planned for that market from the start.
 Start a project Have a product in mind?
 Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
 Share your product brief WhatsApp us
@@ -1813,6 +1817,10 @@ What is the minimum order for hair serum?
 Our MOQ starts from 500 pieces per product. The exact minimum depends on the formula and the pack.
 Can you make a silicone-free hair serum?
 Yes. We can use light esters and plant oils in place of silicones. The finish is usually softer and less glossy, so compare both during sampling.
+Do you supply hair serum in bulk to brands?
+Yes. We make, fill and pack hair serum under your brand from 500 pieces per product, with larger repeat batches as your sales grow. Most projects dispatch 4 to 6 weeks after the brief.
+Do you export hair serum from India?
+Yes. We make hair growth and hair serums for brands in India and also export them to brands abroad. Tell us your target country at the brief stage, so the formula, labels and documents are planned for that market from the start.
 Start a project Have a product in mind?
 Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
 Share your product brief WhatsApp us
@@ -1939,7 +1947,7 @@ Share your product brief WhatsApp us
 
 ---
 
-# Ayurvedic Skin Care & Herbal Products Manufacturer | Ecosmetix
+# Ayurvedic Skin Care Products Manufacturer India | Ecosmetix
 URL: https://www.ecosmetix.in/ayurvedic-herbal-cosmetics-manufacturer/
 
 Ayurvedic and herbal cosmetics manufacturing Ayurvedic skin care products manufacturer for brands in India
@@ -2454,6 +2462,11 @@ URL: https://www.ecosmetix.in/blog/acne-skincare-grading-system-brands/
 
 Ecosmetix blog Grades of Acne, 1 to 4: What They Mean and How to Build a Range Around Them
 07 November 2026 · Updated 15 December 2026 · By the Ecosmetix R&D team
+The short answer
+Grade 1: mostly blackheads and whiteheads, with few or no red spots.
+Grade 2: blackheads and whiteheads with small red bumps (papules) and some pustules.
+Grade 3: many papules and pustules with redness, often spreading to the chest or back.
+Grade 4: severe acne with painful nodules and cysts that can scar. Grades 3 and 4 need a dermatologist; cosmetic products suit grades 1 and 2.
 The grades of acne describe how severe it looks, from Grade 1 (mostly blackheads and whiteheads) to Grade 4 (cysts, abscesses and widespread scarring). Dermatologists use them to record severity. Skin care brands use a similar 1 to 4 idea to organise their products, and the two are often confused. If you already have a range in mind, see our acne care manufacturing .
 This guide explains both: what each grade means, how common each one was in an Indian study, and how to plan a graded cosmetic range without making medical promises.
 What are the grades of acne?
@@ -2611,6 +2624,7 @@ How long until the first lab sample? How will you know where your sample is? Man
 Delivery systems such as liposomes, microsponges and encapsulated actives let you make a product that is genuinely different from the next brand using the same active.
 Quick checklist: R&D team you can talk to · valid manufacturing licence · stability and batch documents · claim testing support · clear MOQ and costing · daily capacity · sample timeline · delivery technologies.
 Ecosmetix ticks each of these boxes, from 14-day lab samples to live sample status. See how our third party cosmetic manufacturing service works, check test data on our results page, or share your product brief to start.
+To see how a formula becomes a finished batch, read our guide to the process of making cosmetics .
 Frequently asked questions
 What should I check first in a third party cosmetic manufacturer?
 Check the cosmetic manufacturing licence (Form COS-8), the plant address, and whether the manufacturer has its own R&D team to develop and adjust your formula.
@@ -5173,6 +5187,8 @@ What is a COS-9 license?
 COS-9 is the form in which a cosmetic loan licence is granted. It lets a brand hold a licence in its own name while the product is made at another licensed plant. You apply for it in Form COS-6. A plant with its own factory applies in COS-5 and receives COS-8 instead.
 Do I need a license to make hair oil or soap for sale?
 Yes. Hair oil and toilet soap are both listed among the cosmetic categories in the Cosmetics Rules, 2020, so the premises where they are made for sale need a cosmetic manufacturing licence. A home does not qualify, because the premises cannot be used as a residence.
+Which licence is required for cosmetics in India?
+The plant that makes the product needs a cosmetic manufacturing licence, granted in Form COS-8 by the state licensing authority. Importers need an import registration from CDSCO. A brand that has its products made by a licensed third-party manufacturer usually does not need its own manufacturing licence.
 References
 CDSCO: The Cosmetics Rules, 2020 (PDF)
 CDSCO: Guidance document on registration and import of cosmetics (COS-1 / COS-2)
@@ -6339,6 +6355,7 @@ How to start a skincare brand with Ecosmetix
 We handle the technical side so your team can focus on the brand. Our R&D team can start from your formula, one of our graded formulas, or a blank brief. If you are planning a plant-based range, start with our guide to herbal cosmetics . We offer advanced delivery systems including liposomal, microsponge, encapsulation and Z-Pods, a mineral sunscreen base with 25% zinc oxide available from SPF 15 to SPF 70, and in-house filling, labelling and packing at our Ambala plant, with delivery anywhere in India. Brands such as Numour and Just Herbs work with us.
 If you have an idea, even a rough one, share your product brief and our team will tell you which route fits and what the first steps look like.
 Started in your kitchen? See what the law says about selling homemade cosmetics in India , and when to move to a licensed manufacturer.
+To see how a formula becomes a finished batch, read our guide to the process of making cosmetics .
 Frequently asked questions
 Can I start a skincare brand without my own manufacturing licence?
 Yes. Many Indian brands work with a licensed manufacturer, and the products are made under that plant's cosmetic manufacturing licence while you own and market the brand. Some brand owners choose a loan licence instead. Confirm the current rules with your consultant before launch.
@@ -6791,6 +6808,7 @@ At Ecosmetix, quality starts in R&D. Raw materials come from pre-validated raw m
 Lab samples are usually ready within 14 days of a clear brief, so we agree the tests that matter for your claims and pack early. Claims on client packs are supported by the client's own batch testing. Brands are welcome to visit our plant at HSIIDC Saha, Ambala, to review samples or approve a batch in person, and we ship finished goods across India.
 If you are planning a product and want to discuss its specification and testing plan from the start, share your product brief and our R&D team will come back to you with formula routes, a testing plan and the questions we need answered before sampling.
 Batch checks are one part of a wider quality system. See our guide to GMP for cosmetics in India for the plant habits behind every batch.
+To see how a formula becomes a finished batch, read our guide to the process of making cosmetics .
 Frequently asked questions
 What is quality control in cosmetics?
 Quality control in cosmetics is the testing and checking of raw materials, packaging, bulk product and filled packs against written specifications, followed by a documented decision to release or reject each batch.
@@ -6820,14 +6838,19 @@ Share your product brief WhatsApp us
 
 ---
 
-# Cosmetic Manufacturing Process: How Cosmetics Are Made | Ecosmetix
+# Process of Making Cosmetics: Manufacturing Steps | Ecosmetix
 URL: https://www.ecosmetix.in/blog/cosmetic-manufacturing-process-step-by-step/
 
 Ecosmetix blog Cosmetic Manufacturing Process: How a Cream, Gel or Shampoo Is Made, Stage by Stage
 13 December 2026 · Updated 24 December 2026 · By the Ecosmetix R&D team
+The short answer
+Cosmetics are made in batches: raw materials are weighed, mixed or emulsified, cooled, checked, then filled and packed.
+Creams and lotions are usually made hot and cooled while mixing; gels, serums and shampoos are often made cold.
+Each batch is checked for appearance, pH, viscosity and microbial limits before filling, and recorded in a batch manufacturing record.
+At Ecosmetix, orders start from 500 pieces per product and most projects dispatch 4 to 6 weeks after the brief.
 The cosmetic manufacturing process is everything that happens between an approved formula and a sealed, coded carton leaving the plant. This guide follows a batch across the production floor, from the paperwork that starts it to the release that ends it. If you are a brand founder wondering how to manufacture cosmetic products through a third-party plant, it will help you understand what you are paying for, which stages decide quality, and what to ask before your first order. It is the same process behind our third party cosmetic manufacturing .
 This post does not repeat how a formula is created (see our step-by-step cosmetic formulation guide ) or the full set of quality tests (see how every batch is checked before dispatch ). It sits in between: the cosmetic production process itself.
-What the cosmetic manufacturing process covers
+The process of making cosmetics, in brief
 Think of three separate jobs. Formulation decides what goes into the product. Quality control decides whether a batch is acceptable. Manufacturing decides how the product is made, in what order, at what temperature, with which machine and at what speed, so that batch number 40 behaves exactly like the sample you approved.
 Two plants can hold the same formula on paper and still produce creams that feel different, separate at different rates or fill to different weights, because their process steps differ. In India, a plant making cosmetics needs a manufacturing licence from the state licensing authority under the Cosmetics Rules, 2020, and the Rules tie that licence to suitable premises, equipment, trained staff and records. So when you choose a manufacturer, you are really choosing their process.
 The cosmetic manufacturing process in nine stages
@@ -6851,7 +6874,7 @@ A sample of the finished bulk goes to the lab for in-process checks such as appe
 Released bulk moves to the filling line. Tube fillers dose the product, then seal and crimp the tube end; bottle and jar lines dose, cap and torque. Operators check fill weights at set intervals, and each unit is coded with the batch number and dates.
 9. Labelling, secondary packing and release
 Labels and cartons are applied, units are packed into shippers, and the finished goods are held until the final release is signed. Pack details such as net quantity and the batch code must meet the Legal Metrology (Packaged Commodities) Rules, 2011 as well as the labelling provisions of the Cosmetics Rules, 2020. Only then is the stock dispatched to your warehouse.
-How the cosmetic production process changes by product type
+How the beauty products manufacturing process changes by product type
 The nine stages are a template. The table shows where the process differs for the product types brands most often ask us about.
 Product type | How it is made | Where batches usually go wrong
 Cream or lotion | Hot process: two heated phases, high-shear emulsification, controlled cooling, post-additions | Air entrapment, viscosity lower than the lab sample, separation if cooling is rushed
@@ -6915,6 +6938,10 @@ Why does a lab sample sometimes feel different from the production batch?
 Large vessels heat, cool and mix differently from a lab beaker, so viscosity, air content and texture can shift. Manufacturers handle this with a planned scale-up and by comparing the first production batch with the approved sample before filling.
 How are skin care products made compared with hair care products?
 Creams and lotions are usually made hot: water and oil phases are heated, emulsified, then cooled before delicate ingredients go in. Gels and serums are often made cold. Shampoos are blended slowly to avoid foam, and hair oils have no water phase, so they are blended and often filtered.
+What is the process of making cosmetics?
+A cosmetic is made in batches: the team weighs the raw materials, mixes or emulsifies them in stages, cools the batch, checks it for appearance, pH, viscosity and microbial limits, then fills, labels and packs it. Every step is recorded in a batch manufacturing record.
+What is the skincare production process in a factory?
+Skincare production follows a written batch plan: weighing, mixing, heating and cooling where the formula needs it, in-process checks, quality release, filling into the final pack, coding and packing. The same steps repeat for every batch so each one matches the approved sample.
 References
 CDSCO: Cosmetics Rules, 2020 (Ministry of Health and Family Welfare)
 CDSCO: General non-compliances observed during inspection of cosmetic manufacturing units
@@ -6932,6 +6959,11 @@ URL: https://www.ecosmetix.in/blog/cosmetic-product-testing-before-launch-india/
 
 Ecosmetix blog Cosmetic Product Testing: Which Tests Your Product Needs Before Launch
 14 December 2026 · By the Ecosmetix R&D team
+The short answer
+Cosmetic product testing checks three things: that the product is safe, that it stays stable for its shelf life, and that each claim on the pack is true.
+Most products need stability and pack compatibility testing and microbial limits; water-based formulas also need a preservative efficacy test.
+Claims such as SPF, "dermatologically tested" or "non-comedogenic" each need their own study.
+Testing cosmetics on animals is banned in India; safety is shown with ingredient data, in vitro methods and human patch tests.
 Cosmetic product testing is the evidence that sits behind every bottle you sell: proof that the formula is safe on skin, that it stays clean after a customer opens it, and that every claim printed on the carton is true. For a founder in India the hard part is rarely finding a laboratory. It is knowing which tests your particular product needs, which are required by law, which your claims demand, and which are simply good sense before you put your brand name on a launch. Testing support is part of our third party cosmetic manufacturing .
 This guide builds that plan: three layers of tests, a map by product type and claim, the animal testing ban and its alternatives, and the questions to settle with your manufacturer. It comes from the R&D team at Ecosmetix, a cosmetic manufacturer in Ambala, Haryana.
 What cosmetic product testing covers
@@ -7025,6 +7057,7 @@ Herbal and ayurvedic cosmetics are made as cosmetics under our cosmetic manufact
 See our custom formulation service for how development, stability and claim support fit together; finished goods are delivered pan-India.
 Plan your tests before you plan your launch date
 The brands that launch on time are the ones that decide their claims early, freeze the formula and pack before booking studies, and keep every report in one file. If you have a product in mind, share your product brief with us, including the claims you want to make, and our R&D team will reply with a formula route and the tests it would need.
+To see how a formula becomes a finished batch, read our guide to the process of making cosmetics .
 Frequently asked questions
 What is cosmetic product testing?
 It is the set of laboratory and volunteer studies showing that a cosmetic meets its specification, is safe to use as directed, resists microbial growth during use and supports the claims on its label.
@@ -7343,6 +7376,8 @@ Do you offer private label toners?
 Yes. You can start from a ready formula and adjust the fragrance, colour and pack, or have a new one developed.
 How long does it take?
 Lab samples are typically ready within 14 days, and orders typically take 4 to 6 weeks from brief to dispatch.
+Do you export face toner from India?
+Yes. We make face toners for brands in India and also export them to brands abroad. Tell us your target country at the brief stage, so the formula, labels and documents are planned for that market from the start.
 Start a project Have a product in mind?
 Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
 Share your product brief WhatsApp us
@@ -8723,6 +8758,7 @@ If a manufacturer answers these openly and can show records, its GMP is probably
 What GMP does not cover
 GMP is about the process, not the product claim. A fully compliant plant can still make a formula that is unstable in your chosen pack or does not support a claim on the label. That is why GMP never replaces stability testing, safety assessment or claim tests for your own formula, and why ISO 22716 itself excludes research and development. Plan those tests alongside your launch, and keep the reports with your brand files.
 When you are ready to brief a product, share your actives, claims, pack and target cost through our product brief form . Our team will reply with a formula route and the documents you can expect for each batch.
+To see how a formula becomes a finished batch, read our guide to the process of making cosmetics .
 Frequently asked questions
 What is GMP in cosmetics?
 GMP, or Good Manufacturing Practice, is the system a cosmetic plant uses to make every batch consistently and safely: suitable premises, trained and healthy staff, clean and calibrated equipment, checked raw materials, written methods and a record for each batch. It controls how a product is made, not whether the formula works.
