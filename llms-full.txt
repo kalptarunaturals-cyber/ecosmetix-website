@@ -2047,6 +2047,8 @@ URL: https://www.ecosmetix.in/blog/
 
 Blog Insights for beauty brand founders
 Formulation, manufacturing, costs, claims and launches: practical guides from the Ecosmetix R&D team. New articles published regularly.
+25 December 2026 · Ecosmetix R&D
+Homemade Cosmetics: Can You Legally Sell Hair Oil or Soap Made at Home?
 23 December 2026 · Ecosmetix R&D
 PDRN Serum, Exosomes and Ceramides: Building a Barrier Repair Range
 23 December 2026 · Ecosmetix R&D
@@ -8843,6 +8845,95 @@ in-cosmetics: Exosomes and exosome-like skincare
 Exosomes in professional cosmetics: regulation and plant-derived alternatives. Cosmetics, 2026, 13, 131
 Celaskin (Celadrin) technical sheet: INCI Cetyl Myristate-Oleate-Palmitate, 14-day study
 Ceramide-containing adjunctive skin care for skin barrier restoration during acne vulgaris treatment. J Drugs Dermatol, 2023
+Planning a product? Share your product brief and our R&D team will reply within one working day. Start a project Have a product in mind?
+Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
+Share your product brief WhatsApp us
+
+---
+
+# Homemade Cosmetics: License Rules to Sell in India | Ecosmetix
+URL: https://www.ecosmetix.in/blog/homemade-cosmetics-licence-to-sell-india/
+
+Ecosmetix blog Homemade Cosmetics in India: Can You Legally Sell Hair Oil, Soap or Cream Made at Home?
+25 December 2026 · By the Ecosmetix R&D team
+The short answer
+You can make homemade cosmetics for yourself. To sell them in India, the place where they are made needs a cosmetic licence.
+A home cannot be that place: the rules bar premises used as a residence.
+Small quantities, Instagram sales and word of mouth are not exempt.
+The usual way out is to keep your recipe and brand, and have a licensed plant make the product.
+Homemade cosmetics often start the same way. You make a hair oil for your mother, a cousin asks for a bottle, then her friends do. A few months later strangers are paying for it, and someone asks, "Do you have a licence?" Small founders post this question again and again on Indian business forums.
+Here is what the law says, what changes in June 2027, and how to move a kitchen recipe into a licensed plant without losing what made people like it. If you already know you want that last part, see how our third party manufacturing works.
+Is it legal to sell homemade cosmetics in India?
+Not from an unlicensed home. The Cosmetics Rules, 2020 ask anyone who intends to make cosmetics "for sale or for distribution" to get a licence from the State Licensing Authority. Nothing in that wording depends on turnover, batch size or where you advertise.
+Two points surprise people:
+Hair oil and bath soap count. Both sit in the product categories listed in the Rules, next to creams, lotions and shampoos. An FSSAI number is for food, so it does not cover an oil sold for hair.
+Repacking counts too. The Drugs and Cosmetics Act defines "manufacture" widely enough to include packing and labelling. Buying oil in a drum and filling it into your own bottles for sale is not a loophole. The definition leaves out ordinary packing by a retail shop, but a brand filling its own labelled stock is a different thing.
+What you are doing | Does it need licensed premises?
+Making a balm or oil for your own use | No. You are not selling or distributing it
+Selling homemade hair oil to neighbours or by word of mouth | Yes
+Selling handmade soap on Instagram, at a fair or on a marketplace | Yes
+Filling bulk oil or cream into your own labelled packs | Yes, because packing and labelling are part of manufacture
+Selling products a licensed plant makes under your brand name | Yes, and the plant already has them
+Why a home kitchen cannot get the licence
+The Seventh Schedule of the Rules describes what a cosmetic unit must look like. One line settles the question for most home businesses: the premises must not be used as a residence, or connect to one. A spare bedroom, a garage that opens into the house and a kitchen after 10 pm all fail that test.
+The same Schedule suggests how much space each product group needs and lists the equipment.
+Product | Production area in the Schedule | Some of the equipment it lists
+Hair oils, creams and lotions | 25 square metres recommended | Mixing and storage tanks, heating kettle, agitator, filling and sealing equipment, scales
+Toilet soap (small scale) | 100 square metres recommended as a minimum | Soap kettles, driers, mixer, plodder, cutter, stamping machine
+You also need a qualified technical person and tests on each batch. Our guide to the cosmetic manufacturing licence covers the forms, fees and timeline if you do want your own unit.
+The penalty, and what changes on 30 June 2027
+Many guides still quote only the old penalty. Parliament changed it in 2026, and the change has a start date.
+Until 29 June 2027 | From 30 June 2027
+Making or selling cosmetics in breach of the Act or Rules, under section 27A(ii) | Up to one year in prison, a fine of up to ₹20,000, or both | A penalty of ₹1 lakh or three times the value of the goods seized, whichever is higher
+Who decides | A court | A government adjudicating officer
+So jail goes, but the lowest penalty becomes five times the old maximum fine. Spurious or adulterated cosmetics are treated separately and more severely.
+Three legal ways to sell your homemade cosmetics recipe
+Your recipe and your brand
+1. A licensed plant makes it for you No licence in your name. Suits a first launch.
+2. Loan licence at that plant Licence in your name, their factory. More paperwork.
+3. Your own licensed unit Separate premises, equipment, staff and testing.
+Three routes from a home recipe to a legal product. Diagram by Ecosmetix.
+For most people moving out of a kitchen, route 1 is the practical one. The plant's name, address and licence number go on the pack, and your company appears as the marketer. Our loan licence guide compares routes 1 and 2 in detail.
+How to move a home recipe to a factory
+A recipe that works in a two-litre pan will not behave the same way in a 200-litre tank. Expect some changes, and do this first:
+Write the recipe by weight. "Two handfuls of curry leaves" cannot be repeated. Weigh every ingredient, including the water that boils off.
+Note the process. Record how hot, for how long, and when each herb goes in and comes out.
+Keep a bottle your customers love. It becomes the reference sample for colour, smell and feel.
+List what must not change. It might be the cold-pressed base or the smell. Everything else is open to improvement.
+Ask what the formula lacks. Kitchen products containing water usually have no proper preservative, and herb-infused oils can turn rancid. The lab will suggest a preservative or antioxidant, then check shelf life.
+Clean up the claims. "Stops hair fall in 7 days" may be what friends say, but a cosmetic label cannot promise to cure or treat. "Nourishes dry hair" can stay if you can support it.
+Agree in writing who owns the final formula and that your recipe stays confidential. Do it before you send the recipe, not after.
+What it takes at Ecosmetix
+We make hair care , skin care and herbal cosmetics for brands at our licensed plant in Saha, Ambala. These are the numbers to plan around:
+First order: from 500 pieces per product, depending on the product and pack.
+Lab sample: ₹10,000 per sample, typically ready within 14 days of a clear brief.
+Whole project: typically 4 to 6 weeks from brief to dispatch. Extra sample rounds or special packaging add time.
+Confidentiality: we sign an NDA on request.
+If you sell fewer than 100 bottles a month, 500 pieces is five months of stock or more. Check the shelf life and your storage space before you order, and start with the one product people already reorder. When you are ready, send us your recipe as a product brief .
+This article is general information, not legal advice. State practice can differ, so confirm your own case with your State Licensing Authority or a regulatory adviser.
+Frequently asked questions
+Do I need a licence to sell homemade hair oil in India?
+Yes. An oil sold for hair counts as a cosmetic, and the Cosmetics Rules, 2020 require a licence for the place that makes it. You can apply for a licence for separate, non-residential premises, or have a licensed plant make the oil under your brand.
+Is a licence needed for a handmade soap business?
+Yes. Toilet soap is one of the product categories in the Cosmetics Rules, 2020, and being handmade does not exempt it. The Seventh Schedule recommends at least 100 square metres for small-scale soap making, which is why many soap brands use a licensed manufacturer.
+Is there an exemption for very small sellers?
+We found none in the Cosmetics Rules for small quantities or home businesses. The duty applies to making cosmetics for sale or distribution at any scale. Ask your State Licensing Authority if you think your case is different.
+Can I sell a small pilot batch before I get the licence?
+No. A paid test batch is still a sale, so the same licence rule applies to it. To test demand legally, collect interest or feedback with a sample page first, or have a licensed plant make a small first order under your brand.
+Can I use an FSSAI licence to sell hair oil?
+No. FSSAI covers food. The same coconut oil can be a food or a cosmetic depending on how it is labelled and sold, and an oil sold for hair falls under the cosmetic rules.
+Can a manufacturer make my own recipe?
+Yes. You share the recipe by weight and a reference sample, and the lab adapts it for larger batches, stability and safety. Sign a confidentiality agreement and settle formula ownership in writing first.
+How many pieces do I need to order from a manufacturer?
+It varies by plant. At Ecosmetix the starting point is 500 pieces per product, and the exact minimum depends on the product, pack and customisation.
+Kya main ghar par bana hair oil bech sakta hoon?
+Ghar par bana hair oil bina licence ke bechna legal nahi hai. Aap apni recipe aur brand rakh sakte hain, aur product kisi licensed manufacturer se banwa sakte hain.
+References
+Cosmetics Rules, 2020 (CDSCO, PDF)
+Seventh Schedule: good manufacturing practices, premises and equipment for cosmetics (PDF)
+Drugs and Cosmetics Act, 1940 (India Code, PDF)
+Jan Vishwas (Amendment of Provisions) Act, 2026 (Gazette copy, PDF)
+Start date of the 2026 amendments: 30 June 2027 (Nishith Desai Associates)
 Planning a product? Share your product brief and our R&D team will reply within one working day. Start a project Have a product in mind?
 Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
 Share your product brief WhatsApp us

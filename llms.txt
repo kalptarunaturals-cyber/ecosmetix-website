@@ -117,6 +117,7 @@ Key facts: MOQ starts from 500 pieces per product (the exact minimum depends on 
 - [GMP for Cosmetics in India: Rules, ISO 22716, Checklist](https://www.ecosmetix.in/blog/gmp-for-cosmetics-india-guide/): GMP for cosmetics in India explained: Seventh Schedule duties, batch records, ISO 22716 compared, and a 10-point checklist for brands choosing a plant.
 - [Encapsulated Retinol: A Guide to Encapsulation in Cosmetics](https://www.ecosmetix.in/blog/encapsulated-retinol-encapsulation-in-cosmetics/): Encapsulated retinol and other encapsulated actives explained: carriers compared, what changes on skin, how to read the percentage, and costs for brands.
 - [PDRN Serum, Exosomes and Ceramides for Barrier Repair](https://www.ecosmetix.in/blog/pdrn-serum-exosomes-ceramides-skin-barrier/): PDRN serum, exosomes, ceramides and Celaskin explained for brands: what each does, the evidence, safe claims and how to build a barrier repair range.
+- [Homemade Cosmetics: License Rules to Sell in India](https://www.ecosmetix.in/blog/homemade-cosmetics-licence-to-sell-india/): Homemade cosmetics need a licensed plant before you can sell them in India. See the rules for hair oil and soap, the 2027 penalty and the legal routes.
 
 ## Full text
 - [llms-full.txt](https://www.ecosmetix.in/llms-full.txt): the main text of every page in one file
