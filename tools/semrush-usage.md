@@ -2,7 +2,7 @@
 
 Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 460 units.
 
-**Month-to-date (December 2026): 8,070 / 16,000 units** (22 Dec: includes 750 units used between 18 and 22 Dec that were not logged here, found from the Semrush balance; corrected 2026-12-18: the logged rows to 15 Dec sum to 6,850, not 6,790)
+**Month-to-date (December 2026): 8,110 / 16,000 units** (25 Dec: header corrected to include the 40 units logged on 24 Dec; no calls on 25 Dec, the post was researched on 24 Dec) (22 Dec: includes 750 units used between 18 and 22 Dec that were not logged here, found from the Semrush balance; corrected 2026-12-18: the logged rows to 15 Dec sum to 6,850, not 6,790)
 
 | Date (IST) | Report | Keyword | Lines returned | Units used |
 |---|---|---|---|---|
