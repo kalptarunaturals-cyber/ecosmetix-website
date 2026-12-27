@@ -49,7 +49,7 @@ hosting. GitHub Pages cannot run PHP, so these need a new home before the DNS sw
 
 ## Domain
 The site's canonical host is `www.ecosmetix.in`. When switching, add a `CNAME` file containing
-`www.ecosmetix.in`, keep `.nojekyll`, and change only the website DNS records at GoDaddy (never MX or email records).
+`www.ecosmetix.in`, never add a `.nojekyll` file (`_config.yml` keeps `tools/` off the public site, and `.nojekyll` would switch that off), and change only the website DNS records at GoDaddy (never MX or email records).
 
 ## Search and AI indexing (automatic)
 `.github/workflows/indexnow.yml` runs on every push to `main`: it rebuilds `llms.txt` from `sitemap.xml`
@@ -77,5 +77,6 @@ Since 17 Dec 2026 every guide also links to its service page in its first paragr
 
 ## Plant facts (owner, 17 Dec 2026)
 Typically 4 to 6 weeks from brief to dispatch; cosmetic manufacturing licence in Form COS-8; GMP and ISO 9001 certified.
+Write "GMP", never "GMP+" (owner, 27 Dec 2026); the facts row says "GMP & ISO 9001".
 COS-8 is the form, not a licence number: never print it as the number.
 Lab samples cost Rs 10,000 per sample (owner, 17 Dec 2026).

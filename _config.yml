@@ -1,0 +1,5 @@
+# Keeps internal files off www.ecosmetix.in. They stay in the repository because the blog tools need them.
+# Do not add a .nojekyll file: GitHub Pages would then ignore this list and publish them again.
+exclude:
+  - tools
+  - README.md
