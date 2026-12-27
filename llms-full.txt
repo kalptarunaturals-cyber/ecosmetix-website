@@ -2461,7 +2461,7 @@ Share your product brief WhatsApp us
 URL: https://www.ecosmetix.in/blog/acne-skincare-grading-system-brands/
 
 Ecosmetix blog Grades of Acne, 1 to 4: What They Mean and How to Build a Range Around Them
-07 November 2026 · Updated 15 December 2026 · By the Ecosmetix R&D team
+07 November 2026 · Updated 25 December 2026 · By the Ecosmetix R&D team
 The short answer
 Grade 1: mostly blackheads and whiteheads, with few or no red spots.
 Grade 2: blackheads and whiteheads with small red bumps (papules) and some pustules.
@@ -6719,7 +6719,7 @@ Share your product brief WhatsApp us
 URL: https://www.ecosmetix.in/blog/cosmetic-quality-control-batch-checks-guide/
 
 Ecosmetix blog Cosmetic Quality Control: How Every Batch Is Checked Before Dispatch
-11 December 2026 · By the Ecosmetix R&D team
+Updated 25 December 2026 · By the Ecosmetix R&D team
 Cosmetic quality control is the set of checks that decides whether a batch of your product is fit to leave the factory. It starts before anything is mixed, when raw materials and packaging arrive at the plant, and it ends only when someone with the authority to say "yes" signs the batch off for dispatch. For a brand founder in India it is the least visible part of manufacturing, and the one that protects your customers and your reviews.
 This guide covers what happens at each QC checkpoint, what the Cosmetics Rules, 2020 expect, which tests suit which products, how to read a certificate of analysis and what to ask before your first production run. It is written by the R&D team at Ecosmetix, a third-party cosmetic manufacturer in Ambala, Haryana.
 What cosmetic quality control covers (and how it differs from QA)
@@ -8573,7 +8573,7 @@ Share your product brief WhatsApp us
 
 ---
 
-# Sunscreen SPF Calculator: Rough SPF Estimate from UV Filter % | Ecosmetix
+# Sunscreen SPF Calculator: Free Rough Estimate | Ecosmetix
 URL: https://www.ecosmetix.in/sunscreen-spf-calculator/
 
 Free formulator tool Sunscreen SPF calculator
@@ -8788,7 +8788,7 @@ Share your product brief WhatsApp us
 
 ---
 
-# Encapsulated Retinol: A Guide to Encapsulation in Cosmetics | Ecosmetix
+# Encapsulated Retinol & Encapsulation in Cosmetics | Ecosmetix
 URL: https://www.ecosmetix.in/blog/encapsulated-retinol-encapsulation-in-cosmetics/
 
 Ecosmetix blog Encapsulated Retinol and Beyond: A Brand's Guide to Encapsulation in Cosmetics
