@@ -429,6 +429,7 @@ URL: https://www.ecosmetix.in/product-brief/
 
 Product brief Share your product brief
 Tell us what you want to build. Your brief goes straight to our R&D and business teams, who reply within one working day with a formula approach and next steps.
+Short on time? Send us your product idea on WhatsApp and we'll take it from there.
 Leave this empty
 1. About you
 Your name * Brand / company *
@@ -1346,6 +1347,8 @@ Which formats are available?
 Creams, gel creams, serums and eye creams.
 Can I combine anti-ageing and brightening?
 Yes. Custom formulas can combine actives within one product, subject to stability testing.
+Do you export anti-ageing creams and serums from India?
+Yes. We make anti-ageing creams and serums for brands in India and also export them to brands abroad. Tell us your target country at the brief stage, so the formula, labels and documents are planned for that market from the start.
 Start a project Have a product in mind?
 Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
 Share your product brief WhatsApp us
@@ -5329,6 +5332,8 @@ How to start a cosmetic business online?
 Launch a small range made by a licensed manufacturer, use only claims your tests support on the label and product pages, and sell through your website and marketplaces with reorder levels set in advance.
 Can I sell ayurvedic or herbal products as a cosmetic brand?
 Yes, if they are made and sold as cosmetics under a cosmetic manufacturing licence and the claims stay cosmetic, such as cleansing or nourishing. Products that claim to treat or cure a condition are not cosmetics and need a different licence.
+Which beauty products suit a new brand priced around ₹500 to ₹2,000?
+Face serums, sunscreens, face washes, moisturisers, hair serums and lip care all sell well in this band, because the formula and pack can carry a clear benefit at that price. Work backwards from your MRP: after GST, marketplace or retailer margins and shipping, check that the cost of formula and pack still leaves you a profit. At Ecosmetix, orders start from 500 pieces per product, so you can test one or two products before building a range.
 References
 CDSCO: Cosmetics Rules, 2020 (PDF)
 CDSCO: Cosmetics (regulatory overview)
@@ -6379,6 +6384,8 @@ Do I need a qualification to start a skincare brand?
 The brand owner does not need a degree. The rules on qualified technical staff apply to the licensed plant that makes the product, so check that your manufacturer holds a valid licence and has qualified staff.
 Is ₹5 lakh enough to start a skincare brand?
 It can be for a small first launch of one or two products from private label formulas in stock packs. Ask your manufacturer for a quote on your exact products, pack and quantity before you plan the rest of the budget. At Ecosmetix, the MOQ starts from 500 pieces per product.
+Mujhe apna skincare brand banana hai, par factory nahi lagani. Kya karun?
+Factory lagane ki zaroorat nahi hai. Ek licensed third party manufacturer aapke brand ke liye formula banata hai, product manufacture karta hai aur pack karta hai, aur brand aapka rehta hai. Pehle apna customer aur ek-do skin concerns tay karein, phir sample approve karein. Ecosmetix mein order 500 pieces per product se shuru hota hai, sample ki cost ₹10,000 hai, aur zyadatar projects brief ke 4 se 6 hafton mein dispatch ho jaate hain.
 References
 Cosmetics Rules, 2020 (CDSCO, PDF)
 Frequently asked questions on cosmetics (CDSCO)
