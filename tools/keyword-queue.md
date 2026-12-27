@@ -47,3 +47,8 @@ making (check the Cosmetics Rules first). FAQs are kept to 8 per guide, so repla
 When the queue runs out, research new keywords in Semrush (keyword_research: phrase_fullsearch / phrase_related /
 phrase_questions on "cosmetic manufacturer", "third party cosmetic", "private label cosmetics", "skin care manufacturer",
 "hair care manufacturer"), choose ones with volume ≥ 50 and KD ≤ 30 that no post or page already targets, and add them here.
+
+Buyer-question topics (27 Dec 2026, from "34 ways customers search"): mistakes to avoid when choosing a cosmetic manufacturer;
+is third party manufacturing worth it for a new brand; private label vs making your own formula, which is cheaper;
+how long does it take to launch a skincare product; cosmetic manufacturer for startups / for dermatologists and clinics / for salons.
+Long AI-style prompts also show in Search Console: filter queries of 6+ words and answer them in the matching guide.
