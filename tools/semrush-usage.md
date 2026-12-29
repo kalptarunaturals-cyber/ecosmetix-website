@@ -2,7 +2,7 @@
 
 Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 460 units.
 
-**Month-to-date (December 2026): 8,110 / 16,000 units** (25 Dec: header corrected to include the 40 units logged on 24 Dec; no calls on 25 Dec, the post was researched on 24 Dec) (22 Dec: includes 750 units used between 18 and 22 Dec that were not logged here, found from the Semrush balance; corrected 2026-12-18: the logged rows to 15 Dec sum to 6,850, not 6,790)
+**Month-to-date (December 2026): 9,400 / 16,000 units** (29 Dec: header corrected to include the 400 units logged on 25 Dec, plus 630 unlogged units 25-29 Dec found from the balance, plus 260 today) (25 Dec: header corrected to include the 40 units logged on 24 Dec; no calls on 25 Dec, the post was researched on 24 Dec) (22 Dec: includes 750 units used between 18 and 22 Dec that were not logged here, found from the Semrush balance; corrected 2026-12-18: the logged rows to 15 Dec sum to 6,850, not 6,790)
 
 | Date (IST) | Report | Keyword | Lines returned | Units used |
 |---|---|---|---|---|
@@ -67,3 +67,8 @@ Note (2026-12-01): actual charges were higher than the planned per-line prices (
 | 2026-12-22 | phrase_organic + phrase_related + phrase_questions (no_data) | gmp for cosmetics / gmp cosmetics | 0 | 0 (no data returned) |
 | 2026-12-24 | phrase_these (6 keywords, 4 returned) | homemade cosmetics; handmade soap business; soap making license; handmade cosmetics | 4 | 40 (actual, reported by Semrush; balance 6,040) |
 | 2026-12-25 | add_position_tracking_keywords (owner request: post keyword + top-manufacturer keywords; 2 of 6 were already tracked as 'listicle') | homemade cosmetics; top cosmetic manufacturers in india; top cosmetic manufacturing companies in india; cosmetic manufacturing companies (+ best cosmetic manufacturers in india, top 10 cosmetic manufacturing companies in india already tracked) | 4 added, campaign now 48 | 400 (actual, reported by Semrush; balance 5,460) |
+| 2026-12-25 to 2026-12-29 | reconciliation: units used by other Ecosmetix work, not logged (balance 5,460 after 25 Dec, 4,830 before today's first call) | - | - | 630 (inferred from Semrush balance) |
+| 2026-12-29 | phrase_these | mens skincare brand | 1 | 10 (actual, reported by Semrush; balance 4,820) |
+| 2026-12-29 | phrase_organic + phrase_related (no_data) | mens skincare brand | 0 | 0 (no data returned) |
+| 2026-12-29 | phrase_questions | mens skincare | 5 | 200 (actual, reported by Semrush; balance 4,620) |
+| 2026-12-29 | phrase_these (6 secondary candidates, 5 returned) | mens skincare products; men grooming products manufacturer; beard oil manufacturer; mens grooming brand; men skin care brand; mens face wash | 5 | 50 (actual, reported by Semrush; balance 4,570) |
