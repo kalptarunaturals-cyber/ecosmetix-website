@@ -72,3 +72,4 @@ Note (2026-12-01): actual charges were higher than the planned per-line prices (
 | 2026-12-29 | phrase_organic + phrase_related (no_data) | mens skincare brand | 0 | 0 (no data returned) |
 | 2026-12-29 | phrase_questions | mens skincare | 5 | 200 (actual, reported by Semrush; balance 4,620) |
 | 2026-12-29 | phrase_these (6 secondary candidates, 5 returned) | mens skincare products; men grooming products manufacturer; beard oil manufacturer; mens grooming brand; men skin care brand; mens face wash | 5 | 50 (actual, reported by Semrush; balance 4,570) |
+- 2026-12-29: add_position_tracking_keywords (campaign Ecosmetix), keyword "men's skincare brand" tag blog, 100 units used, balance 4,470 (publish task)
