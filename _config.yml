@@ -1,0 +1,4 @@
+# Jekyll settings for GitHub Pages: copy the site as it is, but keep internal notes off www.ecosmetix.in
+exclude:
+  - tools
+  - README.md
