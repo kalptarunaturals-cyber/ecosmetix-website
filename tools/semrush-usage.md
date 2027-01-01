@@ -2,7 +2,9 @@
 
 Owner cap: 16,000 units per calendar month (IST). Budget per daily post: about 460 units.
 
-**Month-to-date (December 2026): 9,400 / 16,000 units** (29 Dec: header corrected to include the 400 units logged on 25 Dec, plus 630 unlogged units 25-29 Dec found from the balance, plus 260 today) (25 Dec: header corrected to include the 40 units logged on 24 Dec; no calls on 25 Dec, the post was researched on 24 Dec) (22 Dec: includes 750 units used between 18 and 22 Dec that were not logged here, found from the Semrush balance; corrected 2026-12-18: the logged rows to 15 Dec sum to 6,850, not 6,790)
+**Month-to-date (January 2027): 530 / 16,000 units** (Semrush account balance after today's calls: 3,760 units)
+
+December 2026 final: 9,400 / 16,000 units (29 Dec: header corrected to include the 400 units logged on 25 Dec, plus 630 unlogged units 25-29 Dec found from the balance, plus 260 today) (25 Dec: header corrected to include the 40 units logged on 24 Dec; no calls on 25 Dec, the post was researched on 24 Dec) (22 Dec: includes 750 units used between 18 and 22 Dec that were not logged here, found from the Semrush balance; corrected 2026-12-18: the logged rows to 15 Dec sum to 6,850, not 6,790)
 
 | Date (IST) | Report | Keyword | Lines returned | Units used |
 |---|---|---|---|---|
@@ -73,3 +75,9 @@ Note (2026-12-01): actual charges were higher than the planned per-line prices (
 | 2026-12-29 | phrase_questions | mens skincare | 5 | 200 (actual, reported by Semrush; balance 4,620) |
 | 2026-12-29 | phrase_these (6 secondary candidates, 5 returned) | mens skincare products; men grooming products manufacturer; beard oil manufacturer; mens grooming brand; men skin care brand; mens face wash | 5 | 50 (actual, reported by Semrush; balance 4,570) |
 | 2026-12-29 | add_position_tracking_keywords (campaign Ecosmetix, tag blog) | men's skincare brand | 1 | 100 (actual, reported by Semrush; balance 4,470) |
+| 2027-01-01 | phrase_these | cosmetic manufacturer advance payment | 0 | 0 (no data returned) |
+| 2027-01-01 | phrase_related (queue refill, seed "hair care manufacturer", no_data) | hair care manufacturer | 0 | 0 (no data returned) |
+| 2027-01-01 | phrase_fullsearch (queue refill, seed "cosmetic manufacturer", vol>49, KD<31; all 15 already targeted or skipped) | cosmetic manufacturer | 15 | 300 (actual, reported by Semrush; balance 3,980) |
+| 2027-01-01 | phrase_these (2 keywords) | cosmetic formulator; skincare formulator | 2 | 20 (actual, reported by Semrush; balance 3,960) |
+| 2027-01-01 | phrase_organic + phrase_related (no_data) | cosmetic formulator | 0 | 0 (no data returned) |
+| 2027-01-01 | phrase_questions | cosmetic formulator | 5 | 200 (actual, reported by Semrush; balance 3,760) |
