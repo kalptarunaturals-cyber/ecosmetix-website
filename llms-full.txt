@@ -2066,6 +2066,8 @@ URL: https://www.ecosmetix.in/blog/
 
 Blog Insights for beauty brand founders
 Formulation, manufacturing, costs, claims and launches: practical guides from the Ecosmetix R&D team. New articles published regularly.
+01 January 2027 · Ecosmetix R&D
+Cosmetic Formulator: How to Hire One and Get the Formula Made
 29 December 2026 · Ecosmetix R&D
 How to Launch a Men's Skincare Brand in India
 25 December 2026 · Ecosmetix R&D
@@ -9161,6 +9163,126 @@ Mintel: Influencing men's skincare sales in India (2019, updated 2023)
 American Academy of Dermatology: Skin care tips for men
 Cosmetics Rules, 2020 (CDSCO, PDF)
 Legal Metrology (Packaged Commodities) Rules, 2011 (PDF)
+Planning a product? Share your product brief and our R&D team will reply within one working day. Start a project Have a product in mind?
+Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
+Share your product brief WhatsApp us
+
+---
+
+# Cosmetic Formulator: How to Hire One for Your Brand | Ecosmetix
+URL: https://www.ecosmetix.in/blog/cosmetic-formulator-hire-guide-india/
+
+Ecosmetix blog Cosmetic Formulator: How Indian Brands Hire One and Get the Formula Made
+01 January 2027 · By the Ecosmetix R&D team
+A cosmetic formulator is the person who turns a product idea into a working recipe: which raw materials go in, at what percentage, in what order and at what temperature, and how the finished cream, serum or shampoo should look, smell and behave on the shelf. Many Indian founders start by searching for one, because a formula feels like the heart of a brand. This guide explains what a formulator actually delivers, the three ways brands get one, where projects usually go wrong, and how to protect the formula you pay for.
+If you would rather have one team design the formula and then make it, our custom cosmetic formulation service covers the brief, lab samples, testing plans and production at our plant in Ambala, Haryana. The rest of this article is useful whichever route you choose, including a freelance formulator.
+What a cosmetic formulator does, and what they cannot do for you
+The Royal Society of Chemistry's careers guide sees the formulation chemist as someone who creates and trials new products and then helps bring the chosen version into full production, drawing on chemistry, lab skills, ingredient research and trade-offs such as stability against cost. In cosmetics that work usually covers:
+choosing the product type (emulsion, gel, serum, surfactant wash, oil, balm) that fits the claim and the price;
+picking actives, emulsifiers, thickeners and a preservative system that work together;
+setting the order of addition, heating and cooling steps and the target pH;
+making bench samples and adjusting texture, fragrance and colour to feedback;
+starting stability checks and flagging packs that may react with the formula.
+What a formulator cannot do on their own is make your product for sale. Under India's Cosmetics Rules, 2020, anyone who intends to make cosmetics must apply for a manufacturing licence or a loan licence (Rule 23(1)), and Rule 26(a) requires manufacture to take place "under the direction and personal supervision of competent technical staff", including at least one whole-time employee with a listed qualification, such as a Diploma in Pharmacy or a bachelor's degree in Cosmetic Technology. A freelance formulator working from a home lab or a consultancy is not that licensed plant. Sooner or later the formula has to move into a licensed factory, and that hand-over is where most of the risk sits.
+So keep three roles apart in your head: the formulator who designs the recipe, the plant's technical staff who make each batch, and the quality team who release it. With in-house R&D all three share one roof; with a freelancer, the first sits outside.
+Three ways to get a cosmetic formulator for your brand
+Founders who ask how to formulate cosmetics for a new brand usually end up with one of three set-ups. None is right for everyone; the table shows who carries each risk.
+Question | Freelance or consultant formulator | Independent formulation lab | Manufacturer's in-house R&D
+Who designs the formula? | The individual formulator | The lab's chemists | The plant's R&D team
+Who adapts it to production equipment? | The plant you pick later, often with the formulator on call | The plant you pick later | The same team, on its own equipment
+Who answers if the first batch differs from the sample? | Usually disputed between formulator and plant | Usually disputed between lab and plant | One team owns the problem
+Who owns the formula? | Whatever your contract says | Whatever your contract says | Whatever your contract says; ask before development starts
+Best suited to | Founders with a technical background who will manage the plant themselves | Brands that want several plants to quote on one formula | First-time founders and brands that want one point of contact from sample to dispatch
+A fourth option is to skip bespoke formulation altogether. If what you need is a well-made moisturiser, face wash or sunscreen under your name, a ready formula from a manufacturer's library is faster and cheaper to develop; our private label manufacturing route works this way. A custom formula earns its cost when the formula itself is the reason customers will buy: specific actives at specific percentages, an unusual texture, or a delivery system competitors do not use. Our comparison of private label, contract manufacturing and custom formulation goes through that decision in more detail.
+What a skincare formulator should hand over
+A photo of an ingredient list is not a formula. The label on a jar tells you what is inside in rough order; it does not say how much of each raw material, which grade, or how the batch is made. If you pay a skincare formulator, the hand-over pack should let any competent plant make the product and test it against a clear standard. Ask for these items in writing:
+Document | What it should contain | Why the plant needs it
+Formula sheet | Every raw material by INCI name and trade name, percentage by weight, adding up to 100% | To weigh the batch and check each material is allowed
+Manufacturing procedure | Phases, order of addition, temperatures, mixing speeds and times, cooling point for heat-sensitive actives | To reproduce the bench method on larger tanks
+Finished product specification | Appearance, colour, odour, pH range, viscosity range and method | To accept or reject each batch
+Raw material details | Supplier or equivalent grade, and the supplier's specification sheet | Two suppliers' versions of one ingredient can behave differently
+Stability data | Conditions used, time points and what changed | To plan formal stability testing and set shelf life
+Pack notes | Which packs were tested with the formula | Tubes, pumps and droppers can interact with some formulas
+Claim notes | Which claims the formula is meant to support and what evidence exists | Claims on the pack must be supported by testing
+If a formulator will not provide the percentages or the procedure, you have bought a sample, not a formula. That may be acceptable if the formulator's own lab or partner plant will always make it, but you should know before you pay. For the formal tests that follow, see our guide to cosmetic stability testing and shelf life .
+The scale-up gap: why a bench formula can change in the plant
+Most failed formulator projects do not fail in the beaker. They fail when a recipe made in a one-litre beaker is made in a production vessel. Heating takes longer, cooling is slower, and the mixer that sheared oil droplets finely on the bench is replaced by much larger equipment. A study presented at the 2018 AIChE Annual Meeting looked at exactly this in an oil-in-water body cream: emulsification temperature, mixer type and speed, and cooling rate all changed droplet size and flow behaviour, and the authors had to work out process conditions that carried over before validating them at a 10-litre batch. Textures, viscosity and even stability can shift if nobody plans for this.
+Where a cosmetic formula changes hands: freelance formulator route compared with a manufacturer's in-house R&D route
+Freelance formulator route
+Brief
+Bench sample
+Hand-over to a new plant
+Plant re-trials on its equipment
+First batch
+Yellow: two parties, a second round of trials, and an open question about who fixes a mismatch
+Manufacturer's in-house R&D route
+Brief
+Lab sample built for plant tanks
+Feedback and testing plan
+Batch compared with approved sample
+Release and dispatch
+Cyan: one team designs, scales and releases, so the formula is written for production from day one
+Diagram by Ecosmetix. Both routes can work; the yellow steps are where time and money are usually lost.
+The same product, two routes. The extra hand-over in the freelance route is the step to plan and budget for.
+With an outside formulator, narrow the gap three ways: name the plant and its equipment before development starts; agree, with a fee, that the formulator supports the first trial batch; and judge the production batch against the same specification sheet and a retained approved sample.
+How to keep a cosmetic formulation secret, and who owns it
+"How do I keep my cosmetic formulation secret?" shows up among the real search questions recorded for this topic in India. The honest answer is that secrecy is managed by contracts and by limiting who sees the full formula, not by hiding it from the people who must make it. The plant needs the complete recipe to weigh, mix and test each batch, and to keep batch records. So the practical steps are:
+Sign a confidentiality agreement before you share the brief, with both the formulator and the plant.
+Put ownership in writing. State whether you are buying the formula outright, licensing it, or paying only for development while the formulator keeps the rights. Many disputes start because nobody wrote this down.
+Agree exclusivity separately. Owning a formula and stopping someone from selling a close copy to another brand are different promises. Ask for both if both matter.
+Know what you receive on exit. If you move plants, will you get the formula sheet, procedure and specifications, or only the right to buy from the original maker?
+Keep your own dated copy of every brief, sample feedback and approved specification.
+This is not legal advice; for a large investment, have a lawyer review the agreement. Our contract manufacturing agreement guide lists the other clauses a manufacturing contract should cover. At Ecosmetix, exclusivity terms for a custom formula are agreed in writing before development starts.
+Questions to ask a cosmetic formulator before you pay
+Which products of this type have you developed, and were they made at commercial scale?
+Will I receive full percentages, the manufacturing procedure and a finished product specification?
+Which plant, or which type of equipment, is the formula designed for?
+Will you attend or support the first production trial, and at what fee?
+Are all raw materials available in India, in the grades and pack sizes a plant can buy?
+What stability work will you do, and what will be left for formal testing?
+Which claims can this formula support, and what testing would back them?
+Who owns the formula, is it exclusive, and what do I receive if I move plants?
+How many sample rounds are included, and what does each extra round cost?
+Clear answers to these questions matter more than a long list of past brands. If you are still shaping the idea, writing it down first saves rounds; our guide on how to write a cosmetic product brief has a template.
+How the formulators at Ecosmetix work
+Our R&D team in Ambala is led by Mr. Nikunj Bali (M.S. Pharm, NIPER), and it works inside the same plant that makes the products. That shapes how we formulate:
+A starting library. Many projects begin from our 100+ ready formulas, graded from Grade 1 (everyday care) to Grade 4 (advanced), and are fine-tuned to the brief rather than built from zero.
+Actives at the percentages you ask for, with compatibility checks, and benchmark matching when you want the feel of a reference product with different actives.
+Delivery systems made in-house: liposomal, microsponge, encapsulation and Z-Pods, used when an active needs more stability or a gentler release.
+Samples in about two weeks. A lab sample is typically ready within 14 days of an approved brief and costs ₹10,000 per sample; stability and claim tests add time depending on what the pack will say.
+Written for production from day one. Each sample is planned for the tanks and filling lines in our own plant (16,000 kg of mixing and 60,000 tubes of filling per day), so there is no second hand-over. Orders start from 500 pieces per product, and a typical project takes four to six weeks from brief to dispatch.
+Our published test data shows what this looks like in practice. Our mineral sunscreen uses one base with 25% zinc oxide that can be set from SPF 15 to SPF 70; one version tested at SPF 70 in vitro and SPF 50+ in vivo with a PA++++ rating. Our results page also shows user-trial photos for products such as pimple patches and an under-eye cream, with the note that individual results vary and that a new formula needs its own tests.
+Typical Ecosmetix custom formulation timeline: lab sample within about 14 days, brief to dispatch in four to six weeks
+Day 0 Brief
+About day 14 Lab sample
+Feedback Adjust, plan tests, check pack and label
+Production Scale up, fill, QC
+Weeks 4 to 6 Dispatch
+Typical times from our custom formulation service. Stability and claim testing can add time, depending on the claims on the pack.
+A typical custom formulation project at Ecosmetix, from brief to dispatch.
+Freelance formulator or manufacturer R&D: a quick way to decide
+Choose an independent cosmetic formulator when you have technical knowledge in the team, you want to own a formula that several plants can quote on, and you are ready to manage a second round of trials at the factory. Choose a manufacturer's in-house R&D when this is your first range, when speed to market matters, or when you would rather have one party responsible from the first sample to the packed carton.
+Whichever route you pick, the same rules protect you: a written brief, a complete hand-over pack, ownership and exclusivity on paper, and a production batch judged against the approved sample. For the formulation process itself, step by step, read our cosmetic formulation guide .
+Ready to start? Send us your idea through the product brief form : the actives you want, your target cost, pack size and a benchmark product if you have one. Our R&D team replies within one working day.
+Frequently asked questions
+What does a cosmetic formulator do?
+A cosmetic formulator designs the recipe for a product: the raw materials, their percentages, the order and temperature at which they are combined, and the targets the finished product must meet, such as pH, texture and appearance. They make bench samples, adjust them to feedback and start stability checks. Making the product for sale is done by a licensed manufacturing plant.
+What is cosmetic formulation?
+Cosmetic formulation is the work of combining ingredients into a product that is safe, stable, pleasant to use and able to support its claims. It covers choosing the product type, the actives and supporting ingredients, the preservative system and the manufacturing method, and then testing and adjusting samples until one is approved.
+How do you formulate cosmetics for a brand?
+Start with a written brief: the problem the product solves, the actives and percentages you want, texture, pack, claims and target cost. A formulator or a manufacturer's R&D team then proposes a route, makes lab samples, refines them with your feedback and plans stability and claim tests. The approved formula is scaled up and made in a licensed plant.
+Do I need my own cosmetic formulator to start a skincare brand?
+Not always. Many first ranges launch from a manufacturer's ready formulas or with the manufacturer's in-house R&D, which avoids a separate hand-over to a plant. A separate formulator makes sense when you have technical knowledge in the team and want a formula that several plants can make.
+How do I keep my cosmetic formulation secret?
+Sign confidentiality agreements with the formulator and the plant before sharing the brief, state in writing who owns the formula and whether it is exclusive, agree what you receive if you change plants, and keep dated copies of every brief and approved specification. The plant still needs the full formula to make each batch, so protection comes from contracts rather than from hiding the recipe.
+Can any manufacturer make a formula I bought from a freelance formulator?
+Usually yes, if you have the full hand-over pack: percentages, manufacturing procedure, raw material grades and a finished product specification. Expect the plant to run its own trial batches first, because mixing, heating and cooling behave differently on production equipment than in a beaker.
+How long does a cosmetic formulator take to develop a product?
+It depends on the product and the number of feedback rounds. At Ecosmetix a lab sample is typically ready within 14 days of an approved brief, and a typical project takes four to six weeks from brief to dispatch. Stability and claim testing can add time, depending on the claims on the pack.
+References
+CDSCO: The Cosmetics Rules, 2020 (PDF), Rules 23 and 26
+Royal Society of Chemistry Education: What formulation chemists do
+AIChE Annual Meeting 2018: Influence of Mixing Rate and Temperature during the up-Scaling of Emulsified Cosmetic Products
 Planning a product? Share your product brief and our R&D team will reply within one working day. Start a project Have a product in mind?
 Share your brief: actives, target cost, pack size and benchmark. Our R&D team replies within one working day.
 Share your product brief WhatsApp us
