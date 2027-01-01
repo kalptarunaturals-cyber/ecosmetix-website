@@ -82,3 +82,4 @@ Note (2026-12-01): actual charges were higher than the planned per-line prices (
 | 2027-01-01 | phrase_organic + phrase_related (no_data) | cosmetic formulator | 0 | 0 (no data returned) |
 | 2027-01-01 | phrase_questions | cosmetic formulator | 5 | 200 (actual, reported by Semrush; balance 3,760) |
 | 2026-12-29 to 2027-01-01 | reconciliation: units used by other Ecosmetix work, not logged (balance 4,470 after 29 Dec, 4,280 before today's first charged call; date split unknown, so not added to either month's total) | - | - | 190 (inferred from Semrush balance) |
+| 2027-01-01 | add_position_tracking_keywords (campaign Ecosmetix, tag blog) — FAILED twice, Semrush error no_api_units; keyword not added | cosmetic formulator | 0 | 0 (refused; balance not reported) |
